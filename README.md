@@ -5,16 +5,13 @@
 # AI Landscape Kit
 
 <p align="center">
-  <a href="./README.md"><img src="https://img.shields.io/badge/Language-English-1f6feb?style=for-the-badge" alt="English" /></a>
-  <a href="./README.zh-CN.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87%E7%89%88-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87_%E2%9E%A1-e11d48?style=for-the-badge" alt="简体中文" /></a>
+  <a href="./README.zh-CN.md"><img src="./assets/switch-to-zh.svg" alt="切换至简体中文版" width="100%" /></a>
 </p>
 <p align="center">
-  <a href="./bookmarks.html"><img src="https://img.shields.io/badge/Bookmarks-English_HTML-0ea5e9?style=flat-square" alt="English Bookmarks" /></a>
-  <a href="./bookmarks.zh-CN.html"><img src="https://img.shields.io/badge/%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B9%A6%E7%AD%BE-%E4%B8%AD%E6%96%87_HTML-10b981?style=flat-square" alt="中文书签" /></a>
-  <a href="./feeds.opml"><img src="https://img.shields.io/badge/RSS_Feeds-feeds.opml-f59e0b?style=flat-square" alt="RSS OPML" /></a>
+  <a href="./bookmarks.html"><img src="https://img.shields.io/badge/Bookmarks-English_HTML-0ea5e9?style=for-the-badge" alt="English Bookmarks" /></a>
+  <a href="./bookmarks.zh-CN.html"><img src="https://img.shields.io/badge/%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B9%A6%E7%AD%BE-%E4%B8%AD%E6%96%87_HTML-10b981?style=for-the-badge" alt="中文书签" /></a>
+  <a href="./feeds.opml"><img src="https://img.shields.io/badge/RSS_Feeds-feeds.opml-f59e0b?style=for-the-badge" alt="RSS OPML" /></a>
 </p>
-
-> 🇨🇳 **中文读者提示**：点击上方红色 **「中文版 · 简体中文」** 按钮可切换至完整中文指南与中文书签下载说明。
 
 > A curated, high-signal starter kit for the AI landscape: one catalog.json generates browser bookmarks (bookmarks.html), RSS feeds (feeds.opml), and bilingual landscape docs.
 
