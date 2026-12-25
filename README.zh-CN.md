@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.jpg" alt="AI Landscape Kit" width="100%" />
+</p>
+
 # AI 全景信息系统（AI Landscape Kit）
 
 <p align="center">
