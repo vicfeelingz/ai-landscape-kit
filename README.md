@@ -1,6 +1,16 @@
 # AI Landscape Kit
 
-**English** | [简体中文](./README.zh-CN.md)
+<p align="center">
+  <a href="./README.md"><img src="https://img.shields.io/badge/Language-English-1f6feb?style=for-the-badge" alt="English" /></a>
+  <a href="./README.zh-CN.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87%E7%89%88-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87_%E2%9E%A1-e11d48?style=for-the-badge" alt="简体中文" /></a>
+</p>
+<p align="center">
+  <a href="./bookmarks.html"><img src="https://img.shields.io/badge/Bookmarks-English_HTML-0ea5e9?style=flat-square" alt="English Bookmarks" /></a>
+  <a href="./bookmarks.zh-CN.html"><img src="https://img.shields.io/badge/%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B9%A6%E7%AD%BE-%E4%B8%AD%E6%96%87_HTML-10b981?style=flat-square" alt="中文书签" /></a>
+  <a href="./feeds.opml"><img src="https://img.shields.io/badge/RSS_Feeds-feeds.opml-f59e0b?style=flat-square" alt="RSS OPML" /></a>
+</p>
+
+> 🇨🇳 **中文读者提示**：点击上方红色 **「中文版 · 简体中文」** 按钮可切换至完整中文指南与中文书签下载说明。
 
 > A curated, high-signal starter kit for the AI landscape: one catalog.json generates browser bookmarks (bookmarks.html), RSS feeds (feeds.opml), and bilingual landscape docs.
 
@@ -39,13 +49,15 @@ flowchart TB
 - **Less Is More**: Instead of an ever-growing list of 1,000+ links, each category stays tight and primary-source first. Deeper exploration is delegated to maintained community `[Radar]` Awesome Lists at the bottom of each section.
 - **Single Source of Truth**: Edit [`catalog.json`](./catalog.json) once and run `python build.py` (zero dependencies) to regenerate both English & Chinese READMEs, browser bookmark files, and `feeds.opml`.
 
-## 5-Minute Quickstart
+## 5-Minute Quickstart (Beginner-Friendly)
 
-1. **Import Browser Bookmarks (Chrome / Edge / Firefox / Safari)**:
-   - Open your browser's Bookmark Manager -> **Import Bookmarks** -> select [`bookmarks.html`](./bookmarks.html) (English) or [`bookmarks.zh-CN.html`](./bookmarks.zh-CN.html) (Chinese).
+1. **Download & Import Browser Bookmarks (Chrome / Edge / Firefox / Safari)**:
+   - Click [`bookmarks.html`](./bookmarks.html) (English) or [`bookmarks.zh-CN.html`](./bookmarks.zh-CN.html) (Chinese), then click the **Download raw file (⬇)** icon at the top-right corner of the file preview.
+   - Open your browser's Bookmark Manager (`Ctrl+Shift+O` on Windows / `Cmd+Option+B` on Mac) -> **Import Bookmarks** -> choose the downloaded `.html` file.
    - **Safe Updates**: Importing never touches your other bookmarks, but browsers append rather than replace. Keep this kit in its own `AI` folder; when upgrading to a new version, delete the old `AI` folder first, then re-import to avoid duplicates.
-2. **Import RSS Feeds (Zero Inbox Clutter)**:
-   - In any RSS reader (Folo, NetNewsWire, Inoreader, Feedly, FreshRSS), choose **Import OPML** -> select [`feeds.opml`](./feeds.opml).
+2. **Download & Import RSS Feeds (Zero Inbox Clutter)**:
+   - Open [`feeds.opml`](./feeds.opml) and click **Download raw file (⬇)** at top-right.
+   - In any RSS reader (Folo, NetNewsWire, Inoreader, Feedly, FreshRSS), choose **Import OPML** -> select `feeds.opml`.
    - **Safe Updates**: Most RSS readers automatically deduplicate by feed URL on re-import (and won't touch your other folders), though removed feeds need manual unsubscribing.
 3. **Customize Locally**:
    - Edit [`catalog.json`](./catalog.json) and run `python build.py`.
