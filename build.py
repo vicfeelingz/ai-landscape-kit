@@ -114,8 +114,54 @@ def build_feeds_opml(catalog: dict) -> str:
     return "\n".join(lines)
 
 
+def build_lang_switch_svg(target_lang: str) -> str:
+    """Generate a high-visibility animated language-switch banner button SVG."""
+    font_sans = "'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif"
+    if target_lang == "zh":
+        bg1, bg2, border = "#9F1239", "#E11D48", "#FDA4AF"
+        label = "中文用户请点这里  ·  切换至 简体中文版（含中文书签 &amp; 零门槛教程）"
+        pill = "点击切换 ➔"
+        aria = "Switch to Simplified Chinese"
+    else:
+        bg1, bg2, border = "#1E3A8A", "#2563EB", "#93C5FD"
+        label = "Looking for English?  ·  Switch to English Homepage &amp; EN Bookmarks"
+        pill = "Switch EN ➔"
+        aria = "Switch to English"
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 68" width="880" height="68" role="img" aria-label="{aria}">
+  <defs>
+    <linearGradient id="btnBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="{bg1}"/>
+      <stop offset="100%" stop-color="{bg2}"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes nudge {{
+      0%, 100% {{ transform: translateX(0px); }}
+      50% {{ transform: translateX(9px); }}
+    }}
+    @keyframes pulse {{
+      0%, 100% {{ opacity: 0.92; }}
+      50% {{ opacity: 1; }}
+    }}
+    .hand {{ animation: nudge 1.1s ease-in-out infinite; }}
+    .pill {{ animation: pulse 1.6s ease-in-out infinite; }}
+  </style>
+  <rect x="2" y="4" width="876" height="60" rx="14" fill="url(#btnBg)" stroke="{border}" stroke-width="2"/>
+  <g class="hand">
+    <text x="30" y="43" font-size="26">👉</text>
+  </g>
+  <text x="74" y="41" font-family="{font_sans}" font-size="18" font-weight="700" fill="#FFFFFF">{label}</text>
+  <g class="pill">
+    <rect x="736" y="16" width="124" height="36" rx="18" fill="#FFFFFF"/>
+    <text x="798" y="40" text-anchor="middle" font-family="{font_sans}" font-size="15" font-weight="800" fill="{bg1}">{pill}</text>
+  </g>
+</svg>
+"""
+
+
 def build_landscape_svg(catalog: dict, lang: str) -> str:
-    """Generate a sleek, futuristic, code-inspired SVG architecture map."""
+    """Generate a high-contrast, large-font, futuristic code-style SVG architecture map."""
     counts = {}
     total_nodes = 0
     total_feeds = 0
@@ -126,164 +172,122 @@ def build_landscape_svg(catalog: dict, lang: str) -> str:
         total_feeds += sum(1 for _, it in items if it.get("rss"))
 
     if lang == "en":
-        header_right = f"10 LAYERS  ·  {total_nodes} NODES  ·  {total_feeds} RSS"
+        header_right = f"10 LAYERS · {total_nodes} NODES · {total_feeds} RSS"
         l3_title = "LAYER 03 // APPLICATIONS &amp; PHYSICAL WORLD"
         l2_title = "LAYER 02 // INTELLIGENCE CORE &amp; MEASUREMENT"
         l1_title = "LAYER 01 // ENGINEERING &amp; COMPUTE BASE"
-        meta_title = "CROSS-CUTTING // META"
+        meta_title = "CROSS-CUTTING // RESEARCH, INDUSTRY &amp; GUARDRAILS"
         cards = {
-            "01": ("01", "Foundation Models", "Frontier Labs &amp; Weights", f"{counts['01']} NODES"),
-            "02": ("02", "Benchmarks &amp; Evals", "Leaderboards &amp; Verifiers", f"{counts['02']} NODES"),
-            "03": ("03", "Assistants &amp; Agents", "Chat · Office · OpenClaw", f"{counts['03']} NODES"),
-            "04": ("04", "Multimodal Gen", "Video · Image · Audio", f"{counts['04']} NODES"),
+            "01": ("01", "Foundation Models &amp; Labs", "OpenAI · Anthropic · DeepMind · DeepSeek · Seed ...", f"{counts['01']} NODES"),
+            "02": ("02", "Benchmarks &amp; Methodology", "AA · Fidian · TBS · Arena · Collina Verifier", f"{counts['02']} NODES"),
+            "03": ("03", "Assistants &amp; Agents", "Chat · Muse · OpenClaw", f"{counts['03']} NODES"),
+            "04": ("04", "Multimodal Gen", "Veo · Seedance · Kling", f"{counts['04']} NODES"),
             "05": ("05", "World &amp; Embodied", "JEPA · Robots · FSD", f"{counts['05']} NODES"),
-            "06": ("06", "AI for Science", "Bio · AlphaFold · ESM", f"{counts['06']} NODES"),
-            "07": ("07", "Open Source &amp; Dev", "HF · Data · MCP · Harness", f"{counts['07']} NODES"),
-            "08": ("08", "Compute &amp; Chips", "GPU · Epoch · SemiAnalysis", f"{counts['08']} NODES"),
-            "09": ("09", "Research &amp; Papers", "arXiv · 15 Landmarks", f"{counts['09']} NODES"),
-            "10": ("10", "Industry &amp; Safety", "Blogs · METR · Policy", f"{counts['10']} NODES"),
+            "06": ("06", "AI for Science", "AlphaFold · ESM · Bio", f"{counts['06']} NODES"),
+            "07": ("07", "Open Source, Data &amp; Dev Stack", "Hugging Face · Datasets · Ollama · MCP · Harnesses", f"{counts['07']} NODES"),
+            "08": ("08", "Compute, Chips &amp; Infrastructure", "NVIDIA Benchmarks · Epoch AI · SemiAnalysis", f"{counts['08']} NODES"),
+            "09": ("09", "Research &amp; Landmark Papers", "arXiv · HF Papers · 15 Papers (Transformer, RLVR, JEPA)", f"{counts['09']} NODES"),
+            "10": ("10", "Industry, Safety &amp; Governance", "Hacker News · Top Tech Blogs · METR · AI Policy", f"{counts['10']} NODES"),
         }
-        c09_tags = ["arXiv / HF Papers", "Transformer · RLVR", "JEPA · Scaling Laws"]
-        c10_tags = ["Hacker News · Blogs", "METR Safety Evals", "AI Policy &amp; Maps"]
         font_sans = "'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif"
     else:
-        header_right = f"10 大类  ·  {total_nodes} 精选入口  ·  {total_feeds} RSS"
+        header_right = f"10 大类 · {total_nodes} 入口 · {total_feeds} RSS"
         l3_title = "LAYER 03 // 应用层与物理世界"
         l2_title = "LAYER 02 // 智能源头与评测尺子"
         l1_title = "LAYER 01 // 工程与物理底座"
-        meta_title = "横向支撑 // 思想与护栏"
+        meta_title = "横向支撑 // 思想源头与外部护栏"
         cards = {
-            "01": ("01", "基础模型与厂商", "全球前沿模型实验室源头", f"{counts['01']} 条"),
-            "02": ("02", "榜单、评测与方法论", "综合榜 · 专项榜 · 防刷榜验证", f"{counts['02']} 条"),
-            "03": ("03", "个人助理与智能体", "对话 · 办公 · 开源 Agent", f"{counts['03']} 条"),
-            "04": ("04", "多模态内容生成", "视频 · 图像 · 语音 · 音乐", f"{counts['04']} 条"),
-            "05": ("05", "世界模型与具身", "JEPA · 机器人 · 自动驾驶", f"{counts['05']} 条"),
-            "06": ("06", "AI for Science", "蛋白 · 科研 · AlphaFold", f"{counts['06']} 条"),
-            "07": ("07", "开源生态与工程开发", "开源枢纽 · 数据训练 · MCP 协议", f"{counts['07']} 条"),
-            "08": ("08", "算力、芯片与基建", "GPU 基准 · 算力趋势 · 供应链", f"{counts['08']} 条"),
-            "09": ("09", "论文、里程碑与学习", "前沿论文 + 15 篇奠基名作", f"{counts['09']} 条"),
-            "10": ("10", "行业、安全与治理", "高信噪比博客 · 安全评测", f"{counts['10']} 条"),
+            "01": ("01", "基础模型与厂商", "OpenAI · Anthropic · DeepMind · DeepSeek · 字节 Seed 等", f"{counts['01']} 条"),
+            "02": ("02", "榜单、评测与方法论", "AA · Fidian · TBS · Arena · Collina 防刷榜验证", f"{counts['02']} 条"),
+            "03": ("03", "个人助理与智能体", "对话 · 办公 · OpenClaw", f"{counts['03']} 条"),
+            "04": ("04", "多模态内容生成", "Veo · Seedance · 可灵", f"{counts['04']} 条"),
+            "05": ("05", "世界模型与具身", "JEPA · 机器人 · FSD", f"{counts['05']} 条"),
+            "06": ("06", "AI for Science", "AlphaFold · ESM · 科研", f"{counts['06']} 条"),
+            "07": ("07", "开源生态、数据与工程开发", "Hugging Face · 数据集 · 训练指南 · MCP 协议与框架", f"{counts['07']} 条"),
+            "08": ("08", "算力、芯片与基础设施", "NVIDIA 硬件基准 · Epoch AI 算力研究 · SemiAnalysis", f"{counts['08']} 条"),
+            "09": ("09", "论文、里程碑与学习", "arXiv · HF Papers · 15 篇奠基名作（Transformer / RLVR）", f"{counts['09']} 条"),
+            "10": ("10", "行业、安全与治理", "Hacker News · 一线技术博客 · METR 安全评测与政策", f"{counts['10']} 条"),
         }
-        c09_tags = ["arXiv / HF Papers", "Transformer · RLVR", "JEPA · Scaling Laws"]
-        c10_tags = ["HN · 一线技术博客", "METR 前沿安全评测", "行业图谱与政策对比"]
         font_sans = "'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif"
 
     font_mono = "'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace"
 
-    def render_card(x: int, y: int, w: int, h: int, cid: str, accent: str) -> str:
+    def render_card(x: int, y: int, w: int, h: int, cid: str, accent: str, title_size: int = 18) -> str:
         num, title, sub, badge = cards[cid]
+        badge_w = 68 if lang == "en" else 56
         return f"""    <g transform="translate({x},{y})">
-      <rect width="{w}" height="{h}" rx="10" fill="#0F172A" fill-opacity="0.92" stroke="{accent}" stroke-opacity="0.45" stroke-width="1.2"/>
-      <rect x="0" y="10" width="3.5" height="{h - 20}" rx="2" fill="{accent}"/>
-      <text x="14" y="25" font-family="{font_mono}" font-size="11" font-weight="700" fill="{accent}">{num}</text>
-      <rect x="{w - 66}" y="11" width="54" height="18" rx="9" fill="{accent}" fill-opacity="0.14"/>
-      <text x="{w - 39}" y="23.5" text-anchor="middle" font-family="{font_mono}" font-size="9.5" fill="{accent}">{badge}</text>
-      <text x="14" y="54" font-family="{font_sans}" font-size="14.5" font-weight="700" fill="#F8FAFC">{title}</text>
-      <text x="14" y="76" font-family="{font_sans}" font-size="11" fill="#94A3B8">{sub}</text>
+      <rect width="{w}" height="{h}" rx="10" fill="#162033" stroke="#334155" stroke-width="1.5"/>
+      <rect x="0" y="0" width="5" height="{h}" rx="2.5" fill="{accent}"/>
+      <text x="16" y="25" font-family="{font_mono}" font-size="13" font-weight="800" fill="{accent}">{num}</text>
+      <rect x="{w - badge_w - 10}" y="10" width="{badge_w}" height="21" rx="10.5" fill="{accent}" fill-opacity="0.2" stroke="{accent}" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="{w - badge_w / 2 - 10:.1f}" y="24.5" text-anchor="middle" font-family="{font_mono}" font-size="11" font-weight="700" fill="#FFFFFF">{badge}</text>
+      <text x="16" y="55" font-family="{font_sans}" font-size="{title_size}" font-weight="800" fill="#FFFFFF">{title}</text>
+      <text x="16" y="79" font-family="{font_sans}" font-size="13" font-weight="500" fill="#CBD5E1">{sub}</text>
     </g>"""
 
-    def render_meta_card(x: int, y: int, w: int, h: int, cid: str, accent: str, tags: list[str]) -> str:
-        num, title, sub, badge = cards[cid]
-        tag_svg = []
-        for i, t in enumerate(tags):
-            ty = 98 + i * 28
-            tag_svg.append(
-                f'      <rect x="14" y="{ty}" width="{w - 28}" height="22" rx="5" fill="#1E293B" fill-opacity="0.75" stroke="{accent}" stroke-opacity="0.22"/>\n'
-                f'      <text x="24" y="{ty + 14.5}" font-family="{font_mono}" font-size="10.5" fill="#CBD5E1">&gt; {t}</text>'
-            )
-        tags_block = "\n".join(tag_svg)
-        return f"""    <g transform="translate({x},{y})">
-      <rect width="{w}" height="{h}" rx="10" fill="#0F172A" fill-opacity="0.92" stroke="{accent}" stroke-opacity="0.45" stroke-width="1.2"/>
-      <rect x="0" y="12" width="3.5" height="{h - 24}" rx="2" fill="{accent}"/>
-      <text x="14" y="26" font-family="{font_mono}" font-size="11" font-weight="700" fill="{accent}">{num}</text>
-      <rect x="{w - 66}" y="12" width="54" height="18" rx="9" fill="{accent}" fill-opacity="0.14"/>
-      <text x="{w - 39}" y="24.5" text-anchor="middle" font-family="{font_mono}" font-size="9.5" fill="{accent}">{badge}</text>
-      <text x="14" y="55" font-family="{font_sans}" font-size="15" font-weight="700" fill="#F8FAFC">{title}</text>
-      <text x="14" y="76" font-family="{font_sans}" font-size="11" fill="#94A3B8">{sub}</text>
-{tags_block}
-    </g>"""
-
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 640" width="1120" height="640" role="img" aria-label="AI Landscape Architecture Map">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 726" width="960" height="726" role="img" aria-label="AI Landscape Architecture Map">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#070B14"/>
-      <stop offset="55%" stop-color="#0B1222"/>
-      <stop offset="100%" stop-color="#0D162B"/>
-    </linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1" fill="#334155" fill-opacity="0.45"/>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#334155" fill-opacity="0.5"/>
     </pattern>
-    <linearGradient id="topGlow" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.7"/>
-      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.7"/>
-      <stop offset="100%" stop-color="#34D399" stop-opacity="0.7"/>
-    </linearGradient>
-    <marker id="arrowCyan" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22D3EE"/>
     </marker>
-    <marker id="arrowViolet" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
-    </marker>
-    <marker id="arrowAmber" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24"/>
+    <marker id="arrViolet" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A5B4FC"/>
     </marker>
   </defs>
 
-  <!-- Outer Frame -->
-  <rect x="0" y="0" width="1120" height="640" rx="18" fill="url(#bg)"/>
-  <rect x="0" y="0" width="1120" height="640" rx="18" fill="url(#grid)"/>
-  <rect x="1" y="1" width="1118" height="638" rx="17" fill="none" stroke="url(#topGlow)" stroke-opacity="0.45" stroke-width="1.5"/>
+  <!-- Canvas -->
+  <rect x="0" y="0" width="960" height="726" rx="16" fill="#0B1120"/>
+  <rect x="0" y="0" width="960" height="726" rx="16" fill="url(#dots)"/>
+  <rect x="1.5" y="1.5" width="957" height="723" rx="15" fill="none" stroke="#334155" stroke-width="2"/>
 
-  <!-- Terminal Chrome Bar -->
-  <rect x="1" y="1" width="1118" height="46" rx="17" fill="#0F172A" fill-opacity="0.88"/>
-  <line x1="1" y1="47" x2="1119" y2="47" stroke="#1E293B" stroke-width="1"/>
-  <circle cx="28" cy="24" r="5.5" fill="#EF4444" fill-opacity="0.85"/>
-  <circle cx="46" cy="24" r="5.5" fill="#F59E0B" fill-opacity="0.85"/>
-  <circle cx="64" cy="24" r="5.5" fill="#10B981" fill-opacity="0.85"/>
-  <text x="86" y="28" font-family="{font_mono}" font-size="12.5" font-weight="600" fill="#E2E8F0">ai-landscape-kit // architecture.map</text>
-  <rect x="836" y="12" width="260" height="24" rx="12" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.3"/>
-  <text x="966" y="28" text-anchor="middle" font-family="{font_mono}" font-size="10.5" fill="#7DD3FC">{header_right}</text>
+  <!-- Terminal Header -->
+  <rect x="1.5" y="1.5" width="957" height="48" rx="15" fill="#111A2E"/>
+  <line x1="1.5" y1="50" x2="958.5" y2="50" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="28" cy="26" r="6" fill="#F87171"/>
+  <circle cx="48" cy="26" r="6" fill="#FBBF24"/>
+  <circle cx="68" cy="26" r="6" fill="#34D399"/>
+  <text x="90" y="31" font-family="{font_mono}" font-size="14" font-weight="700" fill="#F8FAFC">ai-landscape-kit // architecture.map</text>
+  <rect x="694" y="12" width="246" height="27" rx="13.5" fill="#1E293B" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="1.2"/>
+  <text x="817" y="30" text-anchor="middle" font-family="{font_mono}" font-size="12" font-weight="700" fill="#67E8F9">{header_right}</text>
 
   <!-- LAYER 03: Applications & Physical World -->
-  <rect x="30" y="68" width="792" height="156" rx="12" fill="#0C192C" fill-opacity="0.65" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2"/>
-  <text x="46" y="92" font-family="{font_mono}" font-size="11.5" font-weight="700" fill="#38BDF8">{l3_title}</text>
-{render_card(46, 108, 181, 98, "03", "#38BDF8")}
-{render_card(239, 108, 181, 98, "04", "#38BDF8")}
-{render_card(432, 108, 181, 98, "05", "#38BDF8")}
-{render_card(625, 108, 181, 98, "06", "#38BDF8")}
+  <rect x="20" y="64" width="920" height="146" rx="12" fill="#0E1A2B" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="34" y="88" font-family="{font_mono}" font-size="13.5" font-weight="800" fill="#22D3EE">{l3_title}</text>
+{render_card(34, 102, 214, 94, "03", "#22D3EE", 17)}
+{render_card(260, 102, 214, 94, "04", "#22D3EE", 17)}
+{render_card(486, 102, 214, 94, "05", "#22D3EE", 17)}
+{render_card(712, 102, 214, 94, "06", "#22D3EE", 17)}
 
-  <!-- Connectors: Layer 02 -> Layer 03 -->
-  <line x1="230" y1="256" x2="230" y2="228" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.75" marker-end="url(#arrowCyan)"/>
-  <line x1="426" y1="256" x2="426" y2="228" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.75" marker-end="url(#arrowCyan)"/>
-  <line x1="622" y1="256" x2="622" y2="228" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.75" marker-end="url(#arrowCyan)"/>
+  <!-- Arrows: Layer 02 -> Layer 03 -->
+  <line x1="250" y1="236" x2="250" y2="213" stroke="#22D3EE" stroke-width="2.2" marker-end="url(#arrCyan)"/>
+  <line x1="480" y1="236" x2="480" y2="213" stroke="#22D3EE" stroke-width="2.2" marker-end="url(#arrCyan)"/>
+  <line x1="710" y1="236" x2="710" y2="213" stroke="#22D3EE" stroke-width="2.2" marker-end="url(#arrCyan)"/>
 
   <!-- LAYER 02: Intelligence Core & Measurement -->
-  <rect x="30" y="260" width="792" height="156" rx="12" fill="#15132B" fill-opacity="0.72" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.3"/>
-  <text x="46" y="284" font-family="{font_mono}" font-size="11.5" font-weight="700" fill="#A78BFA">{l2_title}</text>
-{render_card(46, 300, 352, 98, "01", "#A78BFA")}
-  <line x1="406" y1="349" x2="446" y2="349" stroke="#A78BFA" stroke-width="2" marker-start="url(#arrowViolet)" marker-end="url(#arrowViolet)"/>
-{render_card(454, 300, 352, 98, "02", "#A78BFA")}
+  <rect x="20" y="238" width="920" height="146" rx="12" fill="#151833" stroke="#818CF8" stroke-opacity="0.7" stroke-width="1.8"/>
+  <text x="34" y="262" font-family="{font_mono}" font-size="13.5" font-weight="800" fill="#A5B4FC">{l2_title}</text>
+{render_card(34, 276, 418, 94, "01", "#A5B4FC", 19)}
+  <line x1="460" y1="323" x2="500" y2="323" stroke="#A5B4FC" stroke-width="2.5" marker-start="url(#arrViolet)" marker-end="url(#arrViolet)"/>
+{render_card(508, 276, 418, 94, "02", "#A5B4FC", 19)}
 
-  <!-- Connectors: Layer 01 -> Layer 02 -->
-  <line x1="230" y1="448" x2="230" y2="420" stroke="#A78BFA" stroke-width="1.8" stroke-opacity="0.75" marker-end="url(#arrowViolet)"/>
-  <line x1="622" y1="448" x2="622" y2="420" stroke="#A78BFA" stroke-width="1.8" stroke-opacity="0.75" marker-end="url(#arrowViolet)"/>
+  <!-- Arrows: Layer 01 -> Layer 02 -->
+  <line x1="250" y1="410" x2="250" y2="387" stroke="#A5B4FC" stroke-width="2.2" marker-end="url(#arrViolet)"/>
+  <line x1="710" y1="410" x2="710" y2="387" stroke="#A5B4FC" stroke-width="2.2" marker-end="url(#arrViolet)"/>
 
   <!-- LAYER 01: Engineering & Compute Base -->
-  <rect x="30" y="452" width="792" height="156" rx="12" fill="#0B1E1E" fill-opacity="0.65" stroke="#34D399" stroke-opacity="0.35" stroke-width="1.2"/>
-  <text x="46" y="476" font-family="{font_mono}" font-size="11.5" font-weight="700" fill="#34D399">{l1_title}</text>
-{render_card(46, 492, 372, 98, "07", "#34D399")}
-{render_card(434, 492, 372, 98, "08", "#34D399")}
+  <rect x="20" y="412" width="920" height="146" rx="12" fill="#0C2020" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.5"/>
+  <text x="34" y="436" font-family="{font_mono}" font-size="13.5" font-weight="800" fill="#34D399">{l1_title}</text>
+{render_card(34, 450, 440, 94, "07", "#34D399", 19)}
+{render_card(486, 450, 440, 94, "08", "#34D399", 19)}
 
-  <!-- Cross-Cutting Connectors (Meta -> Stack) -->
-  <line x1="852" y1="154" x2="826" y2="154" stroke="#FBBF24" stroke-width="1.6" stroke-dasharray="4 4" stroke-opacity="0.8" marker-end="url(#arrowAmber)"/>
-  <line x1="852" y1="349" x2="826" y2="349" stroke="#FBBF24" stroke-width="1.6" stroke-dasharray="4 4" stroke-opacity="0.8" marker-end="url(#arrowAmber)"/>
-  <line x1="852" y1="530" x2="826" y2="530" stroke="#FBBF24" stroke-width="1.6" stroke-dasharray="4 4" stroke-opacity="0.8" marker-end="url(#arrowAmber)"/>
-
-  <!-- RIGHT RAIL: Cross-Cutting Knowledge & Guardrails -->
-  <rect x="854" y="68" width="236" height="540" rx="12" fill="#1C1917" fill-opacity="0.65" stroke="#FBBF24" stroke-opacity="0.38" stroke-width="1.2"/>
-  <text x="870" y="92" font-family="{font_mono}" font-size="11.5" font-weight="700" fill="#FBBF24">{meta_title}</text>
-{render_meta_card(870, 114, 204, 212, "09", "#FBBF24", c09_tags)}
-{render_meta_card(870, 362, 204, 212, "10", "#FBBF24", c10_tags)}
+  <!-- CROSS-CUTTING: Knowledge & Guardrails -->
+  <rect x="20" y="572" width="920" height="136" rx="12" fill="#1F1912" stroke="#FBBF24" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="34" y="596" font-family="{font_mono}" font-size="13.5" font-weight="800" fill="#FCD34D">{meta_title}</text>
+{render_card(34, 608, 440, 88, "09", "#FBBF24", 18)}
+{render_card(486, 608, 440, 88, "10", "#FBBF24", 18)}
 </svg>
 """
 
@@ -306,16 +310,13 @@ def build_readme_md(catalog: dict, lang: str) -> str:
         switcher = "\n".join(
             [
                 '<p align="center">',
-                '  <a href="./README.md"><img src="https://img.shields.io/badge/Language-English-1f6feb?style=for-the-badge" alt="English" /></a>',
-                '  <a href="./README.zh-CN.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87%E7%89%88-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87_%E2%9E%A1-e11d48?style=for-the-badge" alt="简体中文" /></a>',
+                '  <a href="./README.zh-CN.md"><img src="./assets/switch-to-zh.svg" alt="切换至简体中文版" width="100%" /></a>',
                 "</p>",
                 '<p align="center">',
-                '  <a href="./bookmarks.html"><img src="https://img.shields.io/badge/Bookmarks-English_HTML-0ea5e9?style=flat-square" alt="English Bookmarks" /></a>',
-                '  <a href="./bookmarks.zh-CN.html"><img src="https://img.shields.io/badge/%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B9%A6%E7%AD%BE-%E4%B8%AD%E6%96%87_HTML-10b981?style=flat-square" alt="中文书签" /></a>',
-                '  <a href="./feeds.opml"><img src="https://img.shields.io/badge/RSS_Feeds-feeds.opml-f59e0b?style=flat-square" alt="RSS OPML" /></a>',
+                '  <a href="./bookmarks.html"><img src="https://img.shields.io/badge/Bookmarks-English_HTML-0ea5e9?style=for-the-badge" alt="English Bookmarks" /></a>',
+                '  <a href="./bookmarks.zh-CN.html"><img src="https://img.shields.io/badge/%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B9%A6%E7%AD%BE-%E4%B8%AD%E6%96%87_HTML-10b981?style=for-the-badge" alt="中文书签" /></a>',
+                '  <a href="./feeds.opml"><img src="https://img.shields.io/badge/RSS_Feeds-feeds.opml-f59e0b?style=for-the-badge" alt="RSS OPML" /></a>',
                 "</p>",
-                "",
-                "> 🇨🇳 **中文读者提示**：点击上方红色 **「中文版 · 简体中文」** 按钮可切换至完整中文指南与中文书签下载说明。",
             ]
         )
         stats = (
@@ -375,13 +376,12 @@ def build_readme_md(catalog: dict, lang: str) -> str:
         switcher = "\n".join(
             [
                 '<p align="center">',
-                '  <a href="./README.zh-CN.md"><img src="https://img.shields.io/badge/%E5%BD%93%E5%89%8D%E8%AF%AD%E8%A8%80-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-1f6feb?style=for-the-badge" alt="简体中文" /></a>',
-                '  <a href="./README.md"><img src="https://img.shields.io/badge/English_Version-Switch_%E2%9E%A1-475569?style=for-the-badge" alt="English" /></a>',
+                '  <a href="./README.md"><img src="./assets/switch-to-en.svg" alt="Switch to English" width="100%" /></a>',
                 "</p>",
                 '<p align="center">',
-                '  <a href="./bookmarks.zh-CN.html"><img src="https://img.shields.io/badge/%E4%B8%80%E9%94%AE%E8%8E%B7%E5%8F%96-%E4%B8%AD%E6%96%87%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B9%A6%E7%AD%BE_HTML-10b981?style=flat-square" alt="中文书签" /></a>',
-                '  <a href="./bookmarks.html"><img src="https://img.shields.io/badge/English_Bookmarks-HTML-0ea5e9?style=flat-square" alt="English Bookmarks" /></a>',
-                '  <a href="./feeds.opml"><img src="https://img.shields.io/badge/%E4%B8%80%E9%94%AE%E8%8E%B7%E5%8F%96-RSS_%E8%AE%A2%E9%98%85%E6%BA%90_OPML-f59e0b?style=flat-square" alt="RSS OPML" /></a>',
+                '  <a href="./bookmarks.zh-CN.html"><img src="https://img.shields.io/badge/%E4%B8%80%E9%94%AE%E8%8E%B7%E5%8F%96-%E4%B8%AD%E6%96%87%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B9%A6%E7%AD%BE_HTML-10b981?style=for-the-badge" alt="中文书签" /></a>',
+                '  <a href="./bookmarks.html"><img src="https://img.shields.io/badge/English_Bookmarks-HTML-0ea5e9?style=for-the-badge" alt="English Bookmarks" /></a>',
+                '  <a href="./feeds.opml"><img src="https://img.shields.io/badge/%E4%B8%80%E9%94%AE%E8%8E%B7%E5%8F%96-RSS_%E8%AE%A2%E9%98%85%E6%BA%90_OPML-f59e0b?style=for-the-badge" alt="RSS OPML" /></a>',
                 "</p>",
             ]
         )
@@ -520,6 +520,8 @@ def main() -> None:
         "feeds.opml": build_feeds_opml(catalog),
         "assets/landscape-map-en.svg": build_landscape_svg(catalog, "en"),
         "assets/landscape-map-zh.svg": build_landscape_svg(catalog, "zh"),
+        "assets/switch-to-zh.svg": build_lang_switch_svg("zh"),
+        "assets/switch-to-en.svg": build_lang_switch_svg("en"),
     }
 
     for filename, content in outputs.items():
