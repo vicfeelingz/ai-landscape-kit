@@ -5,13 +5,12 @@
 # AI 全景信息系统（AI Landscape Kit）
 
 <p align="center">
-  <a href="./README.zh-CN.md"><img src="https://img.shields.io/badge/%E5%BD%93%E5%89%8D%E8%AF%AD%E8%A8%80-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-1f6feb?style=for-the-badge" alt="简体中文" /></a>
-  <a href="./README.md"><img src="https://img.shields.io/badge/English_Version-Switch_%E2%9E%A1-475569?style=for-the-badge" alt="English" /></a>
+  <a href="./README.md"><img src="./assets/switch-to-en.svg" alt="Switch to English" width="100%" /></a>
 </p>
 <p align="center">
-  <a href="./bookmarks.zh-CN.html"><img src="https://img.shields.io/badge/%E4%B8%80%E9%94%AE%E8%8E%B7%E5%8F%96-%E4%B8%AD%E6%96%87%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B9%A6%E7%AD%BE_HTML-10b981?style=flat-square" alt="中文书签" /></a>
-  <a href="./bookmarks.html"><img src="https://img.shields.io/badge/English_Bookmarks-HTML-0ea5e9?style=flat-square" alt="English Bookmarks" /></a>
-  <a href="./feeds.opml"><img src="https://img.shields.io/badge/%E4%B8%80%E9%94%AE%E8%8E%B7%E5%8F%96-RSS_%E8%AE%A2%E9%98%85%E6%BA%90_OPML-f59e0b?style=flat-square" alt="RSS OPML" /></a>
+  <a href="./bookmarks.zh-CN.html"><img src="https://img.shields.io/badge/%E4%B8%80%E9%94%AE%E8%8E%B7%E5%8F%96-%E4%B8%AD%E6%96%87%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B9%A6%E7%AD%BE_HTML-10b981?style=for-the-badge" alt="中文书签" /></a>
+  <a href="./bookmarks.html"><img src="https://img.shields.io/badge/English_Bookmarks-HTML-0ea5e9?style=for-the-badge" alt="English Bookmarks" /></a>
+  <a href="./feeds.opml"><img src="https://img.shields.io/badge/%E4%B8%80%E9%94%AE%E8%8E%B7%E5%8F%96-RSS_%E8%AE%A2%E9%98%85%E6%BA%90_OPML-f59e0b?style=for-the-badge" alt="RSS OPML" /></a>
 </p>
 
 > 精炼、高信噪比的 AI 领域全景起点：一份 catalog.json，同步生成中英文浏览器书签（bookmarks.html）、RSS 订阅源（feeds.opml）与双语全景地图。
