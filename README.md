@@ -47,7 +47,7 @@ Currently curated: **10 categories** · **111 primary entries** · **14 high-sig
 > **Tip**: Click any category header below to expand or collapse its links (`01` is expanded by default).
 
 <details open>
-<summary><strong>01 Foundation Models &amp; Labs</strong> (17 entries · 1 radar) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></summary>
+<summary><h3>01 Foundation Models &amp; Labs (17 entries · 1 radar) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></h3></summary>
 
 _The primary source of frontier intelligence: major foundation model labs and their official release hubs._
 
@@ -77,7 +77,7 @@ _The primary source of frontier intelligence: major foundation model labs and th
 </details>
 
 <details>
-<summary><strong>02 Benchmarks, Evals &amp; Methodology</strong> (10 entries · 2 radars) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></summary>
+<summary><h3>02 Benchmarks, Evals &amp; Methodology (10 entries · 2 radars) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></h3></summary>
 
 _How intelligence is measured—and how to audit benchmarks against Goodharting and verifier flaws._
 
@@ -108,7 +108,7 @@ _How intelligence is measured—and how to audit benchmarks against Goodharting 
 </details>
 
 <details>
-<summary><strong>03 Assistants &amp; Agents</strong> (20 entries · 1 radar) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></summary>
+<summary><h3>03 Assistants &amp; Agents (20 entries · 1 radar) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></h3></summary>
 
 _Human-facing AI products from conversational assistants to autonomous workplace, coding, and local open-source agents._
 
@@ -153,7 +153,7 @@ _Human-facing AI products from conversational assistants to autonomous workplace
 </details>
 
 <details>
-<summary><strong>04 Multimodal &amp; Creative Generation</strong> (8 entries) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></summary>
+<summary><h3>04 Multimodal &amp; Creative Generation (8 entries) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></h3></summary>
 
 _Leading platforms for image, video, speech, music, and next-gen multimodal creation._
 
@@ -171,7 +171,7 @@ _Leading platforms for image, video, speech, music, and next-gen multimodal crea
 </details>
 
 <details>
-<summary><strong>05 World Models &amp; Embodied AI</strong> (13 entries · 1 radar) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></summary>
+<summary><h3>05 World Models &amp; Embodied AI (13 entries · 1 radar) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></h3></summary>
 
 _AI entering the physical world: world models for understanding physics (brain), robotics & autonomous driving for acting in reality (body)._
 
@@ -204,7 +204,7 @@ _AI entering the physical world: world models for understanding physics (brain),
 </details>
 
 <details>
-<summary><strong>06 AI for Science</strong> (4 entries) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></summary>
+<summary><h3>06 AI for Science (4 entries) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></h3></summary>
 
 _AI accelerating biology, drug discovery, materials science, mathematics, and fundamental research._
 
@@ -218,7 +218,7 @@ _AI accelerating biology, drug discovery, materials science, mathematics, and fu
 </details>
 
 <details>
-<summary><strong>07 Open Source, Data &amp; Dev Stack</strong> (10 entries) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></summary>
+<summary><h3>07 Open Source, Data &amp; Dev Stack (10 entries) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></h3></summary>
 
 _Developer-facing engineering foundation spanning open model hubs, datasets, training playbooks, protocols, and agent harnesses._
 
@@ -245,7 +245,7 @@ _Developer-facing engineering foundation spanning open model hubs, datasets, tra
 </details>
 
 <details>
-<summary><strong>08 Compute, Chips &amp; Infrastructure</strong> (4 entries · 1 radar) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></summary>
+<summary><h3>08 Compute, Chips &amp; Infrastructure (4 entries · 1 radar) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></h3></summary>
 
 _The physical and economic foundation of AI: silicon, hardware benchmarks, compute scaling, and supply chains._
 
@@ -262,7 +262,7 @@ _The physical and economic foundation of AI: silicon, hardware benchmarks, compu
 </details>
 
 <details>
-<summary><strong>09 Research &amp; Landmark Papers</strong> (19 entries) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></summary>
+<summary><h3>09 Research &amp; Landmark Papers (19 entries) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></h3></summary>
 
 _Where breakthroughs originate: daily paper feeds alongside the paradigm-defining papers of modern AI._
 
@@ -298,7 +298,7 @@ _Where breakthroughs originate: daily paper feeds alongside the paradigm-definin
 </details>
 
 <details>
-<summary><strong>10 Industry, Safety &amp; Governance</strong> (6 entries · 3 radars) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></summary>
+<summary><h3>10 Industry, Safety &amp; Governance (6 entries · 3 radars) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></h3></summary>
 
 _High-signal technical blogs, builder communities, frontier safety evaluations, and AI policy._
 
