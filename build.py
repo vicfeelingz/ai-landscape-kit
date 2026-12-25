@@ -177,6 +177,36 @@ def build_banner_svg() -> str:
 """
 
 
+def build_expand_badge_svg(lang: str) -> str:
+    """Generate a compact, animated inline pill badge for collapsible <summary> headers."""
+    font_sans = "'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif"
+    if lang == "zh":
+        w, text, aria = 132, "点击展开 / 收起", "点击展开或收起"
+    else:
+        w, text, aria = 136, "Click to Toggle", "Click to expand or collapse"
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} 24" width="{w}" height="24" role="img" aria-label="{aria}">
+  <style>
+    @keyframes bounceY {{
+      0%, 100% {{ transform: translateY(0px); }}
+      50% {{ transform: translateY(2.5px); }}
+    }}
+    @keyframes glow {{
+      0%, 100% {{ opacity: 0.92; }}
+      50% {{ opacity: 1; }}
+    }}
+    .arr {{ animation: bounceY 1.15s ease-in-out infinite; }}
+    .bg {{ animation: glow 1.8s ease-in-out infinite; }}
+  </style>
+  <rect class="bg" x="0.5" y="1" width="{w - 1}" height="22" rx="11" fill="#2563EB" stroke="#93C5FD" stroke-width="1"/>
+  <g class="arr">
+    <path d="M 12 9 L 16.5 14 L 21 9" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="27" y="16" font-family="{font_sans}" font-size="11.5" font-weight="700" fill="#FFFFFF">{text}</text>
+</svg>
+"""
+
+
 def build_lang_switch_svg(target_lang: str) -> str:
     """Generate a high-visibility animated language-switch banner button SVG."""
     font_sans = "'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif"
@@ -555,17 +585,17 @@ def build_readme_md(catalog: dict, lang: str) -> str:
         radar_count = len(cat.get("radars", []))
         if lang == "en":
             radar_part = f" · {radar_count} radar{'s' if radar_count != 1 else ''}" if radar_count else ""
-            cue = "click to collapse / expand" if idx == 0 else "click to expand"
             summary_label = (
                 f"<strong>{html.escape(cat[name_key])}</strong>"
-                f" ({len(cat_items)} entries{radar_part}) — <em>{cue}</em>"
+                f" ({len(cat_items)} entries{radar_part}) &nbsp;"
+                f'<img src="./assets/badge-expand-en.svg" alt="Click to toggle" align="absmiddle" />'
             )
         else:
             radar_part = f" · {radar_count} 个雷达" if radar_count else ""
-            cue = "点击收起 / 展开" if idx == 0 else "点击展开"
             summary_label = (
                 f"<strong>{html.escape(cat[name_key])}</strong>"
-                f"（{len(cat_items)} 条{radar_part}）— <em>{cue}</em>"
+                f"（{len(cat_items)} 条{radar_part}）&nbsp;"
+                f'<img src="./assets/badge-expand-zh.svg" alt="点击展开或收起" align="absmiddle" />'
             )
 
         details_tag = "<details open>" if idx == 0 else "<details>"
@@ -618,6 +648,8 @@ def main() -> None:
         "assets/landscape-map-zh.svg": build_landscape_svg(catalog, "zh"),
         "assets/switch-to-zh.svg": build_lang_switch_svg("zh"),
         "assets/switch-to-en.svg": build_lang_switch_svg("en"),
+        "assets/badge-expand-zh.svg": build_expand_badge_svg("zh"),
+        "assets/badge-expand-en.svg": build_expand_badge_svg("en"),
     }
 
     for filename, content in outputs.items():
