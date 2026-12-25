@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.jpg" alt="AI Landscape Kit" width="100%" />
+</p>
+
 # AI Landscape Kit
 
 <p align="center">
