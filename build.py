@@ -265,11 +265,11 @@ def build_landscape_svg(catalog: dict, lang: str) -> str:
         total_feeds += sum(1 for _, it in items if it.get("rss"))
 
     if lang == "en":
-        header_right = f"10 LAYERS · {total_nodes} NODES · {total_feeds} RSS"
-        l3_title = "LAYER 03  ·  APPLICATIONS &amp; PHYSICAL WORLD"
-        l2_title = "LAYER 02  ·  INTELLIGENCE CORE &amp; MEASUREMENT"
-        l1_title = "LAYER 01  ·  ENGINEERING &amp; COMPUTE FOUNDATION"
-        meta_title = "CROSS-CUTTING  ·  KNOWLEDGE &amp; GUARDRAILS"
+        header_right = f"4 LAYERS · 10 CATEGORIES · {total_nodes} NODES"
+        l3_title = "APPLICATION LAYER  ·  PRODUCTS &amp; PHYSICAL WORLD"
+        l2_title = "CORE LAYER  ·  INTELLIGENCE &amp; MEASUREMENT"
+        l1_title = "FOUNDATION LAYER  ·  OPEN SOURCE &amp; COMPUTE"
+        meta_title = "META LAYER  ·  RESEARCH, INDUSTRY &amp; GUARDRAILS"
         rel_up_top = "POWERS APPLICATIONS &amp; PHYSICAL WORLD"
         rel_mid = "EVAL &amp; FEEDBACK"
         rel_up_core = "COMPUTE · DATA · DEV SUPPORT"
@@ -288,11 +288,11 @@ def build_landscape_svg(catalog: dict, lang: str) -> str:
         }
         font_sans = "'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif"
     else:
-        header_right = f"10 大类 · {total_nodes} 入口 · {total_feeds} RSS"
-        l3_title = "LAYER 03  ·  应用层与物理世界"
-        l2_title = "LAYER 02  ·  智能源头与评测尺子"
-        l1_title = "LAYER 01  ·  工程与物理底座"
-        meta_title = "横向支撑  ·  思想源头与安全护栏"
+        header_right = f"4 层架构 · 10 大类 · {total_nodes} 入口"
+        l3_title = "应用层  ·  产品生态与物理世界"
+        l2_title = "核心层  ·  智能源头与评测尺子"
+        l1_title = "底座层  ·  开源工程与算力基建"
+        meta_title = "横向层  ·  学术思想与安全护栏"
         rel_up_top = "能力赋能各类应用与物理世界"
         rel_mid = "评测与防刷榜反馈"
         rel_up_core = "算力 · 数据 · 开源工程支撑"
@@ -319,12 +319,12 @@ def build_landscape_svg(catalog: dict, lang: str) -> str:
         return f"""    <g transform="translate({x},{y})" filter="url(#cardShadow)">
       <rect width="{w}" height="{h}" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
       <rect x="0" y="0" width="6" height="{h}" rx="3" fill="{accent}"/>
-      <rect x="16" y="10" width="28" height="20" rx="5" fill="{pill_bg}"/>
-      <text x="30" y="24" text-anchor="middle" font-family="{font_mono}" font-size="12" font-weight="800" fill="{accent}">{num}</text>
-      <rect x="{w - badge_w - 10}" y="10" width="{badge_w}" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="{w - badge_w / 2 - 10:.1f}" y="23.5" text-anchor="middle" font-family="{font_mono}" font-size="11" font-weight="700" fill="#334155">{badge}</text>
-      <text x="16" y="55" font-family="{font_sans}" font-size="{title_size}" font-weight="800" fill="#0F172A">{title}</text>
-      <text x="16" y="79" font-family="{font_sans}" font-size="13" font-weight="500" fill="#334155">{sub}</text>
+      <rect x="15" y="9" width="36" height="24" rx="6" fill="{accent}"/>
+      <text x="33" y="26" text-anchor="middle" font-family="{font_mono}" font-size="15" font-weight="900" fill="#FFFFFF">{num}</text>
+      <rect x="{w - badge_w - 10}" y="10" width="{badge_w}" height="21" rx="10.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="{w - badge_w / 2 - 10:.1f}" y="24" text-anchor="middle" font-family="{font_mono}" font-size="11" font-weight="700" fill="#334155">{badge}</text>
+      <text x="16" y="58" font-family="{font_sans}" font-size="{title_size}" font-weight="800" fill="#0F172A">{title}</text>
+      <text x="16" y="81" font-family="{font_sans}" font-size="13" font-weight="500" fill="#334155">{sub}</text>
     </g>"""
 
     def render_flow_band(y_top: int, label: str, fill: str, marker_id: str, dashed: bool = False) -> str:
