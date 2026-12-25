@@ -4,7 +4,34 @@
 
 > 精炼、高信噪比的 AI 领域全景起点：一份 catalog.json，同步生成中英文浏览器书签（bookmarks.html）、RSS 订阅源（feeds.opml）与双语全景地图。
 
-当前收录：**10 大类** · **102 个精选一手入口** · **14 个高信噪比 RSS 源** · **9 个社区领域雷达**。
+当前收录：**10 大类** · **111 个精选一手入口** · **14 个高信噪比 RSS 源** · **9 个社区领域雷达**。
+
+## AI 全景架构图（Landscape Mapping）
+
+```mermaid
+flowchart TB
+    subgraph TOP["应用层与物理世界"]
+        C03["03 个人助理与智能体"]
+        C04["04 多模态与内容生成"]
+        C05["05 世界模型与具身智能"]
+        C06["06 AI for Science"]
+    end
+    subgraph CORE["智能源头与评测尺子"]
+        C01["01 基础模型与厂商"]
+        C02["02 榜单、评测与方法论"]
+        C01 <--> C02
+    end
+    subgraph BASE["工程与物理底座"]
+        C07["07 开源生态、数据与工程开发"]
+        C08["08 算力、芯片与基础设施"]
+    end
+    subgraph META["思想源头与外部护栏"]
+        C09["09 论文、里程碑与学习"]
+        C10["10 行业、安全与治理"]
+    end
+    BASE --> CORE --> TOP
+    META -.-> CORE
+```
 
 ## 为什么做这套信息系统？
 
@@ -27,24 +54,10 @@
 
 ## AI 全景目录（10 大类）
 
-### 01 个人助理与日常入口
+> **交互提示**：点击下方任意大类标题即可展开或收起明细（默认展开 `01`，其余按需点击查看）。
 
-_面向个人的高频对话与搜索入口，放在最顶部方便每天随手点开。_
-
-| 名称 | 定位 | RSS |
-| :--- | :--- | :---: |
-| [ChatGPT](https://chatgpt.com/) | OpenAI 对话助手与多模态工作台 | — |
-| [Claude](https://claude.ai/) | Anthropic 对话助手，长文本与编程体验突出 | — |
-| [Gemini](https://gemini.google.com/) | Google 多模态个人助理与 Workspace 集成入口 | — |
-| [Perplexity](https://www.perplexity.ai/) | AI 驱动的联网搜索与深度研究引擎 | — |
-| [Grok](https://grok.com/) | xAI 对话助手，深度结合实时信息流 | — |
-| [DeepSeek Chat](https://chat.deepseek.com/) | 深度求索对话入口，推理与性价比突出 | — |
-| [Kimi](https://www.kimi.com/) | 月之暗面长上下文对话与文档分析助手 | — |
-| [Qwen Chat](https://chat.qwen.ai/) | 阿里通义千问官方多模态对话平台 | — |
-| [Z.ai（智谱清言）](https://chat.z.ai/) | 智谱 GLM 官方国际对话入口 | — |
-| [Microsoft Copilot](https://copilot.microsoft.com/) | 微软生态 AI 助手 | — |
-
-### 02 基础模型与厂商
+<details open>
+<summary><strong>01 基础模型与厂商</strong>（17 条 · 1 个雷达）— <em>点击收起 / 展开</em></summary>
 
 _整个 AI 生态的智能源头。汇聚前沿基础模型实验室官网与一手发布阵地。_
 
@@ -71,7 +84,10 @@ _整个 AI 生态的智能源头。汇聚前沿基础模型实验室官网与一
 **延伸领域雷达（社区持续维护）**
 - **[Awesome-LLM（Hannibal046）](https://github.com/Hannibal046/Awesome-LLM)**: 社区维护的大模型论文、开源权重与工具总索引
 
-### 03 榜单、评测与方法论
+</details>
+
+<details>
+<summary><strong>02 榜单、评测与方法论</strong>（10 条 · 2 个雷达）— <em>点击展开</em></summary>
 
 _衡量智能的“尺子”以及防止刷榜失真的判分方法论。不按模态过度切碎，只保留权威主入口。_
 
@@ -99,37 +115,55 @@ _衡量智能的“尺子”以及防止刷榜失真的判分方法论。不按�
 - **[AI Agent Benchmark Compendium（philschmid）](https://github.com/philschmid/ai-agent-benchmark-compendium)**: 50+ 现代 AI Agent 评测基准速查手册
 - **[Awesome AI Benchmarks（FrontierMiningLab）](https://github.com/FrontierMiningLab/awesome-ai-benchmarks)**: 全领域 LLM / Agent / 物理 AI 基准地图
 
-### 04 智能体与开源开发
+</details>
 
-_让 AI 自主执行任务的 Agentic 生态，以及开源模型、协议、数据集与训练微调工具链。_
+<details>
+<summary><strong>03 个人助理与智能体</strong>（20 条 · 1 个雷达）— <em>点击展开</em></summary>
 
-#### 智能体 Agent / Agentic
+_面向人直接交互与替人干活的产品层：覆盖日常对话助理、云端/办公智能体，以及编码与本地开源智能体。_
+
+#### 对话助理（Assistants）
+
+| 名称 | 定位 | RSS |
+| :--- | :--- | :---: |
+| [ChatGPT](https://chatgpt.com/) | OpenAI 对话助手与多模态工作台 | — |
+| [Claude](https://claude.ai/) | Anthropic 对话助手，长文本与编程体验突出 | — |
+| [Gemini](https://gemini.google.com/) | Google 多模态个人助理与 Workspace 集成入口 | — |
+| [Perplexity](https://www.perplexity.ai/) | AI 驱动的联网搜索与深度研究引擎 | — |
+| [Grok](https://grok.com/) | xAI 对话助手，深度结合实时信息流 | — |
+| [DeepSeek Chat](https://chat.deepseek.com/) | 深度求索对话入口，推理与性价比突出 | — |
+| [Kimi](https://www.kimi.com/) | 月之暗面长上下文对话与文档分析助手 | — |
+| [Qwen Chat](https://chat.qwen.ai/) | 阿里通义千问官方多模态对话平台 | — |
+| [豆包 / 豆包工作（字节）](https://www.doubao.com/) | 字节旗舰 AI 助手，并融合飞书生态的豆包工作智能体入口 | — |
+| [Z.ai（智谱清言）](https://chat.z.ai/) | 智谱 GLM 官方国际对话入口 | — |
+| [Microsoft Copilot](https://copilot.microsoft.com/) | 微软生态 AI 助手 | — |
+
+#### 通用与办公智能体
+
+| 名称 | 定位 | RSS |
+| :--- | :--- | :---: |
+| [Meta Muse](https://muse.ai/) | Meta 独立个人 Agent，内置云端安全虚拟机执行长链路后台任务 | — |
+| [Manus](https://manus.im/) | 标志性云端通用自主执行 Agent（Butterfly Effect） | — |
+| [腾讯 WorkBuddy](https://www.workbuddy.cn/) | 腾讯全场景 AI 办公工作台，支持云端/本机双模式与远程派发任务 | — |
+| [阿里千问办公（QwenWork）](https://qwenwork.cn/) | 阿里一站式 AI 办公平台，深度打通钉钉上下文与第三方专业应用 | — |
+
+#### 编码与本地开源智能体
 
 | 名称 | 定位 | RSS |
 | :--- | :--- | :---: |
 | [Claude Code](https://www.anthropic.com/claude-code) | Anthropic 官方终端编码智能体 | — |
 | [OpenAI Codex](https://openai.com/codex/) | OpenAI 自主软件工程智能体 | — |
-| [Model Context Protocol（MCP）](https://modelcontextprotocol.io/) | 连接 AI 应用与外部工具/数据源的开放标准协议 | — |
+| [OpenClaw](https://github.com/openclaw/openclaw) | 开源本地个人 Agent 网关，打通多聊天软件、本地执行与 ClawHub 技能生态 | — |
+| [Hermes Agent（Nous Research）](https://github.com/NousResearch/hermes-agent) | Nous Research 开源自进化 Agent 运行时，具备跨会话持久记忆与自主技能迭代 | — |
 | [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | 极简轻量级 SWE 编码智能体开源实现 | — |
-| [LangGraph](https://github.com/langchain-ai/langgraph) | 有状态、可控循环的 Agent 工作流编排框架 | — |
-| [AutoGen](https://github.com/microsoft/autogen) | 微软多智能体协作框架 | — |
-| [CrewAI](https://github.com/crewAIInc/crewAI) | 面向角色分工的多智能体编排框架 | — |
-
-#### 开源社区、数据与训练
-
-| 名称 | 定位 | RSS |
-| :--- | :--- | :---: |
-| [Hugging Face](https://huggingface.co/) | 开源模型、数据集与 Demo 的核心枢纽 | [RSS](https://huggingface.co/blog/feed.xml) |
-| [Hugging Face Datasets](https://huggingface.co/datasets) | 公开训练与评测数据集仓库 | — |
-| [Smol Training Playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook) | 从零训练与微调现代语言模型的实战指南 | — |
-| [Transformers 文档](https://huggingface.co/docs/transformers) | 最广泛使用的开源模型推理与微调库文档 | — |
-| [Ollama](https://ollama.com/) | 本机一键运行开源大模型的轻量工具 | — |
-| [GitHub](https://github.com/) | 开源 AI 代码与前沿项目发源地 | — |
 
 **延伸领域雷达（社区持续维护）**
 - **[Awesome Agents（t-ai-labs）](https://github.com/t-ai-labs/awesome-agents)**: 开源智能体、终端代理与自动化框架目录
 
-### 05 多模态与内容生成
+</details>
+
+<details>
+<summary><strong>04 多模态与内容生成</strong>（8 条）— <em>点击展开</em></summary>
 
 _覆盖图像、视频、语音、音乐以及未来全模态实时交互创作工具。_
 
@@ -144,9 +178,12 @@ _覆盖图像、视频、语音、音乐以及未来全模态实时交互创作�
 | [ElevenLabs](https://elevenlabs.io/) | 高拟真 AI 语音合成、配音与实时对话引擎 | — |
 | [Suno](https://suno.com/) | 端到端 AI 音乐与歌曲创作平台 | — |
 
-### 06 世界模型与具身智能
+</details>
 
-_AI 走向物理世界的两条交汇主线：世界模型负责理解与预测物理规律（大脑），具身智能负责操作物理世界（身体）。_
+<details>
+<summary><strong>05 世界模型与具身智能</strong>（13 条 · 1 个雷达）— <em>点击展开</em></summary>
+
+_AI 走向物理世界的交汇主线：世界模型负责理解与预测物理规律（大脑），机器人与自动驾驶负责操作物理世界（身体）。_
 
 #### 世界模型与空间智能
 
@@ -159,20 +196,25 @@ _AI 走向物理世界的两条交汇主线：世界模型负责理解与预测�
 | [Google DeepMind Genie](https://deepmind.google/discover/blog/genie-2-a-large-scale-foundation-world-model/) | 生成式可交互基础世界模型路线 | — |
 | [NVIDIA Cosmos](https://developer.nvidia.com/cosmos) | 面向机器人与自动驾驶的物理 AI 世界基础模型平台 | — |
 
-#### 具身智能与机器人
+#### 具身智能、机器人与自动驾驶
 
 | 名称 | 定位 | RSS |
 | :--- | :--- | :---: |
+| [Tesla AI（FSD / Optimus）](https://www.tesla.com/AI) | 纯视觉端到端自动驾驶（FSD）神经网络、驾驶世界仿真与 Optimus 人形机器人 | — |
+| [Waymo Research](https://waymo.com/research/) | 多传感器融合、EMMA 自动驾驶多模态基础模型与 Robotaxi 规模化落地研究 | — |
+| [Wayve（GAIA 驾驶世界模型）](https://wayve.ai/gaia/) | 主打 Embodied AI 端到端自动驾驶与 GAIA 驾驶世界模型 | — |
 | [Figure AI](https://www.figure.ai/) | 通用人形机器人与视觉语言动作模型代表公司 | — |
 | [Boston Dynamics Atlas](https://bostondynamics.com/atlas/) | 高动态运动控制全电动人形机器人标杆 | — |
-| [Tesla AI / Optimus](https://www.tesla.com/AI) | 端到端自动驾驶与人形机器人量产路线 | — |
 | [宇树科技 Unitree](https://www.unitree.com/) | 四足与人形机器人硬件开源及普及化代表 | — |
 | [智元机器人 Agibot](https://agibot.com/) | 具身智能本体、开源数据集与大模型协同代表 | — |
 
 **延伸领域雷达（社区持续维护）**
 - **[Awesome-World-Models（NeuraLiying）](https://github.com/NeuraLiying/Awesome-World-Models)**: 持续追踪 340+ 篇世界模型与物理仿真论文
 
-### 07 AI for Science
+</details>
+
+<details>
+<summary><strong>06 AI for Science</strong>（4 条）— <em>点击展开</em></summary>
 
 _AI 驱动生物、制药、材料、数学与基础科学发现的长期赛道。_
 
@@ -183,7 +225,37 @@ _AI 驱动生物、制药、材料、数学与基础科学发现的长期赛道�
 | [AlphaFold 开源代码](https://github.com/google-deepmind/alphafold) | DeepMind 官方 AlphaFold 代码仓库 | — |
 | [ESM 蛋白质语言模型](https://github.com/facebookresearch/esm) | Meta 开源的进化尺度蛋白质语言模型家族 | — |
 
-### 08 算力、芯片与基础设施
+</details>
+
+<details>
+<summary><strong>07 开源生态、数据与工程开发</strong>（10 条）— <em>点击展开</em></summary>
+
+_贯穿全栈的开发者工程底座：开源模型枢纽、数据集、训练微调指南、协议与 Agent Harness 框架。_
+
+#### 开源枢纽、数据与训练
+
+| 名称 | 定位 | RSS |
+| :--- | :--- | :---: |
+| [Hugging Face](https://huggingface.co/) | 开源模型、数据集与 Demo 的核心枢纽 | [RSS](https://huggingface.co/blog/feed.xml) |
+| [Hugging Face Datasets](https://huggingface.co/datasets) | 公开训练与评测数据集仓库 | — |
+| [Smol Training Playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook) | 从零训练与微调现代语言模型的实战指南 | — |
+| [Transformers 文档](https://huggingface.co/docs/transformers) | 最广泛使用的开源模型推理与微调库文档 | — |
+| [Ollama](https://ollama.com/) | 本机一键运行开源大模型的轻量工具 | — |
+| [GitHub](https://github.com/) | 开源 AI 代码与前沿项目发源地 | — |
+
+#### 协议、框架与 Harness
+
+| 名称 | 定位 | RSS |
+| :--- | :--- | :---: |
+| [Model Context Protocol（MCP）](https://modelcontextprotocol.io/) | 连接 AI 应用与外部工具/数据源的开放标准协议 | — |
+| [LangGraph](https://github.com/langchain-ai/langgraph) | 有状态、可控循环的 Agent 工作流编排框架 | — |
+| [AutoGen](https://github.com/microsoft/autogen) | 微软多智能体协作框架 | — |
+| [CrewAI](https://github.com/crewAIInc/crewAI) | 面向角色分工的多智能体编排框架 | — |
+
+</details>
+
+<details>
+<summary><strong>08 算力、芯片与基础设施</strong>（4 条 · 1 个雷达）— <em>点击展开</em></summary>
 
 _AI 的物理与经济底座：芯片、硬件基准、算力趋势与半导体供应链研究。_
 
@@ -197,7 +269,10 @@ _AI 的物理与经济底座：芯片、硬件基准、算力趋势与半导体�
 **延伸领域雷达（社区持续维护）**
 - **[Awesome AI Infrastructure（awelist）](https://github.com/awelist/awesome-ai-infrastructure)**: 分布式训练、推理引擎与 MLOps 基础设施索引
 
-### 09 论文、里程碑与学习
+</details>
+
+<details>
+<summary><strong>09 论文、里程碑与学习</strong>（19 条）— <em>点击展开</em></summary>
 
 _思想与技术的源头：既包含日常追前沿的论文平台，也沉淀改变 AI 范式的里程碑经典论文。_
 
@@ -230,7 +305,10 @@ _思想与技术的源头：既包含日常追前沿的论文平台，也沉淀�
 | [DeepSeek-R1：纯强化学习激发推理（2025）](https://arxiv.org/abs/2501.12948) | 开源验证纯强化学习（RLVR）激发长思维链与自我反思能力 | — |
 | [V-JEPA 2：自监督视频世界模型（2025）](https://arxiv.org/abs/2506.09985) | 基于自监督视频表征预测的世界模型与机器人规划进展 | — |
 
-### 10 行业、安全与治理
+</details>
+
+<details>
+<summary><strong>10 行业、安全与治理</strong>（6 条 · 3 个雷达）— <em>点击展开</em></summary>
 
 _高信噪比技术洞察、一线工程师博客，以及前沿 AI 安全评测与政策护栏。_
 
@@ -254,6 +332,8 @@ _高信噪比技术洞察、一线工程师博客，以及前沿 AI 安全评测
 - **[Awesome AI Market Maps（joylarkin）](https://github.com/joylarkin/Awesome-AI-Market-Maps)**: 全球 VC 与研究机构的 AI 产业图谱合集
 - **[Awesome ML Blogs（antoinebrl）](https://github.com/antoinebrl/awesome-ml-blogs)**: 顶尖 AI 实验室与个人研究者博客目录
 - **[AI RSS Feeds（Alan Turing Institute）](https://github.com/alan-turing-institute/ai-rss-feeds)**: 图灵研究所维护的 AI 学术与新闻 RSS 列表
+
+</details>
 
 ---
 
