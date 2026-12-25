@@ -16,8 +16,10 @@ Currently curated: **10 categories** · **102 primary entries** · **14 high-sig
 
 1. **Import Browser Bookmarks (Chrome / Edge / Firefox / Safari)**:
    - Open your browser's Bookmark Manager -> **Import Bookmarks** -> select [`bookmarks.html`](./bookmarks.html) (English) or [`bookmarks.zh-CN.html`](./bookmarks.zh-CN.html) (Chinese).
+   - **Safe Updates**: Importing never touches your other bookmarks, but browsers append rather than replace. Keep this kit in its own `AI` folder; when upgrading to a new version, delete the old `AI` folder first, then re-import to avoid duplicates.
 2. **Import RSS Feeds (Zero Inbox Clutter)**:
    - In any RSS reader (Folo, NetNewsWire, Inoreader, Feedly, FreshRSS), choose **Import OPML** -> select [`feeds.opml`](./feeds.opml).
+   - **Safe Updates**: Most RSS readers automatically deduplicate by feed URL on re-import (and won't touch your other folders), though removed feeds need manual unsubscribing.
 3. **Customize Locally**:
    - Edit [`catalog.json`](./catalog.json) and run `python build.py`.
 
