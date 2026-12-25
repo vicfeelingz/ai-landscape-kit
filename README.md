@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="./assets/banner.jpg" alt="AI Landscape Kit" width="100%" />
+  <img src="./assets/banner.svg" alt="AI Landscape Kit · AI 全景信息系统" width="100%" />
 </p>
-
-# AI Landscape Kit
 
 <p align="center">
   <a href="./README.zh-CN.md"><img src="./assets/switch-to-zh.svg" alt="切换至简体中文版" width="100%" /></a>
