@@ -114,6 +114,69 @@ def build_feeds_opml(catalog: dict) -> str:
     return "\n".join(lines)
 
 
+def build_banner_svg() -> str:
+    """Generate a slim, high-craft bilingual hero banner SVG (960x176) to save vertical space."""
+    font_sans = "'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif"
+    font_mono = "'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace"
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 176" width="960" height="176" role="img" aria-label="AI Landscape Kit - AI 全景信息系统">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0D1528"/>
+      <stop offset="100%" stop-color="#111C38"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.8"/>
+    </linearGradient>
+    <pattern id="heroGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#334155" stroke-opacity="0.28" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="176" rx="16" fill="url(#heroBg)"/>
+  <rect x="0" y="0" width="960" height="176" rx="16" fill="url(#heroGrid)"/>
+  <rect x="1.5" y="1.5" width="957" height="173" rx="15" fill="none" stroke="url(#borderGrad)" stroke-width="1.8"/>
+
+  <!-- Left constellation -->
+  <g stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2">
+    <line x1="48" y1="42" x2="112" y2="86"/>
+    <line x1="112" y1="86" x2="62" y2="138"/>
+    <line x1="112" y1="86" x2="184" y2="54"/>
+    <line x1="184" y1="54" x2="162" y2="132"/>
+    <line x1="62" y1="138" x2="162" y2="132"/>
+  </g>
+  <circle cx="48" cy="42" r="4.5" fill="#A78BFA"/>
+  <circle cx="112" cy="86" r="6" fill="#22D3EE"/>
+  <circle cx="112" cy="86" r="11" fill="none" stroke="#22D3EE" stroke-opacity="0.4"/>
+  <circle cx="62" cy="138" r="4.5" fill="#FBBF24"/>
+  <circle cx="184" cy="54" r="4.5" fill="#34D399"/>
+  <circle cx="162" cy="132" r="5" fill="#818CF8"/>
+
+  <!-- Right constellation -->
+  <g stroke="#818CF8" stroke-opacity="0.45" stroke-width="1.2">
+    <line x1="912" y1="40" x2="844" y2="90"/>
+    <line x1="844" y1="90" x2="898" y2="138"/>
+    <line x1="844" y1="90" x2="774" y2="54"/>
+    <line x1="774" y1="54" x2="796" y2="132"/>
+    <line x1="898" y1="138" x2="796" y2="132"/>
+  </g>
+  <circle cx="912" cy="40" r="4.5" fill="#22D3EE"/>
+  <circle cx="844" cy="90" r="6" fill="#A78BFA"/>
+  <circle cx="844" cy="90" r="11" fill="none" stroke="#A78BFA" stroke-opacity="0.4"/>
+  <circle cx="898" cy="138" r="4.5" fill="#FBBF24"/>
+  <circle cx="774" cy="54" r="4.5" fill="#34D399"/>
+  <circle cx="796" cy="132" r="5" fill="#22D3EE"/>
+
+  <!-- Centered Bilingual Title -->
+  <text x="480" y="76" text-anchor="middle" font-family="{font_sans}" font-size="40" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">AI Landscape Kit</text>
+  <text x="480" y="114" text-anchor="middle" font-family="{font_sans}" font-size="22" font-weight="700" fill="#7DD3FC">AI 全景信息系统</text>
+  <text x="480" y="146" text-anchor="middle" font-family="{font_mono}" font-size="13" font-weight="600" fill="#94A3B8">Bookmarks  ·  RSS Feeds  ·  Landscape Map</text>
+</svg>
+"""
+
+
 def build_lang_switch_svg(target_lang: str) -> str:
     """Generate a high-visibility animated language-switch banner button SVG."""
     font_sans = "'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif"
@@ -441,10 +504,8 @@ def build_readme_md(catalog: dict, lang: str) -> str:
 
     lines = [
         '<p align="center">',
-        '  <img src="./assets/banner.jpg" alt="AI Landscape Kit" width="100%" />',
+        '  <img src="./assets/banner.svg" alt="AI Landscape Kit · AI 全景信息系统" width="100%" />',
         "</p>",
-        "",
-        f"# {catalog['title'][lang]}",
         "",
         switcher,
         "",
@@ -518,6 +579,7 @@ def main() -> None:
         "bookmarks.html": build_bookmarks_html(catalog, "en"),
         "bookmarks.zh-CN.html": build_bookmarks_html(catalog, "zh"),
         "feeds.opml": build_feeds_opml(catalog),
+        "assets/banner.svg": build_banner_svg(),
         "assets/landscape-map-en.svg": build_landscape_svg(catalog, "en"),
         "assets/landscape-map-zh.svg": build_landscape_svg(catalog, "zh"),
         "assets/switch-to-zh.svg": build_lang_switch_svg("zh"),
