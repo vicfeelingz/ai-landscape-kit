@@ -6,9 +6,9 @@
   <a href="./README.md"><img src="./assets/switch-to-en.svg" alt="Switch to English" width="100%" /></a>
 </p>
 <p align="center">
-  <a href="./bookmarks.zh-CN.html"><img src="https://img.shields.io/badge/%E4%B8%80%E9%94%AE%E8%8E%B7%E5%8F%96-%E4%B8%AD%E6%96%87%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B9%A6%E7%AD%BE_HTML-10b981?style=for-the-badge" alt="中文书签" /></a>
-  <a href="./bookmarks.html"><img src="https://img.shields.io/badge/English_Bookmarks-HTML-0ea5e9?style=for-the-badge" alt="English Bookmarks" /></a>
-  <a href="./feeds.opml"><img src="https://img.shields.io/badge/%E4%B8%80%E9%94%AE%E8%8E%B7%E5%8F%96-RSS_%E8%AE%A2%E9%98%85%E6%BA%90_OPML-f59e0b?style=for-the-badge" alt="RSS OPML" /></a>
+  <a href="https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/bookmarks.zh-CN.html"><img src="https://img.shields.io/badge/%E7%82%B9%E5%87%BB%E7%9B%B4%E6%8E%A5%E4%B8%8B%E8%BD%BD-%E4%B8%AD%E6%96%87%E4%B9%A6%E7%AD%BE_HTML-10b981?style=for-the-badge" alt="直接下载中文书签" /></a>
+  <a href="https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/bookmarks.html"><img src="https://img.shields.io/badge/Download-English_Bookmarks-0ea5e9?style=for-the-badge" alt="Download English Bookmarks" /></a>
+  <a href="https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds.opml"><img src="https://img.shields.io/badge/%E7%82%B9%E5%87%BB%E7%9B%B4%E6%8E%A5%E4%B8%8B%E8%BD%BD-RSS_%E8%AE%A2%E9%98%85%E6%BA%90_OPML-f59e0b?style=for-the-badge" alt="直接下载 RSS OPML" /></a>
 </p>
 
 > 精炼、高信噪比的 AI 领域全景起点：一份 catalog.json，同步生成中英文浏览器书签（bookmarks.html）、RSS 订阅源（feeds.opml）与双语全景地图。
@@ -29,12 +29,12 @@
 
 ## 5 分钟零门槛上手（不熟悉 GitHub 也能直接用）
 
-1. **下载并导入浏览器书签（Chrome / Edge / Firefox / Safari）**：
-   - **怎么下载文件**：点击 [`bookmarks.zh-CN.html`](./bookmarks.zh-CN.html)（中文版）或 [`bookmarks.html`](./bookmarks.html)（英文版）→ 进入预览页后，点**右上角的下载按钮（⬇ `Download raw file`）**保存到本地即可（不需要懂代码，也不用安装 Git）。
-   - **怎么导入浏览器**：打开浏览器书签管理器（Windows 按 `Ctrl+Shift+O`，Mac 按 `Cmd+Option+B`）→ 点击右上角菜单「导入书签」→ 选中刚下载的 `.html` 文件。
+1. **一键下载并导入浏览器书签（Chrome / Edge / Firefox / Safari）**：
+   - 点击直接下载到本地：[**`bookmarks.zh-CN.html`**（中文版）](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/bookmarks.zh-CN.html) 或 [**`bookmarks.html`**（英文版）](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/bookmarks.html)。
+   - 打开浏览器书签管理器（Windows 按 `Ctrl+Shift+O`，Mac 按 `Cmd+Option+B`）→ 点击右上角菜单「导入书签」→ 选中刚下载的 `.html` 文件。
    - **安全升级小贴士**：导入**绝不会影响你原有的其他书签**，但浏览器默认是“追加”而非覆盖。建议保持独立的 `AI` 文件夹；以后升级新版时，先删掉旧的 `AI` 文件夹再导入即可，零重复且同步增删。
-2. **下载并导入 RSS 订阅源（零邮箱污染、无算法推荐）**：
-   - 点击 [`feeds.opml`](./feeds.opml) → 同样点右上角下载图标（⬇）保存文件。
+2. **一键下载并导入 RSS 订阅源（零邮箱污染、无算法推荐）**：
+   - 点击直接下载到本地：[**`feeds.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds.opml)。
    - 在任意 RSS 阅读器（如 Folo / NetNewsWire / Inoreader / Feedly）中选择「导入 OPML」→ 选中 `feeds.opml`。
    - **安全升级小贴士**：主流 RSS 阅读器重复导入时会自动按链接去重，不会打乱你原有的其他分组；若新版移除了个别旧源，手动取消订阅即可。
 3. **本地维护与二次定制（可选，面向开发者）**：
