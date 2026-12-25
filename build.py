@@ -127,7 +127,21 @@ def build_readme_md(catalog: dict, lang: str) -> str:
         total_feeds += sum(1 for _, it in items if it.get("rss"))
 
     if lang == "en":
-        switcher = "**English** | [简体中文](./README.zh-CN.md)"
+        switcher = "\n".join(
+            [
+                '<p align="center">',
+                '  <a href="./README.md"><img src="https://img.shields.io/badge/Language-English-1f6feb?style=for-the-badge" alt="English" /></a>',
+                '  <a href="./README.zh-CN.md"><img src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87%E7%89%88-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87_%E2%9E%A1-e11d48?style=for-the-badge" alt="简体中文" /></a>',
+                "</p>",
+                '<p align="center">',
+                '  <a href="./bookmarks.html"><img src="https://img.shields.io/badge/Bookmarks-English_HTML-0ea5e9?style=flat-square" alt="English Bookmarks" /></a>',
+                '  <a href="./bookmarks.zh-CN.html"><img src="https://img.shields.io/badge/%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B9%A6%E7%AD%BE-%E4%B8%AD%E6%96%87_HTML-10b981?style=flat-square" alt="中文书签" /></a>',
+                '  <a href="./feeds.opml"><img src="https://img.shields.io/badge/RSS_Feeds-feeds.opml-f59e0b?style=flat-square" alt="RSS OPML" /></a>',
+                "</p>",
+                "",
+                "> 🇨🇳 **中文读者提示**：点击上方红色 **「中文版 · 简体中文」** 按钮可切换至完整中文指南与中文书签下载说明。",
+            ]
+        )
         stats = (
             f"Currently curated: **{len(catalog['categories'])} categories** · "
             f"**{total_bookmarks} primary entries** · "
@@ -168,13 +182,15 @@ def build_readme_md(catalog: dict, lang: str) -> str:
             "- **Less Is More**: Instead of an ever-growing list of 1,000+ links, each category stays tight and primary-source first. Deeper exploration is delegated to maintained community `[Radar]` Awesome Lists at the bottom of each section.",
             "- **Single Source of Truth**: Edit [`catalog.json`](./catalog.json) once and run `python build.py` (zero dependencies) to regenerate both English & Chinese READMEs, browser bookmark files, and `feeds.opml`.",
             "",
-            "## 5-Minute Quickstart",
+            "## 5-Minute Quickstart (Beginner-Friendly)",
             "",
-            "1. **Import Browser Bookmarks (Chrome / Edge / Firefox / Safari)**:",
-            "   - Open your browser's Bookmark Manager -> **Import Bookmarks** -> select [`bookmarks.html`](./bookmarks.html) (English) or [`bookmarks.zh-CN.html`](./bookmarks.zh-CN.html) (Chinese).",
+            "1. **Download & Import Browser Bookmarks (Chrome / Edge / Firefox / Safari)**:",
+            "   - Click [`bookmarks.html`](./bookmarks.html) (English) or [`bookmarks.zh-CN.html`](./bookmarks.zh-CN.html) (Chinese), then click the **Download raw file (⬇)** icon at the top-right corner of the file preview.",
+            "   - Open your browser's Bookmark Manager (`Ctrl+Shift+O` on Windows / `Cmd+Option+B` on Mac) -> **Import Bookmarks** -> choose the downloaded `.html` file.",
             "   - **Safe Updates**: Importing never touches your other bookmarks, but browsers append rather than replace. Keep this kit in its own `AI` folder; when upgrading to a new version, delete the old `AI` folder first, then re-import to avoid duplicates.",
-            "2. **Import RSS Feeds (Zero Inbox Clutter)**:",
-            "   - In any RSS reader (Folo, NetNewsWire, Inoreader, Feedly, FreshRSS), choose **Import OPML** -> select [`feeds.opml`](./feeds.opml).",
+            "2. **Download & Import RSS Feeds (Zero Inbox Clutter)**:",
+            "   - Open [`feeds.opml`](./feeds.opml) and click **Download raw file (⬇)** at top-right.",
+            "   - In any RSS reader (Folo, NetNewsWire, Inoreader, Feedly, FreshRSS), choose **Import OPML** -> select `feeds.opml`.",
             "   - **Safe Updates**: Most RSS readers automatically deduplicate by feed URL on re-import (and won't touch your other folders), though removed feeds need manual unsubscribing.",
             "3. **Customize Locally**:",
             "   - Edit [`catalog.json`](./catalog.json) and run `python build.py`.",
@@ -201,7 +217,19 @@ def build_readme_md(catalog: dict, lang: str) -> str:
             "",
         ]
     else:
-        switcher = "[English](./README.md) | **简体中文**"
+        switcher = "\n".join(
+            [
+                '<p align="center">',
+                '  <a href="./README.zh-CN.md"><img src="https://img.shields.io/badge/%E5%BD%93%E5%89%8D%E8%AF%AD%E8%A8%80-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-1f6feb?style=for-the-badge" alt="简体中文" /></a>',
+                '  <a href="./README.md"><img src="https://img.shields.io/badge/English_Version-Switch_%E2%9E%A1-475569?style=for-the-badge" alt="English" /></a>',
+                "</p>",
+                '<p align="center">',
+                '  <a href="./bookmarks.zh-CN.html"><img src="https://img.shields.io/badge/%E4%B8%80%E9%94%AE%E8%8E%B7%E5%8F%96-%E4%B8%AD%E6%96%87%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B9%A6%E7%AD%BE_HTML-10b981?style=flat-square" alt="中文书签" /></a>',
+                '  <a href="./bookmarks.html"><img src="https://img.shields.io/badge/English_Bookmarks-HTML-0ea5e9?style=flat-square" alt="English Bookmarks" /></a>',
+                '  <a href="./feeds.opml"><img src="https://img.shields.io/badge/%E4%B8%80%E9%94%AE%E8%8E%B7%E5%8F%96-RSS_%E8%AE%A2%E9%98%85%E6%BA%90_OPML-f59e0b?style=flat-square" alt="RSS OPML" /></a>',
+                "</p>",
+            ]
+        )
         stats = (
             f"当前收录：**{len(catalog['categories'])} 大类** · "
             f"**{total_bookmarks} 个精选一手入口** · "
@@ -242,15 +270,17 @@ def build_readme_md(catalog: dict, lang: str) -> str:
             "- **少即是多（克制策展）**：拒绝“只加不减”的千条大杂烩。每个分类严格控制数量，只收一手源头与公认里程碑；细分深挖直接交给末尾引用的社区 `[雷达]` Awesome Lists。",
             "- **单一数据源**：所有内容只在 [`catalog.json`](./catalog.json) 维护，运行 `python build.py`（零第三方依赖）即可同步生成中英文 README、中英文浏览器书签与 `feeds.opml`。",
             "",
-            "## 5 分钟快速上手",
+            "## 5 分钟零门槛上手（不熟悉 GitHub 也能直接用）",
             "",
-            "1. **导入浏览器书签（Chrome / Edge / Firefox / Safari）**：",
-            "   - 打开浏览器「书签管理器」→「导入书签」→ 选择 [`bookmarks.zh-CN.html`](./bookmarks.zh-CN.html)（中文版）或 [`bookmarks.html`](./bookmarks.html)（英文版）。",
-            "   - **安全升级小贴士**：导入不会影响你原有的其他书签，但浏览器默认是“追加”而非覆盖。建议保持独立的 `AI` 文件夹；以后升级新版时，先删掉旧的 `AI` 文件夹再导入即可，零重复且同步增删。",
-            "2. **导入 RSS 订阅源（零邮箱污染）**：",
-            "   - 在任意 RSS 阅读器（如 Folo / NetNewsWire / Inoreader / Feedly）中选择「导入 OPML」→ 选择 [`feeds.opml`](./feeds.opml)。",
+            "1. **下载并导入浏览器书签（Chrome / Edge / Firefox / Safari）**：",
+            "   - **怎么下载文件**：点击 [`bookmarks.zh-CN.html`](./bookmarks.zh-CN.html)（中文版）或 [`bookmarks.html`](./bookmarks.html)（英文版）→ 进入预览页后，点**右上角的下载按钮（⬇ `Download raw file`）**保存到本地即可（不需要懂代码，也不用安装 Git）。",
+            "   - **怎么导入浏览器**：打开浏览器书签管理器（Windows 按 `Ctrl+Shift+O`，Mac 按 `Cmd+Option+B`）→ 点击右上角菜单「导入书签」→ 选中刚下载的 `.html` 文件。",
+            "   - **安全升级小贴士**：导入**绝不会影响你原有的其他书签**，但浏览器默认是“追加”而非覆盖。建议保持独立的 `AI` 文件夹；以后升级新版时，先删掉旧的 `AI` 文件夹再导入即可，零重复且同步增删。",
+            "2. **下载并导入 RSS 订阅源（零邮箱污染、无算法推荐）**：",
+            "   - 点击 [`feeds.opml`](./feeds.opml) → 同样点右上角下载图标（⬇）保存文件。",
+            "   - 在任意 RSS 阅读器（如 Folo / NetNewsWire / Inoreader / Feedly）中选择「导入 OPML」→ 选中 `feeds.opml`。",
             "   - **安全升级小贴士**：主流 RSS 阅读器重复导入时会自动按链接去重，不会打乱你原有的其他分组；若新版移除了个别旧源，手动取消订阅即可。",
-            "3. **本地维护与二次定制**：",
+            "3. **本地维护与二次定制（可选，面向开发者）**：",
             "   - 编辑 [`catalog.json`](./catalog.json)，运行 `python build.py` 即可一键重新生成全部文件。",
             "",
             "---",
