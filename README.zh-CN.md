@@ -47,7 +47,7 @@
 > **交互提示**：点击下方任意大类标题即可展开或收起明细（默认展开 `01`，其余按需点击查看）。
 
 <details open>
-<summary><strong>01 基础模型与厂商</strong>（17 条 · 1 个雷达）&nbsp;<img src="./assets/badge-expand-zh.svg" alt="点击展开或收起" align="absmiddle" /></summary>
+<summary><strong>01 基础模型与厂商</strong>（17 条 · 1 个雷达）&nbsp;<kbd>🔽 点击展开 / 收起</kbd></summary>
 
 _整个 AI 生态的智能源头。汇聚前沿基础模型实验室官网与一手发布阵地。_
 
@@ -77,7 +77,7 @@ _整个 AI 生态的智能源头。汇聚前沿基础模型实验室官网与一
 </details>
 
 <details>
-<summary><strong>02 榜单、评测与方法论</strong>（10 条 · 2 个雷达）&nbsp;<img src="./assets/badge-expand-zh.svg" alt="点击展开或收起" align="absmiddle" /></summary>
+<summary><strong>02 榜单、评测与方法论</strong>（10 条 · 2 个雷达）&nbsp;<kbd>🔽 点击展开 / 收起</kbd></summary>
 
 _衡量智能的“尺子”以及防止刷榜失真的判分方法论。不按模态过度切碎，只保留权威主入口。_
 
@@ -108,7 +108,7 @@ _衡量智能的“尺子”以及防止刷榜失真的判分方法论。不按�
 </details>
 
 <details>
-<summary><strong>03 个人助理与智能体</strong>（20 条 · 1 个雷达）&nbsp;<img src="./assets/badge-expand-zh.svg" alt="点击展开或收起" align="absmiddle" /></summary>
+<summary><strong>03 个人助理与智能体</strong>（20 条 · 1 个雷达）&nbsp;<kbd>🔽 点击展开 / 收起</kbd></summary>
 
 _面向人直接交互与替人干活的产品层：覆盖日常对话助理、云端/办公智能体，以及编码与本地开源智能体。_
 
@@ -153,7 +153,7 @@ _面向人直接交互与替人干活的产品层：覆盖日常对话助理、�
 </details>
 
 <details>
-<summary><strong>04 多模态与内容生成</strong>（8 条）&nbsp;<img src="./assets/badge-expand-zh.svg" alt="点击展开或收起" align="absmiddle" /></summary>
+<summary><strong>04 多模态与内容生成</strong>（8 条）&nbsp;<kbd>🔽 点击展开 / 收起</kbd></summary>
 
 _覆盖图像、视频、语音、音乐以及未来全模态实时交互创作工具。_
 
@@ -171,7 +171,7 @@ _覆盖图像、视频、语音、音乐以及未来全模态实时交互创作�
 </details>
 
 <details>
-<summary><strong>05 世界模型与具身智能</strong>（13 条 · 1 个雷达）&nbsp;<img src="./assets/badge-expand-zh.svg" alt="点击展开或收起" align="absmiddle" /></summary>
+<summary><strong>05 世界模型与具身智能</strong>（13 条 · 1 个雷达）&nbsp;<kbd>🔽 点击展开 / 收起</kbd></summary>
 
 _AI 走向物理世界的交汇主线：世界模型负责理解与预测物理规律（大脑），机器人与自动驾驶负责操作物理世界（身体）。_
 
@@ -204,7 +204,7 @@ _AI 走向物理世界的交汇主线：世界模型负责理解与预测物理�
 </details>
 
 <details>
-<summary><strong>06 AI for Science</strong>（4 条）&nbsp;<img src="./assets/badge-expand-zh.svg" alt="点击展开或收起" align="absmiddle" /></summary>
+<summary><strong>06 AI for Science</strong>（4 条）&nbsp;<kbd>🔽 点击展开 / 收起</kbd></summary>
 
 _AI 驱动生物、制药、材料、数学与基础科学发现的长期赛道。_
 
@@ -218,7 +218,7 @@ _AI 驱动生物、制药、材料、数学与基础科学发现的长期赛道�
 </details>
 
 <details>
-<summary><strong>07 开源生态、数据与工程开发</strong>（10 条）&nbsp;<img src="./assets/badge-expand-zh.svg" alt="点击展开或收起" align="absmiddle" /></summary>
+<summary><strong>07 开源生态、数据与工程开发</strong>（10 条）&nbsp;<kbd>🔽 点击展开 / 收起</kbd></summary>
 
 _贯穿全栈的开发者工程底座：开源模型枢纽、数据集、训练微调指南、协议与 Agent Harness 框架。_
 
@@ -245,7 +245,7 @@ _贯穿全栈的开发者工程底座：开源模型枢纽、数据集、训练�
 </details>
 
 <details>
-<summary><strong>08 算力、芯片与基础设施</strong>（4 条 · 1 个雷达）&nbsp;<img src="./assets/badge-expand-zh.svg" alt="点击展开或收起" align="absmiddle" /></summary>
+<summary><strong>08 算力、芯片与基础设施</strong>（4 条 · 1 个雷达）&nbsp;<kbd>🔽 点击展开 / 收起</kbd></summary>
 
 _AI 的物理与经济底座：芯片、硬件基准、算力趋势与半导体供应链研究。_
 
@@ -262,7 +262,7 @@ _AI 的物理与经济底座：芯片、硬件基准、算力趋势与半导体�
 </details>
 
 <details>
-<summary><strong>09 论文、里程碑与学习</strong>（19 条）&nbsp;<img src="./assets/badge-expand-zh.svg" alt="点击展开或收起" align="absmiddle" /></summary>
+<summary><strong>09 论文、里程碑与学习</strong>（19 条）&nbsp;<kbd>🔽 点击展开 / 收起</kbd></summary>
 
 _思想与技术的源头：既包含日常追前沿的论文平台，也沉淀改变 AI 范式的里程碑经典论文。_
 
@@ -298,7 +298,7 @@ _思想与技术的源头：既包含日常追前沿的论文平台，也沉淀�
 </details>
 
 <details>
-<summary><strong>10 行业、安全与治理</strong>（6 条 · 3 个雷达）&nbsp;<img src="./assets/badge-expand-zh.svg" alt="点击展开或收起" align="absmiddle" /></summary>
+<summary><strong>10 行业、安全与治理</strong>（6 条 · 3 个雷达）&nbsp;<kbd>🔽 点击展开 / 收起</kbd></summary>
 
 _高信噪比技术洞察、一线工程师博客，以及前沿 AI 安全评测与政策护栏。_
 
