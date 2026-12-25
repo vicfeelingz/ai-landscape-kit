@@ -6,9 +6,9 @@
   <a href="./README.zh-CN.md"><img src="./assets/switch-to-zh.svg" alt="切换至简体中文版" width="100%" /></a>
 </p>
 <p align="center">
-  <a href="./bookmarks.html"><img src="https://img.shields.io/badge/Bookmarks-English_HTML-0ea5e9?style=for-the-badge" alt="English Bookmarks" /></a>
-  <a href="./bookmarks.zh-CN.html"><img src="https://img.shields.io/badge/%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B9%A6%E7%AD%BE-%E4%B8%AD%E6%96%87_HTML-10b981?style=for-the-badge" alt="中文书签" /></a>
-  <a href="./feeds.opml"><img src="https://img.shields.io/badge/RSS_Feeds-feeds.opml-f59e0b?style=for-the-badge" alt="RSS OPML" /></a>
+  <a href="https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/bookmarks.html"><img src="https://img.shields.io/badge/Download-Bookmarks_EN-0ea5e9?style=for-the-badge" alt="Download English Bookmarks" /></a>
+  <a href="https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/bookmarks.zh-CN.html"><img src="https://img.shields.io/badge/%E7%9B%B4%E6%8E%A5%E4%B8%8B%E8%BD%BD-%E4%B8%AD%E6%96%87%E4%B9%A6%E7%AD%BE_HTML-10b981?style=for-the-badge" alt="直接下载中文书签" /></a>
+  <a href="https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds.opml"><img src="https://img.shields.io/badge/Download-RSS_OPML-f59e0b?style=for-the-badge" alt="Download RSS OPML" /></a>
 </p>
 
 > A curated, high-signal starter kit for the AI landscape: one catalog.json generates browser bookmarks (bookmarks.html), RSS feeds (feeds.opml), and bilingual landscape docs.
@@ -29,12 +29,12 @@ Currently curated: **10 categories** · **111 primary entries** · **14 high-sig
 
 ## 5-Minute Quickstart (Beginner-Friendly)
 
-1. **Download & Import Browser Bookmarks (Chrome / Edge / Firefox / Safari)**:
-   - Click [`bookmarks.html`](./bookmarks.html) (English) or [`bookmarks.zh-CN.html`](./bookmarks.zh-CN.html) (Chinese), then click the **Download raw file (⬇)** icon at the top-right corner of the file preview.
+1. **One-Click Download & Import Browser Bookmarks (Chrome / Edge / Firefox / Safari)**:
+   - Click to download directly: [**`bookmarks.html`** (English)](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/bookmarks.html) or [**`bookmarks.zh-CN.html`** (Chinese)](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/bookmarks.zh-CN.html).
    - Open your browser's Bookmark Manager (`Ctrl+Shift+O` on Windows / `Cmd+Option+B` on Mac) -> **Import Bookmarks** -> choose the downloaded `.html` file.
    - **Safe Updates**: Importing never touches your other bookmarks, but browsers append rather than replace. Keep this kit in its own `AI` folder; when upgrading to a new version, delete the old `AI` folder first, then re-import to avoid duplicates.
-2. **Download & Import RSS Feeds (Zero Inbox Clutter)**:
-   - Open [`feeds.opml`](./feeds.opml) and click **Download raw file (⬇)** at top-right.
+2. **One-Click Download & Import RSS Feeds (Zero Inbox Clutter)**:
+   - Click to download directly: [**`feeds.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds.opml).
    - In any RSS reader (Folo, NetNewsWire, Inoreader, Feedly, FreshRSS), choose **Import OPML** -> select `feeds.opml`.
    - **Safe Updates**: Most RSS readers automatically deduplicate by feed URL on re-import (and won't touch your other folders), though removed feeds need manual unsubscribing.
 3. **Customize Locally**:
