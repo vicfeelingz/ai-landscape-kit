@@ -29,50 +29,50 @@
   <circle cx="62" cy="24.5" r="5.5" fill="#34D399"/>
   <text x="84" y="29" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="700" fill="#F8FAFC">ai-landscape-kit // architecture.map</text>
   <rect x="698" y="11" width="242" height="27" rx="13.5" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
-  <text x="819" y="29" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="700" fill="#7DD3FC">10 大类 · 111 入口 · 14 RSS</text>
+  <text x="819" y="29" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="700" fill="#7DD3FC">4 层架构 · 10 大类 · 111 入口</text>
 
   <!-- LAYER 03: Applications & Physical World (Sky Blue) -->
   <rect x="20" y="62" width="920" height="148" rx="12" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.8"/>
-  <text x="34" y="86" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="800" fill="#0369A1">LAYER 03  ·  应用层与物理世界</text>
+  <text x="34" y="86" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="800" fill="#0369A1">应用层  ·  产品生态与物理世界</text>
     <g transform="translate(34,100)" filter="url(#cardShadow)">
       <rect width="214" height="94" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
       <rect x="0" y="0" width="6" height="94" rx="3" fill="#0284C7"/>
-      <rect x="16" y="10" width="28" height="20" rx="5" fill="#E0F2FE"/>
-      <text x="30" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#0284C7">03</text>
-      <rect x="152" y="10" width="52" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="178.0" y="23.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">20 条</text>
-      <text x="16" y="55" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="17" font-weight="800" fill="#0F172A">个人助理与智能体</text>
-      <text x="16" y="79" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">对话 · 办公 · OpenClaw</text>
+      <rect x="15" y="9" width="36" height="24" rx="6" fill="#0284C7"/>
+      <text x="33" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="900" fill="#FFFFFF">03</text>
+      <rect x="152" y="10" width="52" height="21" rx="10.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="178.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">20 条</text>
+      <text x="16" y="58" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="17" font-weight="800" fill="#0F172A">个人助理与智能体</text>
+      <text x="16" y="81" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">对话 · 办公 · OpenClaw</text>
     </g>
     <g transform="translate(260,100)" filter="url(#cardShadow)">
       <rect width="214" height="94" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
       <rect x="0" y="0" width="6" height="94" rx="3" fill="#0284C7"/>
-      <rect x="16" y="10" width="28" height="20" rx="5" fill="#E0F2FE"/>
-      <text x="30" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#0284C7">04</text>
-      <rect x="152" y="10" width="52" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="178.0" y="23.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">8 条</text>
-      <text x="16" y="55" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="17" font-weight="800" fill="#0F172A">多模态内容生成</text>
-      <text x="16" y="79" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">Veo · Seedance · 可灵</text>
+      <rect x="15" y="9" width="36" height="24" rx="6" fill="#0284C7"/>
+      <text x="33" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="900" fill="#FFFFFF">04</text>
+      <rect x="152" y="10" width="52" height="21" rx="10.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="178.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">8 条</text>
+      <text x="16" y="58" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="17" font-weight="800" fill="#0F172A">多模态内容生成</text>
+      <text x="16" y="81" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">Veo · Seedance · 可灵</text>
     </g>
     <g transform="translate(486,100)" filter="url(#cardShadow)">
       <rect width="214" height="94" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
       <rect x="0" y="0" width="6" height="94" rx="3" fill="#0284C7"/>
-      <rect x="16" y="10" width="28" height="20" rx="5" fill="#E0F2FE"/>
-      <text x="30" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#0284C7">05</text>
-      <rect x="152" y="10" width="52" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="178.0" y="23.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">13 条</text>
-      <text x="16" y="55" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="17" font-weight="800" fill="#0F172A">世界模型与具身</text>
-      <text x="16" y="79" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">JEPA · 机器人 · FSD</text>
+      <rect x="15" y="9" width="36" height="24" rx="6" fill="#0284C7"/>
+      <text x="33" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="900" fill="#FFFFFF">05</text>
+      <rect x="152" y="10" width="52" height="21" rx="10.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="178.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">13 条</text>
+      <text x="16" y="58" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="17" font-weight="800" fill="#0F172A">世界模型与具身</text>
+      <text x="16" y="81" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">JEPA · 机器人 · FSD</text>
     </g>
     <g transform="translate(712,100)" filter="url(#cardShadow)">
       <rect width="214" height="94" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
       <rect x="0" y="0" width="6" height="94" rx="3" fill="#0284C7"/>
-      <rect x="16" y="10" width="28" height="20" rx="5" fill="#E0F2FE"/>
-      <text x="30" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#0284C7">06</text>
-      <rect x="152" y="10" width="52" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="178.0" y="23.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">4 条</text>
-      <text x="16" y="55" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="17" font-weight="800" fill="#0F172A">AI for Science</text>
-      <text x="16" y="79" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">AlphaFold · ESM · 科研</text>
+      <rect x="15" y="9" width="36" height="24" rx="6" fill="#0284C7"/>
+      <text x="33" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="900" fill="#FFFFFF">06</text>
+      <rect x="152" y="10" width="52" height="21" rx="10.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="178.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">4 条</text>
+      <text x="16" y="58" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="17" font-weight="800" fill="#0F172A">AI for Science</text>
+      <text x="16" y="81" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">AlphaFold · ESM · 科研</text>
     </g>
 
   <!-- Sculpted Upward Flow Band: Layer 02 -> Layer 03 -->
@@ -85,16 +85,16 @@
 
   <!-- LAYER 02: Intelligence Core & Measurement (Deep Violet) -->
   <rect x="20" y="274" width="920" height="148" rx="12" fill="#F5F3FF" stroke="#6D28D9" stroke-width="2"/>
-  <text x="34" y="298" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="800" fill="#5B21B6">LAYER 02  ·  智能源头与评测尺子</text>
+  <text x="34" y="298" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="800" fill="#5B21B6">核心层  ·  智能源头与评测尺子</text>
     <g transform="translate(34,312)" filter="url(#cardShadow)">
       <rect width="360" height="94" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
       <rect x="0" y="0" width="6" height="94" rx="3" fill="#6D28D9"/>
-      <rect x="16" y="10" width="28" height="20" rx="5" fill="#EDE9FE"/>
-      <text x="30" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#6D28D9">01</text>
-      <rect x="298" y="10" width="52" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="324.0" y="23.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">17 条</text>
-      <text x="16" y="55" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="19" font-weight="800" fill="#0F172A">基础模型与厂商</text>
-      <text x="16" y="79" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">OpenAI · Anthropic · DeepMind · DeepSeek · Seed 等</text>
+      <rect x="15" y="9" width="36" height="24" rx="6" fill="#6D28D9"/>
+      <text x="33" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="900" fill="#FFFFFF">01</text>
+      <rect x="298" y="10" width="52" height="21" rx="10.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="324.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">17 条</text>
+      <text x="16" y="58" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="19" font-weight="800" fill="#0F172A">基础模型与厂商</text>
+      <text x="16" y="81" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">OpenAI · Anthropic · DeepMind · DeepSeek · Seed 等</text>
     </g>
   <line x1="402" y1="376" x2="558" y2="376" stroke="#6D28D9" stroke-width="2.8" marker-start="url(#arrPurple)" marker-end="url(#arrPurple)"/>
   <rect x="406" y="334" width="148" height="30" rx="8" fill="#6D28D9"/>
@@ -102,12 +102,12 @@
     <g transform="translate(566,312)" filter="url(#cardShadow)">
       <rect width="360" height="94" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
       <rect x="0" y="0" width="6" height="94" rx="3" fill="#6D28D9"/>
-      <rect x="16" y="10" width="28" height="20" rx="5" fill="#EDE9FE"/>
-      <text x="30" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#6D28D9">02</text>
-      <rect x="298" y="10" width="52" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="324.0" y="23.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">10 条</text>
-      <text x="16" y="55" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="19" font-weight="800" fill="#0F172A">榜单、评测与方法论</text>
-      <text x="16" y="79" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">AA · Fidian · TBS · Arena · Collina 验证器</text>
+      <rect x="15" y="9" width="36" height="24" rx="6" fill="#6D28D9"/>
+      <text x="33" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="900" fill="#FFFFFF">02</text>
+      <rect x="298" y="10" width="52" height="21" rx="10.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="324.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">10 条</text>
+      <text x="16" y="58" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="19" font-weight="800" fill="#0F172A">榜单、评测与方法论</text>
+      <text x="16" y="81" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">AA · Fidian · TBS · Arena · Collina 验证器</text>
     </g>
 
   <!-- Sculpted Upward Flow Band: Layer 01 -> Layer 02 -->
@@ -120,26 +120,26 @@
 
   <!-- LAYER 01: Engineering & Compute Base (Emerald) -->
   <rect x="20" y="486" width="920" height="148" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
-  <text x="34" y="510" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="800" fill="#047857">LAYER 01  ·  工程与物理底座</text>
+  <text x="34" y="510" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="800" fill="#047857">底座层  ·  开源工程与算力基建</text>
     <g transform="translate(34,524)" filter="url(#cardShadow)">
       <rect width="440" height="94" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
       <rect x="0" y="0" width="6" height="94" rx="3" fill="#059669"/>
-      <rect x="16" y="10" width="28" height="20" rx="5" fill="#D1FAE5"/>
-      <text x="30" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#059669">07</text>
-      <rect x="378" y="10" width="52" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="404.0" y="23.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">10 条</text>
-      <text x="16" y="55" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="19" font-weight="800" fill="#0F172A">开源生态、数据与工程开发</text>
-      <text x="16" y="79" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">Hugging Face · 数据集 · 训练指南 · MCP 与框架</text>
+      <rect x="15" y="9" width="36" height="24" rx="6" fill="#059669"/>
+      <text x="33" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="900" fill="#FFFFFF">07</text>
+      <rect x="378" y="10" width="52" height="21" rx="10.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="404.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">10 条</text>
+      <text x="16" y="58" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="19" font-weight="800" fill="#0F172A">开源生态、数据与工程开发</text>
+      <text x="16" y="81" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">Hugging Face · 数据集 · 训练指南 · MCP 与框架</text>
     </g>
     <g transform="translate(486,524)" filter="url(#cardShadow)">
       <rect width="440" height="94" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
       <rect x="0" y="0" width="6" height="94" rx="3" fill="#059669"/>
-      <rect x="16" y="10" width="28" height="20" rx="5" fill="#D1FAE5"/>
-      <text x="30" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#059669">08</text>
-      <rect x="378" y="10" width="52" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="404.0" y="23.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">4 条</text>
-      <text x="16" y="55" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="19" font-weight="800" fill="#0F172A">算力、芯片与基础设施</text>
-      <text x="16" y="79" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">NVIDIA 硬件基准 · Epoch AI 算力研究 · SemiAnalysis</text>
+      <rect x="15" y="9" width="36" height="24" rx="6" fill="#059669"/>
+      <text x="33" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="900" fill="#FFFFFF">08</text>
+      <rect x="378" y="10" width="52" height="21" rx="10.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="404.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">4 条</text>
+      <text x="16" y="58" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="19" font-weight="800" fill="#0F172A">算力、芯片与基础设施</text>
+      <text x="16" y="81" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">NVIDIA 硬件基准 · Epoch AI 算力研究 · SemiAnalysis</text>
     </g>
 
   <!-- Sculpted Upward Flow Band: Cross-Cutting -> Entire Stack -->
@@ -152,25 +152,25 @@
 
   <!-- CROSS-CUTTING: Knowledge & Guardrails (Amber) -->
   <rect x="20" y="698" width="920" height="142" rx="12" fill="#FFFBEB" stroke="#B45309" stroke-width="1.8" stroke-dasharray="7 4"/>
-  <text x="34" y="722" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="800" fill="#92400E">横向支撑  ·  思想源头与安全护栏</text>
+  <text x="34" y="722" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="800" fill="#92400E">横向层  ·  学术思想与安全护栏</text>
     <g transform="translate(34,734)" filter="url(#cardShadow)">
       <rect width="440" height="92" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
       <rect x="0" y="0" width="6" height="92" rx="3" fill="#B45309"/>
-      <rect x="16" y="10" width="28" height="20" rx="5" fill="#FEF3C7"/>
-      <text x="30" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#B45309">09</text>
-      <rect x="378" y="10" width="52" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="404.0" y="23.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">19 条</text>
-      <text x="16" y="55" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#0F172A">论文、里程碑与学习</text>
-      <text x="16" y="79" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">arXiv · HF Papers · 15 篇奠基名作（Transformer / RLVR）</text>
+      <rect x="15" y="9" width="36" height="24" rx="6" fill="#B45309"/>
+      <text x="33" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="900" fill="#FFFFFF">09</text>
+      <rect x="378" y="10" width="52" height="21" rx="10.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="404.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">19 条</text>
+      <text x="16" y="58" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#0F172A">论文、里程碑与学习</text>
+      <text x="16" y="81" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">arXiv · HF Papers · 15 篇奠基名作（Transformer / RLVR）</text>
     </g>
     <g transform="translate(486,734)" filter="url(#cardShadow)">
       <rect width="440" height="92" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
       <rect x="0" y="0" width="6" height="92" rx="3" fill="#B45309"/>
-      <rect x="16" y="10" width="28" height="20" rx="5" fill="#FEF3C7"/>
-      <text x="30" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#B45309">10</text>
-      <rect x="378" y="10" width="52" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="404.0" y="23.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">6 条</text>
-      <text x="16" y="55" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#0F172A">行业、安全与治理</text>
-      <text x="16" y="79" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">Hacker News · 一线技术博客 · METR 安全评测与政策</text>
+      <rect x="15" y="9" width="36" height="24" rx="6" fill="#B45309"/>
+      <text x="33" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="900" fill="#FFFFFF">10</text>
+      <rect x="378" y="10" width="52" height="21" rx="10.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="404.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">6 条</text>
+      <text x="16" y="58" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#0F172A">行业、安全与治理</text>
+      <text x="16" y="81" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">Hacker News · 一线技术博客 · METR 安全评测与政策</text>
     </g>
 </svg>
