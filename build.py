@@ -2,11 +2,13 @@
 """
 AI Landscape Kit Builder (Zero-Dependency Python 3)
 Reads catalog.json and generates:
-  1. README.md          - English GitHub landscape overview (default)
-  2. README.zh-CN.md    - Chinese GitHub landscape overview
-  3. bookmarks.html     - English Netscape Bookmark HTML
-  4. bookmarks.zh-CN.html - Chinese Netscape Bookmark HTML
-  5. feeds.opml         - OPML 2.0 RSS subscription file
+  1. README.md                 - English GitHub landscape overview (default)
+  2. README.zh-CN.md           - Chinese GitHub landscape overview
+  3. bookmarks.html            - English Netscape Bookmark HTML
+  4. bookmarks.zh-CN.html      - Chinese Netscape Bookmark HTML
+  5. feeds.opml                - OPML 2.0 RSS subscription file
+  6. assets/landscape-map-en.svg - Futuristic code-style SVG architecture map (EN)
+  7. assets/landscape-map-zh.svg - Futuristic code-style SVG architecture map (ZH)
 """
 
 from __future__ import annotations
@@ -112,6 +114,180 @@ def build_feeds_opml(catalog: dict) -> str:
     return "\n".join(lines)
 
 
+def build_landscape_svg(catalog: dict, lang: str) -> str:
+    """Generate a sleek, futuristic, code-inspired SVG architecture map."""
+    counts = {}
+    total_nodes = 0
+    total_feeds = 0
+    for cat in catalog["categories"]:
+        items = list(iter_category_items(cat))
+        counts[cat["id"]] = len(items)
+        total_nodes += len(items)
+        total_feeds += sum(1 for _, it in items if it.get("rss"))
+
+    if lang == "en":
+        header_right = f"10 LAYERS  ·  {total_nodes} NODES  ·  {total_feeds} RSS"
+        l3_title = "LAYER 03 // APPLICATIONS &amp; PHYSICAL WORLD"
+        l2_title = "LAYER 02 // INTELLIGENCE CORE &amp; MEASUREMENT"
+        l1_title = "LAYER 01 // ENGINEERING &amp; COMPUTE BASE"
+        meta_title = "CROSS-CUTTING // META"
+        cards = {
+            "01": ("01", "Foundation Models", "Frontier Labs &amp; Weights", f"{counts['01']} NODES"),
+            "02": ("02", "Benchmarks &amp; Evals", "Leaderboards &amp; Verifiers", f"{counts['02']} NODES"),
+            "03": ("03", "Assistants &amp; Agents", "Chat · Office · OpenClaw", f"{counts['03']} NODES"),
+            "04": ("04", "Multimodal Gen", "Video · Image · Audio", f"{counts['04']} NODES"),
+            "05": ("05", "World &amp; Embodied", "JEPA · Robots · FSD", f"{counts['05']} NODES"),
+            "06": ("06", "AI for Science", "Bio · AlphaFold · ESM", f"{counts['06']} NODES"),
+            "07": ("07", "Open Source &amp; Dev", "HF · Data · MCP · Harness", f"{counts['07']} NODES"),
+            "08": ("08", "Compute &amp; Chips", "GPU · Epoch · SemiAnalysis", f"{counts['08']} NODES"),
+            "09": ("09", "Research &amp; Papers", "arXiv · 15 Landmarks", f"{counts['09']} NODES"),
+            "10": ("10", "Industry &amp; Safety", "Blogs · METR · Policy", f"{counts['10']} NODES"),
+        }
+        c09_tags = ["arXiv / HF Papers", "Transformer · RLVR", "JEPA · Scaling Laws"]
+        c10_tags = ["Hacker News · Blogs", "METR Safety Evals", "AI Policy &amp; Maps"]
+        font_sans = "'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif"
+    else:
+        header_right = f"10 大类  ·  {total_nodes} 精选入口  ·  {total_feeds} RSS"
+        l3_title = "LAYER 03 // 应用层与物理世界"
+        l2_title = "LAYER 02 // 智能源头与评测尺子"
+        l1_title = "LAYER 01 // 工程与物理底座"
+        meta_title = "横向支撑 // 思想与护栏"
+        cards = {
+            "01": ("01", "基础模型与厂商", "全球前沿模型实验室源头", f"{counts['01']} 条"),
+            "02": ("02", "榜单、评测与方法论", "综合榜 · 专项榜 · 防刷榜验证", f"{counts['02']} 条"),
+            "03": ("03", "个人助理与智能体", "对话 · 办公 · 开源 Agent", f"{counts['03']} 条"),
+            "04": ("04", "多模态内容生成", "视频 · 图像 · 语音 · 音乐", f"{counts['04']} 条"),
+            "05": ("05", "世界模型与具身", "JEPA · 机器人 · 自动驾驶", f"{counts['05']} 条"),
+            "06": ("06", "AI for Science", "蛋白 · 科研 · AlphaFold", f"{counts['06']} 条"),
+            "07": ("07", "开源生态与工程开发", "开源枢纽 · 数据训练 · MCP 协议", f"{counts['07']} 条"),
+            "08": ("08", "算力、芯片与基建", "GPU 基准 · 算力趋势 · 供应链", f"{counts['08']} 条"),
+            "09": ("09", "论文、里程碑与学习", "前沿论文 + 15 篇奠基名作", f"{counts['09']} 条"),
+            "10": ("10", "行业、安全与治理", "高信噪比博客 · 安全评测", f"{counts['10']} 条"),
+        }
+        c09_tags = ["arXiv / HF Papers", "Transformer · RLVR", "JEPA · Scaling Laws"]
+        c10_tags = ["HN · 一线技术博客", "METR 前沿安全评测", "行业图谱与政策对比"]
+        font_sans = "'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif"
+
+    font_mono = "'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace"
+
+    def render_card(x: int, y: int, w: int, h: int, cid: str, accent: str) -> str:
+        num, title, sub, badge = cards[cid]
+        return f"""    <g transform="translate({x},{y})">
+      <rect width="{w}" height="{h}" rx="10" fill="#0F172A" fill-opacity="0.92" stroke="{accent}" stroke-opacity="0.45" stroke-width="1.2"/>
+      <rect x="0" y="10" width="3.5" height="{h - 20}" rx="2" fill="{accent}"/>
+      <text x="14" y="25" font-family="{font_mono}" font-size="11" font-weight="700" fill="{accent}">{num}</text>
+      <rect x="{w - 66}" y="11" width="54" height="18" rx="9" fill="{accent}" fill-opacity="0.14"/>
+      <text x="{w - 39}" y="23.5" text-anchor="middle" font-family="{font_mono}" font-size="9.5" fill="{accent}">{badge}</text>
+      <text x="14" y="54" font-family="{font_sans}" font-size="14.5" font-weight="700" fill="#F8FAFC">{title}</text>
+      <text x="14" y="76" font-family="{font_sans}" font-size="11" fill="#94A3B8">{sub}</text>
+    </g>"""
+
+    def render_meta_card(x: int, y: int, w: int, h: int, cid: str, accent: str, tags: list[str]) -> str:
+        num, title, sub, badge = cards[cid]
+        tag_svg = []
+        for i, t in enumerate(tags):
+            ty = 98 + i * 28
+            tag_svg.append(
+                f'      <rect x="14" y="{ty}" width="{w - 28}" height="22" rx="5" fill="#1E293B" fill-opacity="0.75" stroke="{accent}" stroke-opacity="0.22"/>\n'
+                f'      <text x="24" y="{ty + 14.5}" font-family="{font_mono}" font-size="10.5" fill="#CBD5E1">&gt; {t}</text>'
+            )
+        tags_block = "\n".join(tag_svg)
+        return f"""    <g transform="translate({x},{y})">
+      <rect width="{w}" height="{h}" rx="10" fill="#0F172A" fill-opacity="0.92" stroke="{accent}" stroke-opacity="0.45" stroke-width="1.2"/>
+      <rect x="0" y="12" width="3.5" height="{h - 24}" rx="2" fill="{accent}"/>
+      <text x="14" y="26" font-family="{font_mono}" font-size="11" font-weight="700" fill="{accent}">{num}</text>
+      <rect x="{w - 66}" y="12" width="54" height="18" rx="9" fill="{accent}" fill-opacity="0.14"/>
+      <text x="{w - 39}" y="24.5" text-anchor="middle" font-family="{font_mono}" font-size="9.5" fill="{accent}">{badge}</text>
+      <text x="14" y="55" font-family="{font_sans}" font-size="15" font-weight="700" fill="#F8FAFC">{title}</text>
+      <text x="14" y="76" font-family="{font_sans}" font-size="11" fill="#94A3B8">{sub}</text>
+{tags_block}
+    </g>"""
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 640" width="1120" height="640" role="img" aria-label="AI Landscape Architecture Map">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0B1222"/>
+      <stop offset="100%" stop-color="#0D162B"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#334155" fill-opacity="0.45"/>
+    </pattern>
+    <linearGradient id="topGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#A78BFA" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.7"/>
+    </linearGradient>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowViolet" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A78BFA"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#FBBF24"/>
+    </marker>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0" y="0" width="1120" height="640" rx="18" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1120" height="640" rx="18" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1118" height="638" rx="17" fill="none" stroke="url(#topGlow)" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Terminal Chrome Bar -->
+  <rect x="1" y="1" width="1118" height="46" rx="17" fill="#0F172A" fill-opacity="0.88"/>
+  <line x1="1" y1="47" x2="1119" y2="47" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="28" cy="24" r="5.5" fill="#EF4444" fill-opacity="0.85"/>
+  <circle cx="46" cy="24" r="5.5" fill="#F59E0B" fill-opacity="0.85"/>
+  <circle cx="64" cy="24" r="5.5" fill="#10B981" fill-opacity="0.85"/>
+  <text x="86" y="28" font-family="{font_mono}" font-size="12.5" font-weight="600" fill="#E2E8F0">ai-landscape-kit // architecture.map</text>
+  <rect x="836" y="12" width="260" height="24" rx="12" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.3"/>
+  <text x="966" y="28" text-anchor="middle" font-family="{font_mono}" font-size="10.5" fill="#7DD3FC">{header_right}</text>
+
+  <!-- LAYER 03: Applications & Physical World -->
+  <rect x="30" y="68" width="792" height="156" rx="12" fill="#0C192C" fill-opacity="0.65" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2"/>
+  <text x="46" y="92" font-family="{font_mono}" font-size="11.5" font-weight="700" fill="#38BDF8">{l3_title}</text>
+{render_card(46, 108, 181, 98, "03", "#38BDF8")}
+{render_card(239, 108, 181, 98, "04", "#38BDF8")}
+{render_card(432, 108, 181, 98, "05", "#38BDF8")}
+{render_card(625, 108, 181, 98, "06", "#38BDF8")}
+
+  <!-- Connectors: Layer 02 -> Layer 03 -->
+  <line x1="230" y1="256" x2="230" y2="228" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.75" marker-end="url(#arrowCyan)"/>
+  <line x1="426" y1="256" x2="426" y2="228" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.75" marker-end="url(#arrowCyan)"/>
+  <line x1="622" y1="256" x2="622" y2="228" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.75" marker-end="url(#arrowCyan)"/>
+
+  <!-- LAYER 02: Intelligence Core & Measurement -->
+  <rect x="30" y="260" width="792" height="156" rx="12" fill="#15132B" fill-opacity="0.72" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.3"/>
+  <text x="46" y="284" font-family="{font_mono}" font-size="11.5" font-weight="700" fill="#A78BFA">{l2_title}</text>
+{render_card(46, 300, 352, 98, "01", "#A78BFA")}
+  <line x1="406" y1="349" x2="446" y2="349" stroke="#A78BFA" stroke-width="2" marker-start="url(#arrowViolet)" marker-end="url(#arrowViolet)"/>
+{render_card(454, 300, 352, 98, "02", "#A78BFA")}
+
+  <!-- Connectors: Layer 01 -> Layer 02 -->
+  <line x1="230" y1="448" x2="230" y2="420" stroke="#A78BFA" stroke-width="1.8" stroke-opacity="0.75" marker-end="url(#arrowViolet)"/>
+  <line x1="622" y1="448" x2="622" y2="420" stroke="#A78BFA" stroke-width="1.8" stroke-opacity="0.75" marker-end="url(#arrowViolet)"/>
+
+  <!-- LAYER 01: Engineering & Compute Base -->
+  <rect x="30" y="452" width="792" height="156" rx="12" fill="#0B1E1E" fill-opacity="0.65" stroke="#34D399" stroke-opacity="0.35" stroke-width="1.2"/>
+  <text x="46" y="476" font-family="{font_mono}" font-size="11.5" font-weight="700" fill="#34D399">{l1_title}</text>
+{render_card(46, 492, 372, 98, "07", "#34D399")}
+{render_card(434, 492, 372, 98, "08", "#34D399")}
+
+  <!-- Cross-Cutting Connectors (Meta -> Stack) -->
+  <line x1="852" y1="154" x2="826" y2="154" stroke="#FBBF24" stroke-width="1.6" stroke-dasharray="4 4" stroke-opacity="0.8" marker-end="url(#arrowAmber)"/>
+  <line x1="852" y1="349" x2="826" y2="349" stroke="#FBBF24" stroke-width="1.6" stroke-dasharray="4 4" stroke-opacity="0.8" marker-end="url(#arrowAmber)"/>
+  <line x1="852" y1="530" x2="826" y2="530" stroke="#FBBF24" stroke-width="1.6" stroke-dasharray="4 4" stroke-opacity="0.8" marker-end="url(#arrowAmber)"/>
+
+  <!-- RIGHT RAIL: Cross-Cutting Knowledge & Guardrails -->
+  <rect x="854" y="68" width="236" height="540" rx="12" fill="#1C1917" fill-opacity="0.65" stroke="#FBBF24" stroke-opacity="0.38" stroke-width="1.2"/>
+  <text x="870" y="92" font-family="{font_mono}" font-size="11.5" font-weight="700" fill="#FBBF24">{meta_title}</text>
+{render_meta_card(870, 114, 204, 212, "09", "#FBBF24", c09_tags)}
+{render_meta_card(870, 362, 204, 212, "10", "#FBBF24", c10_tags)}
+</svg>
+"""
+
+
 def build_readme_md(catalog: dict, lang: str) -> str:
     name_key = f"name_{lang}"
     desc_key = f"desc_{lang}"
@@ -151,30 +327,9 @@ def build_readme_md(catalog: dict, lang: str) -> str:
         intro = [
             "## AI Landscape Map",
             "",
-            "```mermaid",
-            "flowchart TB",
-            "    subgraph TOP[\"Applications & Physical World\"]",
-            "        C03[\"03 Assistants & Agents\"]",
-            "        C04[\"04 Multimodal Generation\"]",
-            "        C05[\"05 World Models & Embodied AI\"]",
-            "        C06[\"06 AI for Science\"]",
-            "    end",
-            "    subgraph CORE[\"Intelligence Core & Measurement\"]",
-            "        C01[\"01 Foundation Models & Labs\"]",
-            "        C02[\"02 Benchmarks, Evals & Methodology\"]",
-            "        C01 <--> C02",
-            "    end",
-            "    subgraph BASE[\"Engineering & Physical Foundation\"]",
-            "        C07[\"07 Open Source, Data & Dev Stack\"]",
-            "        C08[\"08 Compute, Chips & Infrastructure\"]",
-            "    end",
-            "    subgraph META[\"Knowledge & Guardrails\"]",
-            "        C09[\"09 Research & Landmark Papers\"]",
-            "        C10[\"10 Industry, Safety & Governance\"]",
-            "    end",
-            "    BASE --> CORE --> TOP",
-            "    META -.-> CORE",
-            "```",
+            '<p align="center">',
+            '  <img src="./assets/landscape-map-en.svg" alt="AI Landscape Architecture Map" width="100%" />',
+            "</p>",
             "",
             "## Why This Kit?",
             "",
@@ -239,30 +394,9 @@ def build_readme_md(catalog: dict, lang: str) -> str:
         intro = [
             "## AI 全景架构图（Landscape Mapping）",
             "",
-            "```mermaid",
-            "flowchart TB",
-            "    subgraph TOP[\"应用层与物理世界\"]",
-            "        C03[\"03 个人助理与智能体\"]",
-            "        C04[\"04 多模态与内容生成\"]",
-            "        C05[\"05 世界模型与具身智能\"]",
-            "        C06[\"06 AI for Science\"]",
-            "    end",
-            "    subgraph CORE[\"智能源头与评测尺子\"]",
-            "        C01[\"01 基础模型与厂商\"]",
-            "        C02[\"02 榜单、评测与方法论\"]",
-            "        C01 <--> C02",
-            "    end",
-            "    subgraph BASE[\"工程与物理底座\"]",
-            "        C07[\"07 开源生态、数据与工程开发\"]",
-            "        C08[\"08 算力、芯片与基础设施\"]",
-            "    end",
-            "    subgraph META[\"思想源头与外部护栏\"]",
-            "        C09[\"09 论文、里程碑与学习\"]",
-            "        C10[\"10 行业、安全与治理\"]",
-            "    end",
-            "    BASE --> CORE --> TOP",
-            "    META -.-> CORE",
-            "```",
+            '<p align="center">',
+            '  <img src="./assets/landscape-map-zh.svg" alt="AI 全景架构图" width="100%" />',
+            "</p>",
             "",
             "## 为什么做这套信息系统？",
             "",
@@ -384,10 +518,14 @@ def main() -> None:
         "bookmarks.html": build_bookmarks_html(catalog, "en"),
         "bookmarks.zh-CN.html": build_bookmarks_html(catalog, "zh"),
         "feeds.opml": build_feeds_opml(catalog),
+        "assets/landscape-map-en.svg": build_landscape_svg(catalog, "en"),
+        "assets/landscape-map-zh.svg": build_landscape_svg(catalog, "zh"),
     }
 
     for filename, content in outputs.items():
-        (ROOT / filename).write_text(content, encoding="utf-8")
+        out_path = ROOT / filename
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        out_path.write_text(content, encoding="utf-8")
 
     # Sanity check: detect duplicate URLs
     seen_urls: dict[str, str] = {}
