@@ -588,14 +588,14 @@ def build_readme_md(catalog: dict, lang: str) -> str:
             summary_label = (
                 f"<strong>{html.escape(cat[name_key])}</strong>"
                 f" ({len(cat_items)} entries{radar_part}) &nbsp;"
-                f'<img src="./assets/badge-expand-en.svg" alt="Click to toggle" align="absmiddle" />'
+                f"<kbd>🔽 Click to Expand / Collapse</kbd>"
             )
         else:
             radar_part = f" · {radar_count} 个雷达" if radar_count else ""
             summary_label = (
                 f"<strong>{html.escape(cat[name_key])}</strong>"
                 f"（{len(cat_items)} 条{radar_part}）&nbsp;"
-                f'<img src="./assets/badge-expand-zh.svg" alt="点击展开或收起" align="absmiddle" />'
+                f"<kbd>🔽 点击展开 / 收起</kbd>"
             )
 
         details_tag = "<details open>" if idx == 0 else "<details>"
