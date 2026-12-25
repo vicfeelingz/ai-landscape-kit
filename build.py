@@ -135,6 +135,33 @@ def build_readme_md(catalog: dict, lang: str) -> str:
             f"**{total_radars} community radars**."
         )
         intro = [
+            "## AI Landscape Map",
+            "",
+            "```mermaid",
+            "flowchart TB",
+            "    subgraph TOP[\"Applications & Physical World\"]",
+            "        C03[\"03 Assistants & Agents\"]",
+            "        C04[\"04 Multimodal Generation\"]",
+            "        C05[\"05 World Models & Embodied AI\"]",
+            "        C06[\"06 AI for Science\"]",
+            "    end",
+            "    subgraph CORE[\"Intelligence Core & Measurement\"]",
+            "        C01[\"01 Foundation Models & Labs\"]",
+            "        C02[\"02 Benchmarks, Evals & Methodology\"]",
+            "        C01 <--> C02",
+            "    end",
+            "    subgraph BASE[\"Engineering & Physical Foundation\"]",
+            "        C07[\"07 Open Source, Data & Dev Stack\"]",
+            "        C08[\"08 Compute, Chips & Infrastructure\"]",
+            "    end",
+            "    subgraph META[\"Knowledge & Guardrails\"]",
+            "        C09[\"09 Research & Landmark Papers\"]",
+            "        C10[\"10 Industry, Safety & Governance\"]",
+            "    end",
+            "    BASE --> CORE --> TOP",
+            "    META -.-> CORE",
+            "```",
+            "",
             "## Why This Kit?",
             "",
             "- **Bookmarks (Static Map) != RSS (Live Stream)**: Bookmarks are for opening tools, live leaderboards, and landmark papers on demand; RSS is for tracking official lab blogs and research orgs without email overload or algorithmic feeds.",
@@ -155,6 +182,8 @@ def build_readme_md(catalog: dict, lang: str) -> str:
             "---",
             "",
             "## AI Landscape Directory (10 Categories)",
+            "",
+            "> **Tip**: Click any category header below to expand or collapse its links (`01` is expanded by default).",
             "",
         ]
         table_header = ["| Name | What It Is | RSS |", "| :--- | :--- | :---: |"]
@@ -180,6 +209,33 @@ def build_readme_md(catalog: dict, lang: str) -> str:
             f"**{total_radars} 个社区领域雷达**。"
         )
         intro = [
+            "## AI 全景架构图（Landscape Mapping）",
+            "",
+            "```mermaid",
+            "flowchart TB",
+            "    subgraph TOP[\"应用层与物理世界\"]",
+            "        C03[\"03 个人助理与智能体\"]",
+            "        C04[\"04 多模态与内容生成\"]",
+            "        C05[\"05 世界模型与具身智能\"]",
+            "        C06[\"06 AI for Science\"]",
+            "    end",
+            "    subgraph CORE[\"智能源头与评测尺子\"]",
+            "        C01[\"01 基础模型与厂商\"]",
+            "        C02[\"02 榜单、评测与方法论\"]",
+            "        C01 <--> C02",
+            "    end",
+            "    subgraph BASE[\"工程与物理底座\"]",
+            "        C07[\"07 开源生态、数据与工程开发\"]",
+            "        C08[\"08 算力、芯片与基础设施\"]",
+            "    end",
+            "    subgraph META[\"思想源头与外部护栏\"]",
+            "        C09[\"09 论文、里程碑与学习\"]",
+            "        C10[\"10 行业、安全与治理\"]",
+            "    end",
+            "    BASE --> CORE --> TOP",
+            "    META -.-> CORE",
+            "```",
+            "",
             "## 为什么做这套信息系统？",
             "",
             "- **书签（静态地图）≠ RSS（动态流）**：书签负责“按需打开工具、榜单与经典论文”；RSS 负责“不进邮箱、无算法干扰地追踪一手实验室与研究机构更新”。两者互补，无法互相替代。",
@@ -200,6 +256,8 @@ def build_readme_md(catalog: dict, lang: str) -> str:
             "---",
             "",
             "## AI 全景目录（10 大类）",
+            "",
+            "> **交互提示**：点击下方任意大类标题即可展开或收起明细（默认展开 `01`，其余按需点击查看）。",
             "",
         ]
         table_header = ["| 名称 | 定位 | RSS |", "| :--- | :--- | :---: |"]
@@ -229,8 +287,27 @@ def build_readme_md(catalog: dict, lang: str) -> str:
         *intro,
     ]
 
-    for cat in catalog["categories"]:
-        lines.append(f"### {cat[name_key]}")
+    for idx, cat in enumerate(catalog["categories"]):
+        cat_items = list(iter_category_items(cat))
+        radar_count = len(cat.get("radars", []))
+        if lang == "en":
+            radar_part = f" · {radar_count} radar{'s' if radar_count != 1 else ''}" if radar_count else ""
+            cue = "click to collapse / expand" if idx == 0 else "click to expand"
+            summary_label = (
+                f"<strong>{html.escape(cat[name_key])}</strong>"
+                f" ({len(cat_items)} entries{radar_part}) — <em>{cue}</em>"
+            )
+        else:
+            radar_part = f" · {radar_count} 个雷达" if radar_count else ""
+            cue = "点击收起 / 展开" if idx == 0 else "点击展开"
+            summary_label = (
+                f"<strong>{html.escape(cat[name_key])}</strong>"
+                f"（{len(cat_items)} 条{radar_part}）— <em>{cue}</em>"
+            )
+
+        details_tag = "<details open>" if idx == 0 else "<details>"
+        lines.append(details_tag)
+        lines.append(f"<summary>{summary_label}</summary>")
         lines.append("")
         lines.append(f"_{cat[summary_key]}_")
         lines.append("")
@@ -256,6 +333,9 @@ def build_readme_md(catalog: dict, lang: str) -> str:
             for radar in cat["radars"]:
                 lines.append(f"- **[{radar[name_key]}]({radar['url']})**: {radar[desc_key]}")
             lines.append("")
+
+        lines.append("</details>")
+        lines.append("")
 
     lines.extend(footer)
     return "\n".join(lines)
