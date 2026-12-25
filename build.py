@@ -2,9 +2,11 @@
 """
 AI Landscape Kit Builder (Zero-Dependency Python 3)
 Reads catalog.json and generates:
-  1. bookmarks.html  - Netscape Bookmark HTML (Chrome / Edge / Firefox / Safari)
-  2. feeds.opml      - OPML 2.0 RSS subscription file (Folo / NetNewsWire / Feedly / Inoreader)
-  3. README.md       - Human-readable GitHub landscape overview
+  1. README.md          - English GitHub landscape overview (default)
+  2. README.zh-CN.md    - Chinese GitHub landscape overview
+  3. bookmarks.html     - English Netscape Bookmark HTML
+  4. bookmarks.zh-CN.html - Chinese Netscape Bookmark HTML
+  5. feeds.opml         - OPML 2.0 RSS subscription file
 """
 
 from __future__ import annotations
@@ -24,17 +26,20 @@ def load_catalog() -> dict:
 
 
 def iter_category_items(category: dict):
-    """Yield (subfolder_name_or_None, item) for all items in a category."""
+    """Yield (subfolder_or_None, item) for all items in a category."""
     for item in category.get("items", []):
         yield None, item
     for sub in category.get("subfolders", []):
         for item in sub.get("items", []):
-            yield sub["name"], item
+            yield sub, item
 
 
-def build_bookmarks_html(catalog: dict) -> str:
-    title = html.escape(catalog["title"])
+def build_bookmarks_html(catalog: dict, lang: str) -> str:
+    name_key = f"name_{lang}"
+    radar_prefix = "[Radar] " if lang == "en" else "[雷达] "
+    title = html.escape(catalog["title"][lang])
     root_folder = html.escape(catalog.get("root_folder", "AI"))
+
     lines = [
         "<!DOCTYPE NETSCAPE-Bookmark-file-1>",
         '<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=UTF-8">',
@@ -46,27 +51,27 @@ def build_bookmarks_html(catalog: dict) -> str:
     ]
 
     for cat in catalog["categories"]:
-        cat_name = html.escape(cat["name"])
+        cat_name = html.escape(cat[name_key])
         lines.append(f"        <DT><H3>{cat_name}</H3>")
         lines.append("        <DL><p>")
 
         for item in cat.get("items", []):
-            name = html.escape(item["name"])
+            name = html.escape(item[name_key])
             url = html.escape(item["url"], quote=True)
             lines.append(f'            <DT><A HREF="{url}">{name}</A>')
 
         for sub in cat.get("subfolders", []):
-            sub_name = html.escape(sub["name"])
+            sub_name = html.escape(sub[name_key])
             lines.append(f"            <DT><H3>{sub_name}</H3>")
             lines.append("            <DL><p>")
             for item in sub.get("items", []):
-                name = html.escape(item["name"])
+                name = html.escape(item[name_key])
                 url = html.escape(item["url"], quote=True)
                 lines.append(f'                <DT><A HREF="{url}">{name}</A>')
             lines.append("            </DL><p>")
 
         for radar in cat.get("radars", []):
-            name = html.escape(f"[雷达] {radar['name']}")
+            name = html.escape(f"{radar_prefix}{radar[name_key]}")
             url = html.escape(radar["url"], quote=True)
             lines.append(f'            <DT><A HREF="{url}">{name}</A>')
 
@@ -77,7 +82,7 @@ def build_bookmarks_html(catalog: dict) -> str:
 
 
 def build_feeds_opml(catalog: dict) -> str:
-    title = xml_escape(catalog["title"] + " - RSS 订阅源")
+    title = xml_escape(catalog["title"]["en"] + " - RSS Feeds")
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<opml version="2.0">',
@@ -91,10 +96,10 @@ def build_feeds_opml(catalog: dict) -> str:
         feeds = [item for _, item in iter_category_items(cat) if item.get("rss")]
         if not feeds:
             continue
-        cat_attr = xml_escape(cat["name"], {'"': "&quot;"})
+        cat_attr = xml_escape(cat["name_en"], {'"': "&quot;"})
         lines.append(f'    <outline text="{cat_attr}" title="{cat_attr}">')
         for item in feeds:
-            feed_title = xml_escape(item.get("rss_title") or item["name"], {'"': "&quot;"})
+            feed_title = xml_escape(item.get("rss_title") or item["name_en"], {'"': "&quot;"})
             xml_url = xml_escape(item["rss"], {'"': "&quot;"})
             html_url = xml_escape(item["url"], {'"': "&quot;"})
             lines.append(
@@ -107,7 +112,11 @@ def build_feeds_opml(catalog: dict) -> str:
     return "\n".join(lines)
 
 
-def build_readme_md(catalog: dict) -> str:
+def build_readme_md(catalog: dict, lang: str) -> str:
+    name_key = f"name_{lang}"
+    desc_key = f"desc_{lang}"
+    summary_key = f"summary_{lang}"
+
     total_bookmarks = 0
     total_radars = 0
     total_feeds = 0
@@ -117,67 +126,81 @@ def build_readme_md(catalog: dict) -> str:
         total_radars += len(cat.get("radars", []))
         total_feeds += sum(1 for _, it in items if it.get("rss"))
 
-    lines = [
-        f"# {catalog['title']}",
-        "",
-        f"> {catalog['subtitle']}",
-        "",
-        f"当前收录：**{len(catalog['categories'])} 大类** · **{total_bookmarks} 个精选一手入口** · **{total_feeds} 个高信噪比 RSS 源** · **{total_radars} 个社区领域雷达**。",
-        "",
-        "## 为什么做这套信息系统？",
-        "",
-        "- **书签（静态地图）≠ RSS（动态流）**：书签负责“按需打开工具、榜单与经典论文”；RSS 负责“不进邮箱、无算法干扰地追踪一手实验室与研究机构更新”。两者互补，无法互相替代。",
-        "- **少即是多（克制策展）**：拒绝“只加不减”的千条大杂烩。每个分类严格控制数量，只收一手源头与公认里程碑；细分深挖直接交给末尾引用的社区 `[雷达]` Awesome Lists。",
-        "- **单一数据源**：所有内容只在 `catalog.json` 维护，运行 `python build.py` 即可同步生成 `bookmarks.html`、`feeds.opml` 与 `README.md`。",
-        "",
-        "## 5 分钟快速上手",
-        "",
-        "1. **导入浏览器书签（Chrome / Edge / Firefox / Safari）**：",
-        "   - 打开浏览器「书签管理器」→「导入书签」→ 选择本仓库的 [`bookmarks.html`](./bookmarks.html)。",
-        "   - 导入前若已有旧版 `AI` 书签夹，建议先删掉避免重复。",
-        "2. **导入 RSS 订阅源（零邮箱污染）**：",
-        "   - 在任意 RSS 阅读器（如 Folo / NetNewsWire / Inoreader / Feedly）中选择「导入 OPML」→ 选择 [`feeds.opml`](./feeds.opml)。",
-        "3. **本地维护与二次定制**：",
-        "   - 编辑 [`catalog.json`](./catalog.json)，运行 `python build.py`（无需安装任何第三方依赖）即可重新生成全部文件。",
-        "",
-        "---",
-        "",
-        "## AI 全景目录（10 大类）",
-        "",
-    ]
-
-    for cat in catalog["categories"]:
-        lines.append(f"### {cat['name']}")
-        lines.append("")
-        lines.append(f"_{cat['summary']}_")
-        lines.append("")
-
-        if cat.get("items"):
-            lines.append("| 名称 | 定位 | RSS |")
-            lines.append("| :--- | :--- | :---: |")
-            for item in cat["items"]:
-                rss_cell = f"[RSS]({item['rss']})" if item.get("rss") else "—"
-                lines.append(f"| [{item['name']}]({item['url']}) | {item['desc']} | {rss_cell} |")
-            lines.append("")
-
-        for sub in cat.get("subfolders", []):
-            lines.append(f"#### {sub['name']}")
-            lines.append("")
-            lines.append("| 名称 | 定位 | RSS |")
-            lines.append("| :--- | :--- | :---: |")
-            for item in sub["items"]:
-                rss_cell = f"[RSS]({item['rss']})" if item.get("rss") else "—"
-                lines.append(f"| [{item['name']}]({item['url']}) | {item['desc']} | {rss_cell} |")
-            lines.append("")
-
-        if cat.get("radars"):
-            lines.append("**🔭 延伸领域雷达（社区持续维护）**")
-            for radar in cat["radars"]:
-                lines.append(f"- **[{radar['name']}]({radar['url']})**：{radar['desc']}")
-            lines.append("")
-
-    lines.extend(
-        [
+    if lang == "en":
+        switcher = "**English** | [简体中文](./README.zh-CN.md)"
+        stats = (
+            f"Currently curated: **{len(catalog['categories'])} categories** · "
+            f"**{total_bookmarks} primary entries** · "
+            f"**{total_feeds} high-signal RSS feeds** · "
+            f"**{total_radars} community radars**."
+        )
+        intro = [
+            "## Why This Kit?",
+            "",
+            "- **Bookmarks (Static Map) != RSS (Live Stream)**: Bookmarks are for opening tools, live leaderboards, and landmark papers on demand; RSS is for tracking official lab blogs and research orgs without email overload or algorithmic feeds.",
+            "- **Less Is More**: Instead of an ever-growing list of 1,000+ links, each category stays tight and primary-source first. Deeper exploration is delegated to maintained community `[Radar]` Awesome Lists at the bottom of each section.",
+            "- **Single Source of Truth**: Edit [`catalog.json`](./catalog.json) once and run `python build.py` (zero dependencies) to regenerate both English & Chinese READMEs, browser bookmark files, and `feeds.opml`.",
+            "",
+            "## 5-Minute Quickstart",
+            "",
+            "1. **Import Browser Bookmarks (Chrome / Edge / Firefox / Safari)**:",
+            "   - Open your browser's Bookmark Manager -> **Import Bookmarks** -> select [`bookmarks.html`](./bookmarks.html) (English) or [`bookmarks.zh-CN.html`](./bookmarks.zh-CN.html) (Chinese).",
+            "2. **Import RSS Feeds (Zero Inbox Clutter)**:",
+            "   - In any RSS reader (Folo, NetNewsWire, Inoreader, Feedly, FreshRSS), choose **Import OPML** -> select [`feeds.opml`](./feeds.opml).",
+            "3. **Customize Locally**:",
+            "   - Edit [`catalog.json`](./catalog.json) and run `python build.py`.",
+            "",
+            "---",
+            "",
+            "## AI Landscape Directory (10 Categories)",
+            "",
+        ]
+        table_header = ["| Name | What It Is | RSS |", "| :--- | :--- | :---: |"]
+        radar_heading = "**Community Radars (Deep Dives)**"
+        footer = [
+            "---",
+            "",
+            "## Curation & Contributing (PR Guide)",
+            "",
+            "Issues and PRs are welcome! To keep the signal-to-noise ratio high:",
+            "",
+            "1. **Primary sources first**: Prefer official labs, research orgs, public benchmarks, and foundational papers over aggregators or SEO directories.",
+            "2. **One in, one out mindset**: Keep each category concise; explain what gap a new entry fills or which outdated link it replaces.",
+            "3. **Edit the source only**: Update `catalog.json` and run `python build.py` so all generated artifacts stay in sync.",
+            "",
+        ]
+    else:
+        switcher = "[English](./README.md) | **简体中文**"
+        stats = (
+            f"当前收录：**{len(catalog['categories'])} 大类** · "
+            f"**{total_bookmarks} 个精选一手入口** · "
+            f"**{total_feeds} 个高信噪比 RSS 源** · "
+            f"**{total_radars} 个社区领域雷达**。"
+        )
+        intro = [
+            "## 为什么做这套信息系统？",
+            "",
+            "- **书签（静态地图）≠ RSS（动态流）**：书签负责“按需打开工具、榜单与经典论文”；RSS 负责“不进邮箱、无算法干扰地追踪一手实验室与研究机构更新”。两者互补，无法互相替代。",
+            "- **少即是多（克制策展）**：拒绝“只加不减”的千条大杂烩。每个分类严格控制数量，只收一手源头与公认里程碑；细分深挖直接交给末尾引用的社区 `[雷达]` Awesome Lists。",
+            "- **单一数据源**：所有内容只在 [`catalog.json`](./catalog.json) 维护，运行 `python build.py`（零第三方依赖）即可同步生成中英文 README、中英文浏览器书签与 `feeds.opml`。",
+            "",
+            "## 5 分钟快速上手",
+            "",
+            "1. **导入浏览器书签（Chrome / Edge / Firefox / Safari）**：",
+            "   - 打开浏览器「书签管理器」→「导入书签」→ 选择 [`bookmarks.zh-CN.html`](./bookmarks.zh-CN.html)（中文版）或 [`bookmarks.html`](./bookmarks.html)（英文版）。",
+            "2. **导入 RSS 订阅源（零邮箱污染）**：",
+            "   - 在任意 RSS 阅读器（如 Folo / NetNewsWire / Inoreader / Feedly）中选择「导入 OPML」→ 选择 [`feeds.opml`](./feeds.opml)。",
+            "3. **本地维护与二次定制**：",
+            "   - 编辑 [`catalog.json`](./catalog.json)，运行 `python build.py` 即可一键重新生成全部文件。",
+            "",
+            "---",
+            "",
+            "## AI 全景目录（10 大类）",
+            "",
+        ]
+        table_header = ["| 名称 | 定位 | RSS |", "| :--- | :--- | :---: |"]
+        radar_heading = "**延伸领域雷达（社区持续维护）**"
+        footer = [
             "---",
             "",
             "## 收录与共建原则（PR 指南）",
@@ -186,23 +209,67 @@ def build_readme_md(catalog: dict) -> str:
             "",
             "1. **一手优先**：优先收录模型厂商、研究机构、官方榜单与开源项目一手入口，不收二手搬运站或软文导航站。",
             "2. **加新必汰旧**：每个大类保持精炼，新增条目请说明它填补了哪块空白，或可以替代哪条过时链接。",
-            "3. **只改数据源**：提交 PR 时只需修改 `catalog.json` 并运行 `python build.py` 更新生成产物。",
+            "3. **只改数据源**：提交 PR 时只需修改 `catalog.json` 并运行 `python build.py` 更新全部生成产物。",
             "",
         ]
-    )
+
+    lines = [
+        f"# {catalog['title'][lang]}",
+        "",
+        switcher,
+        "",
+        f"> {catalog['subtitle'][lang]}",
+        "",
+        stats,
+        "",
+        *intro,
+    ]
+
+    for cat in catalog["categories"]:
+        lines.append(f"### {cat[name_key]}")
+        lines.append("")
+        lines.append(f"_{cat[summary_key]}_")
+        lines.append("")
+
+        if cat.get("items"):
+            lines.extend(table_header)
+            for item in cat["items"]:
+                rss_cell = f"[RSS]({item['rss']})" if item.get("rss") else "—"
+                lines.append(f"| [{item[name_key]}]({item['url']}) | {item[desc_key]} | {rss_cell} |")
+            lines.append("")
+
+        for sub in cat.get("subfolders", []):
+            lines.append(f"#### {sub[name_key]}")
+            lines.append("")
+            lines.extend(table_header)
+            for item in sub["items"]:
+                rss_cell = f"[RSS]({item['rss']})" if item.get("rss") else "—"
+                lines.append(f"| [{item[name_key]}]({item['url']}) | {item[desc_key]} | {rss_cell} |")
+            lines.append("")
+
+        if cat.get("radars"):
+            lines.append(radar_heading)
+            for radar in cat["radars"]:
+                lines.append(f"- **[{radar[name_key]}]({radar['url']})**: {radar[desc_key]}")
+            lines.append("")
+
+    lines.extend(footer)
     return "\n".join(lines)
 
 
 def main() -> None:
     catalog = load_catalog()
 
-    bookmarks_path = ROOT / "bookmarks.html"
-    opml_path = ROOT / "feeds.opml"
-    readme_path = ROOT / "README.md"
+    outputs = {
+        "README.md": build_readme_md(catalog, "en"),
+        "README.zh-CN.md": build_readme_md(catalog, "zh"),
+        "bookmarks.html": build_bookmarks_html(catalog, "en"),
+        "bookmarks.zh-CN.html": build_bookmarks_html(catalog, "zh"),
+        "feeds.opml": build_feeds_opml(catalog),
+    }
 
-    bookmarks_path.write_text(build_bookmarks_html(catalog), encoding="utf-8")
-    opml_path.write_text(build_feeds_opml(catalog), encoding="utf-8")
-    readme_path.write_text(build_readme_md(catalog), encoding="utf-8")
+    for filename, content in outputs.items():
+        (ROOT / filename).write_text(content, encoding="utf-8")
 
     # Sanity check: detect duplicate URLs
     seen_urls: dict[str, str] = {}
@@ -211,11 +278,11 @@ def main() -> None:
         for _, item in iter_category_items(cat):
             url = item["url"].rstrip("/")
             if url in seen_urls:
-                duplicates.append((item["name"], seen_urls[url], item["url"]))
+                duplicates.append((item["name_en"], seen_urls[url], item["url"]))
             else:
-                seen_urls[url] = item["name"]
+                seen_urls[url] = item["name_en"]
 
-    print(f"Generated: {bookmarks_path.name}, {opml_path.name}, {readme_path.name}")
+    print("Generated:", ", ".join(outputs.keys()))
     if duplicates:
         print("WARNING: Duplicate URLs detected:")
         for dup in duplicates:
