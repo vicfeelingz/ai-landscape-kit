@@ -22,30 +22,9 @@ Currently curated: **10 categories** · **111 primary entries** · **14 high-sig
 
 ## AI Landscape Map
 
-```mermaid
-flowchart TB
-    subgraph TOP["Applications & Physical World"]
-        C03["03 Assistants & Agents"]
-        C04["04 Multimodal Generation"]
-        C05["05 World Models & Embodied AI"]
-        C06["06 AI for Science"]
-    end
-    subgraph CORE["Intelligence Core & Measurement"]
-        C01["01 Foundation Models & Labs"]
-        C02["02 Benchmarks, Evals & Methodology"]
-        C01 <--> C02
-    end
-    subgraph BASE["Engineering & Physical Foundation"]
-        C07["07 Open Source, Data & Dev Stack"]
-        C08["08 Compute, Chips & Infrastructure"]
-    end
-    subgraph META["Knowledge & Guardrails"]
-        C09["09 Research & Landmark Papers"]
-        C10["10 Industry, Safety & Governance"]
-    end
-    BASE --> CORE --> TOP
-    META -.-> CORE
-```
+<p align="center">
+  <img src="./assets/landscape-map-en.svg" alt="AI Landscape Architecture Map" width="100%" />
+</p>
 
 ## Why This Kit?
 
