@@ -4,11 +4,11 @@
     <title>AI Landscape Kit - RSS Feeds</title>
   </head>
   <body>
-    <outline text="02 Foundation Models &amp; Labs" title="02 Foundation Models &amp; Labs">
+    <outline text="01 Foundation Models &amp; Labs" title="01 Foundation Models &amp; Labs">
       <outline type="rss" text="OpenAI News" title="OpenAI News" xmlUrl="https://openai.com/news/rss.xml" htmlUrl="https://openai.com/" />
       <outline type="rss" text="Google DeepMind Blog" title="Google DeepMind Blog" xmlUrl="https://deepmind.google/blog/rss.xml" htmlUrl="https://deepmind.google/" />
     </outline>
-    <outline text="04 Agents, Open Source &amp; Dev" title="04 Agents, Open Source &amp; Dev">
+    <outline text="07 Open Source, Data &amp; Dev Stack" title="07 Open Source, Data &amp; Dev Stack">
       <outline type="rss" text="Hugging Face Blog" title="Hugging Face Blog" xmlUrl="https://huggingface.co/blog/feed.xml" htmlUrl="https://huggingface.co/" />
     </outline>
     <outline text="08 Compute, Chips &amp; Infrastructure" title="08 Compute, Chips &amp; Infrastructure">
