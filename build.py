@@ -224,7 +224,7 @@ def build_lang_switch_svg(target_lang: str) -> str:
 
 
 def build_landscape_svg(catalog: dict, lang: str) -> str:
-    """Generate a high-contrast, large-font, futuristic code-style SVG architecture map."""
+    """Generate a crisp, ultra-high-contrast light-canvas architecture diagram with explicit labeled relationships."""
     counts = {}
     total_nodes = 0
     total_feeds = 0
@@ -236,37 +236,45 @@ def build_landscape_svg(catalog: dict, lang: str) -> str:
 
     if lang == "en":
         header_right = f"10 LAYERS · {total_nodes} NODES · {total_feeds} RSS"
-        l3_title = "LAYER 03 // APPLICATIONS &amp; PHYSICAL WORLD"
-        l2_title = "LAYER 02 // INTELLIGENCE CORE &amp; MEASUREMENT"
-        l1_title = "LAYER 01 // ENGINEERING &amp; COMPUTE BASE"
-        meta_title = "CROSS-CUTTING // RESEARCH, INDUSTRY &amp; GUARDRAILS"
+        l3_title = "LAYER 03  ·  APPLICATIONS &amp; PHYSICAL WORLD"
+        l2_title = "LAYER 02  ·  INTELLIGENCE CORE &amp; MEASUREMENT"
+        l1_title = "LAYER 01  ·  ENGINEERING &amp; COMPUTE FOUNDATION"
+        meta_title = "CROSS-CUTTING  ·  KNOWLEDGE &amp; GUARDRAILS"
+        rel_up_top = "POWERS APPLICATIONS"
+        rel_mid = "EVAL &amp; FEEDBACK"
+        rel_up_core = "COMPUTE, DATA &amp; DEV SUPPORT"
+        rel_meta = "RESEARCH IDEAS &amp; SAFETY CONSTRAINTS"
         cards = {
-            "01": ("01", "Foundation Models &amp; Labs", "OpenAI · Anthropic · DeepMind · DeepSeek · Seed ...", f"{counts['01']} NODES"),
-            "02": ("02", "Benchmarks &amp; Methodology", "AA · Fidian · TBS · Arena · Collina Verifier", f"{counts['02']} NODES"),
-            "03": ("03", "Assistants &amp; Agents", "Chat · Muse · OpenClaw", f"{counts['03']} NODES"),
-            "04": ("04", "Multimodal Gen", "Veo · Seedance · Kling", f"{counts['04']} NODES"),
-            "05": ("05", "World &amp; Embodied", "JEPA · Robots · FSD", f"{counts['05']} NODES"),
-            "06": ("06", "AI for Science", "AlphaFold · ESM · Bio", f"{counts['06']} NODES"),
-            "07": ("07", "Open Source, Data &amp; Dev Stack", "Hugging Face · Datasets · Ollama · MCP · Harnesses", f"{counts['07']} NODES"),
-            "08": ("08", "Compute, Chips &amp; Infrastructure", "NVIDIA Benchmarks · Epoch AI · SemiAnalysis", f"{counts['08']} NODES"),
-            "09": ("09", "Research &amp; Landmark Papers", "arXiv · HF Papers · 15 Papers (Transformer, RLVR, JEPA)", f"{counts['09']} NODES"),
-            "10": ("10", "Industry, Safety &amp; Governance", "Hacker News · Top Tech Blogs · METR · AI Policy", f"{counts['10']} NODES"),
+            "01": ("01", "Foundation Models &amp; Labs", "OpenAI · Anthropic · DeepMind · DeepSeek · Seed", f"{counts['01']} nodes"),
+            "02": ("02", "Benchmarks &amp; Methodology", "AA · Fidian · TBS · Arena · Collina Verifier", f"{counts['02']} nodes"),
+            "03": ("03", "Assistants &amp; Agents", "Chat · Muse · OpenClaw", f"{counts['03']} nodes"),
+            "04": ("04", "Multimodal Gen", "Veo · Seedance · Kling", f"{counts['04']} nodes"),
+            "05": ("05", "World &amp; Embodied", "JEPA · Robots · FSD", f"{counts['05']} nodes"),
+            "06": ("06", "AI for Science", "AlphaFold · ESM · Bio", f"{counts['06']} nodes"),
+            "07": ("07", "Open Source, Data &amp; Dev Stack", "Hugging Face · Datasets · Ollama · MCP · Harnesses", f"{counts['07']} nodes"),
+            "08": ("08", "Compute, Chips &amp; Infrastructure", "NVIDIA Benchmarks · Epoch AI · SemiAnalysis", f"{counts['08']} nodes"),
+            "09": ("09", "Research &amp; Landmark Papers", "arXiv · HF Papers · 15 Landmarks (Transformer, RLVR)", f"{counts['09']} nodes"),
+            "10": ("10", "Industry, Safety &amp; Governance", "Hacker News · Top Tech Blogs · METR · AI Policy", f"{counts['10']} nodes"),
         }
         font_sans = "'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif"
     else:
         header_right = f"10 大类 · {total_nodes} 入口 · {total_feeds} RSS"
-        l3_title = "LAYER 03 // 应用层与物理世界"
-        l2_title = "LAYER 02 // 智能源头与评测尺子"
-        l1_title = "LAYER 01 // 工程与物理底座"
-        meta_title = "横向支撑 // 思想源头与外部护栏"
+        l3_title = "LAYER 03  ·  应用层与物理世界"
+        l2_title = "LAYER 02  ·  智能源头与评测尺子"
+        l1_title = "LAYER 01  ·  工程与物理底座"
+        meta_title = "横向支撑  ·  思想源头与安全护栏"
+        rel_up_top = "能力赋能各类应用与物理世界"
+        rel_mid = "评测与防刷榜反馈"
+        rel_up_core = "算力 · 数据 · 开源工程支撑"
+        rel_meta = "前沿论文引领 · 行业观察与安全对齐约束"
         cards = {
-            "01": ("01", "基础模型与厂商", "OpenAI · Anthropic · DeepMind · DeepSeek · 字节 Seed 等", f"{counts['01']} 条"),
-            "02": ("02", "榜单、评测与方法论", "AA · Fidian · TBS · Arena · Collina 防刷榜验证", f"{counts['02']} 条"),
+            "01": ("01", "基础模型与厂商", "OpenAI · Anthropic · DeepMind · DeepSeek · Seed 等", f"{counts['01']} 条"),
+            "02": ("02", "榜单、评测与方法论", "AA · Fidian · TBS · Arena · Collina 验证器", f"{counts['02']} 条"),
             "03": ("03", "个人助理与智能体", "对话 · 办公 · OpenClaw", f"{counts['03']} 条"),
             "04": ("04", "多模态内容生成", "Veo · Seedance · 可灵", f"{counts['04']} 条"),
             "05": ("05", "世界模型与具身", "JEPA · 机器人 · FSD", f"{counts['05']} 条"),
             "06": ("06", "AI for Science", "AlphaFold · ESM · 科研", f"{counts['06']} 条"),
-            "07": ("07", "开源生态、数据与工程开发", "Hugging Face · 数据集 · 训练指南 · MCP 协议与框架", f"{counts['07']} 条"),
+            "07": ("07", "开源生态、数据与工程开发", "Hugging Face · 数据集 · 训练指南 · MCP 与框架", f"{counts['07']} 条"),
             "08": ("08", "算力、芯片与基础设施", "NVIDIA 硬件基准 · Epoch AI 算力研究 · SemiAnalysis", f"{counts['08']} 条"),
             "09": ("09", "论文、里程碑与学习", "arXiv · HF Papers · 15 篇奠基名作（Transformer / RLVR）", f"{counts['09']} 条"),
             "10": ("10", "行业、安全与治理", "Hacker News · 一线技术博客 · METR 安全评测与政策", f"{counts['10']} 条"),
@@ -275,82 +283,99 @@ def build_landscape_svg(catalog: dict, lang: str) -> str:
 
     font_mono = "'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace"
 
-    def render_card(x: int, y: int, w: int, h: int, cid: str, accent: str, title_size: int = 18) -> str:
+    def render_card(x: int, y: int, w: int, h: int, cid: str, accent: str, pill_bg: str, title_size: int = 18) -> str:
         num, title, sub, badge = cards[cid]
-        badge_w = 68 if lang == "en" else 56
-        return f"""    <g transform="translate({x},{y})">
-      <rect width="{w}" height="{h}" rx="10" fill="#162033" stroke="#334155" stroke-width="1.5"/>
-      <rect x="0" y="0" width="5" height="{h}" rx="2.5" fill="{accent}"/>
-      <text x="16" y="25" font-family="{font_mono}" font-size="13" font-weight="800" fill="{accent}">{num}</text>
-      <rect x="{w - badge_w - 10}" y="10" width="{badge_w}" height="21" rx="10.5" fill="{accent}" fill-opacity="0.2" stroke="{accent}" stroke-opacity="0.6" stroke-width="1"/>
-      <text x="{w - badge_w / 2 - 10:.1f}" y="24.5" text-anchor="middle" font-family="{font_mono}" font-size="11" font-weight="700" fill="#FFFFFF">{badge}</text>
-      <text x="16" y="55" font-family="{font_sans}" font-size="{title_size}" font-weight="800" fill="#FFFFFF">{title}</text>
-      <text x="16" y="79" font-family="{font_sans}" font-size="13" font-weight="500" fill="#CBD5E1">{sub}</text>
+        badge_w = 68 if lang == "en" else 52
+        return f"""    <g transform="translate({x},{y})" filter="url(#cardShadow)">
+      <rect width="{w}" height="{h}" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+      <rect x="0" y="0" width="6" height="{h}" rx="3" fill="{accent}"/>
+      <rect x="16" y="10" width="28" height="20" rx="5" fill="{pill_bg}"/>
+      <text x="30" y="24" text-anchor="middle" font-family="{font_mono}" font-size="12" font-weight="800" fill="{accent}">{num}</text>
+      <rect x="{w - badge_w - 10}" y="10" width="{badge_w}" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="{w - badge_w / 2 - 10:.1f}" y="23.5" text-anchor="middle" font-family="{font_mono}" font-size="11" font-weight="700" fill="#334155">{badge}</text>
+      <text x="16" y="55" font-family="{font_sans}" font-size="{title_size}" font-weight="800" fill="#0F172A">{title}</text>
+      <text x="16" y="79" font-family="{font_sans}" font-size="13" font-weight="500" fill="#334155">{sub}</text>
     </g>"""
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 726" width="960" height="726" role="img" aria-label="AI Landscape Architecture Map">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 812" width="960" height="812" role="img" aria-label="AI Landscape Architecture Map">
   <defs>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.1" fill="#334155" fill-opacity="0.5"/>
+    <pattern id="lightDots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#CBD5E1" fill-opacity="0.7"/>
     </pattern>
-    <marker id="arrCyan" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#22D3EE"/>
+    <filter id="cardShadow" x="-4%" y="-6%" width="108%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284C7"/>
     </marker>
-    <marker id="arrViolet" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A5B4FC"/>
+    <marker id="arrPurple" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6D28D9"/>
+    </marker>
+    <marker id="arrAmber" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B45309"/>
     </marker>
   </defs>
 
-  <!-- Canvas -->
-  <rect x="0" y="0" width="960" height="726" rx="16" fill="#0B1120"/>
-  <rect x="0" y="0" width="960" height="726" rx="16" fill="url(#dots)"/>
-  <rect x="1.5" y="1.5" width="957" height="723" rx="15" fill="none" stroke="#334155" stroke-width="2"/>
+  <!-- Crisp Light Canvas -->
+  <rect x="0" y="0" width="960" height="812" rx="16" fill="#F8FAFC"/>
+  <rect x="0" y="0" width="960" height="812" rx="16" fill="url(#lightDots)"/>
+  <rect x="1.5" y="1.5" width="957" height="809" rx="15" fill="none" stroke="#CBD5E1" stroke-width="2"/>
 
-  <!-- Terminal Header -->
-  <rect x="1.5" y="1.5" width="957" height="48" rx="15" fill="#111A2E"/>
-  <line x1="1.5" y1="50" x2="958.5" y2="50" stroke="#334155" stroke-width="1.5"/>
-  <circle cx="28" cy="26" r="6" fill="#F87171"/>
-  <circle cx="48" cy="26" r="6" fill="#FBBF24"/>
-  <circle cx="68" cy="26" r="6" fill="#34D399"/>
-  <text x="90" y="31" font-family="{font_mono}" font-size="14" font-weight="700" fill="#F8FAFC">ai-landscape-kit // architecture.map</text>
-  <rect x="694" y="12" width="246" height="27" rx="13.5" fill="#1E293B" stroke="#22D3EE" stroke-opacity="0.6" stroke-width="1.2"/>
-  <text x="817" y="30" text-anchor="middle" font-family="{font_mono}" font-size="12" font-weight="700" fill="#67E8F9">{header_right}</text>
+  <!-- Code-style Top Header Bar (Dark Slate for crisp tech contrast) -->
+  <rect x="1.5" y="1.5" width="957" height="46" rx="15" fill="#0F172A"/>
+  <circle cx="26" cy="24.5" r="5.5" fill="#F87171"/>
+  <circle cx="44" cy="24.5" r="5.5" fill="#FBBF24"/>
+  <circle cx="62" cy="24.5" r="5.5" fill="#34D399"/>
+  <text x="84" y="29" font-family="{font_mono}" font-size="14" font-weight="700" fill="#F8FAFC">ai-landscape-kit // architecture.map</text>
+  <rect x="698" y="11" width="242" height="27" rx="13.5" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="819" y="29" text-anchor="middle" font-family="{font_mono}" font-size="12" font-weight="700" fill="#7DD3FC">{header_right}</text>
 
-  <!-- LAYER 03: Applications & Physical World -->
-  <rect x="20" y="64" width="920" height="146" rx="12" fill="#0E1A2B" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.5"/>
-  <text x="34" y="88" font-family="{font_mono}" font-size="13.5" font-weight="800" fill="#22D3EE">{l3_title}</text>
-{render_card(34, 102, 214, 94, "03", "#22D3EE", 17)}
-{render_card(260, 102, 214, 94, "04", "#22D3EE", 17)}
-{render_card(486, 102, 214, 94, "05", "#22D3EE", 17)}
-{render_card(712, 102, 214, 94, "06", "#22D3EE", 17)}
+  <!-- LAYER 03: Applications & Physical World (Sky Blue) -->
+  <rect x="20" y="64" width="920" height="148" rx="12" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.8"/>
+  <text x="34" y="88" font-family="{font_mono}" font-size="13.5" font-weight="800" fill="#0369A1">{l3_title}</text>
+{render_card(34, 102, 214, 94, "03", "#0284C7", "#E0F2FE", 17)}
+{render_card(260, 102, 214, 94, "04", "#0284C7", "#E0F2FE", 17)}
+{render_card(486, 102, 214, 94, "05", "#0284C7", "#E0F2FE", 17)}
+{render_card(712, 102, 214, 94, "06", "#0284C7", "#E0F2FE", 17)}
 
-  <!-- Arrows: Layer 02 -> Layer 03 -->
-  <line x1="250" y1="236" x2="250" y2="213" stroke="#22D3EE" stroke-width="2.2" marker-end="url(#arrCyan)"/>
-  <line x1="480" y1="236" x2="480" y2="213" stroke="#22D3EE" stroke-width="2.2" marker-end="url(#arrCyan)"/>
-  <line x1="710" y1="236" x2="710" y2="213" stroke="#22D3EE" stroke-width="2.2" marker-end="url(#arrCyan)"/>
+  <!-- Explicit Relationship Row: Layer 02 -> Layer 03 -->
+  <line x1="250" y1="256" x2="250" y2="217" stroke="#0284C7" stroke-width="2.4" marker-end="url(#arrBlue)"/>
+  <line x1="710" y1="256" x2="710" y2="217" stroke="#0284C7" stroke-width="2.4" marker-end="url(#arrBlue)"/>
+  <rect x="346" y="222" width="268" height="26" rx="13" fill="#0284C7"/>
+  <text x="480" y="239.5" text-anchor="middle" font-family="{font_sans}" font-size="12.5" font-weight="700" fill="#FFFFFF">▲  {rel_up_top}  ▲</text>
 
-  <!-- LAYER 02: Intelligence Core & Measurement -->
-  <rect x="20" y="238" width="920" height="146" rx="12" fill="#151833" stroke="#818CF8" stroke-opacity="0.7" stroke-width="1.8"/>
-  <text x="34" y="262" font-family="{font_mono}" font-size="13.5" font-weight="800" fill="#A5B4FC">{l2_title}</text>
-{render_card(34, 276, 418, 94, "01", "#A5B4FC", 19)}
-  <line x1="460" y1="323" x2="500" y2="323" stroke="#A5B4FC" stroke-width="2.5" marker-start="url(#arrViolet)" marker-end="url(#arrViolet)"/>
-{render_card(508, 276, 418, 94, "02", "#A5B4FC", 19)}
+  <!-- LAYER 02: Intelligence Core & Measurement (Deep Violet) -->
+  <rect x="20" y="260" width="920" height="148" rx="12" fill="#F5F3FF" stroke="#6D28D9" stroke-width="2"/>
+  <text x="34" y="284" font-family="{font_mono}" font-size="13.5" font-weight="800" fill="#5B21B6">{l2_title}</text>
+{render_card(34, 298, 374, 94, "01", "#6D28D9", "#EDE9FE", 19)}
+  <line x1="416" y1="345" x2="544" y2="345" stroke="#6D28D9" stroke-width="2.5" marker-start="url(#arrPurple)" marker-end="url(#arrPurple)"/>
+  <rect x="424" y="317" width="112" height="22" rx="6" fill="#6D28D9"/>
+  <text x="480" y="332" text-anchor="middle" font-family="{font_sans}" font-size="11.5" font-weight="700" fill="#FFFFFF">{rel_mid}</text>
+{render_card(552, 298, 374, 94, "02", "#6D28D9", "#EDE9FE", 19)}
 
-  <!-- Arrows: Layer 01 -> Layer 02 -->
-  <line x1="250" y1="410" x2="250" y2="387" stroke="#A5B4FC" stroke-width="2.2" marker-end="url(#arrViolet)"/>
-  <line x1="710" y1="410" x2="710" y2="387" stroke="#A5B4FC" stroke-width="2.2" marker-end="url(#arrViolet)"/>
+  <!-- Explicit Relationship Row: Layer 01 -> Layer 02 -->
+  <line x1="250" y1="452" x2="250" y2="413" stroke="#6D28D9" stroke-width="2.4" marker-end="url(#arrPurple)"/>
+  <line x1="710" y1="452" x2="710" y2="413" stroke="#6D28D9" stroke-width="2.4" marker-end="url(#arrPurple)"/>
+  <rect x="346" y="418" width="268" height="26" rx="13" fill="#6D28D9"/>
+  <text x="480" y="435.5" text-anchor="middle" font-family="{font_sans}" font-size="12.5" font-weight="700" fill="#FFFFFF">▲  {rel_up_core}  ▲</text>
 
-  <!-- LAYER 01: Engineering & Compute Base -->
-  <rect x="20" y="412" width="920" height="146" rx="12" fill="#0C2020" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.5"/>
-  <text x="34" y="436" font-family="{font_mono}" font-size="13.5" font-weight="800" fill="#34D399">{l1_title}</text>
-{render_card(34, 450, 440, 94, "07", "#34D399", 19)}
-{render_card(486, 450, 440, 94, "08", "#34D399", 19)}
+  <!-- LAYER 01: Engineering & Compute Base (Emerald) -->
+  <rect x="20" y="456" width="920" height="148" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <text x="34" y="480" font-family="{font_mono}" font-size="13.5" font-weight="800" fill="#047857">{l1_title}</text>
+{render_card(34, 494, 440, 94, "07", "#059669", "#D1FAE5", 19)}
+{render_card(486, 494, 440, 94, "08", "#059669", "#D1FAE5", 19)}
 
-  <!-- CROSS-CUTTING: Knowledge & Guardrails -->
-  <rect x="20" y="572" width="920" height="136" rx="12" fill="#1F1912" stroke="#FBBF24" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="6 4"/>
-  <text x="34" y="596" font-family="{font_mono}" font-size="13.5" font-weight="800" fill="#FCD34D">{meta_title}</text>
-{render_card(34, 608, 440, 88, "09", "#FBBF24", 18)}
-{render_card(486, 608, 440, 88, "10", "#FBBF24", 18)}
+  <!-- Explicit Relationship Row: Cross-Cutting -> Entire Stack -->
+  <line x1="250" y1="648" x2="250" y2="609" stroke="#B45309" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#arrAmber)"/>
+  <line x1="710" y1="648" x2="710" y2="609" stroke="#B45309" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#arrAmber)"/>
+  <rect x="310" y="614" width="340" height="26" rx="13" fill="#B45309"/>
+  <text x="480" y="631.5" text-anchor="middle" font-family="{font_sans}" font-size="12.5" font-weight="700" fill="#FFFFFF">▲  {rel_meta}  ▲</text>
+
+  <!-- CROSS-CUTTING: Knowledge & Guardrails (Amber) -->
+  <rect x="20" y="652" width="920" height="144" rx="12" fill="#FFFBEB" stroke="#B45309" stroke-width="1.8" stroke-dasharray="7 4"/>
+  <text x="34" y="676" font-family="{font_mono}" font-size="13.5" font-weight="800" fill="#92400E">{meta_title}</text>
+{render_card(34, 688, 440, 92, "09", "#B45309", "#FEF3C7", 18)}
+{render_card(486, 688, 440, 92, "10", "#B45309", "#FEF3C7", 18)}
 </svg>
 """
 
