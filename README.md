@@ -1,248 +1,264 @@
-# AI 全景信息系统（AI Landscape Kit）
+# AI Landscape Kit
 
-> 精炼、高信噪比的 AI 领域全景起点：一份单一数据源，同步生成浏览器书签（bookmarks.html）、RSS 订阅源（feeds.opml）与可读全景地图（README.md）。
+**English** | [简体中文](./README.zh-CN.md)
 
-当前收录：**10 大类** · **87 个精选一手入口** · **14 个高信噪比 RSS 源** · **9 个社区领域雷达**。
+> A curated, high-signal starter kit for the AI landscape: one catalog.json generates browser bookmarks (bookmarks.html), RSS feeds (feeds.opml), and bilingual landscape docs.
 
-## 为什么做这套信息系统？
+Currently curated: **10 categories** · **102 primary entries** · **14 high-signal RSS feeds** · **9 community radars**.
 
-- **书签（静态地图）≠ RSS（动态流）**：书签负责“按需打开工具、榜单与经典论文”；RSS 负责“不进邮箱、无算法干扰地追踪一手实验室与研究机构更新”。两者互补，无法互相替代。
-- **少即是多（克制策展）**：拒绝“只加不减”的千条大杂烩。每个分类严格控制数量，只收一手源头与公认里程碑；细分深挖直接交给末尾引用的社区 `[雷达]` Awesome Lists。
-- **单一数据源**：所有内容只在 `catalog.json` 维护，运行 `python build.py` 即可同步生成 `bookmarks.html`、`feeds.opml` 与 `README.md`。
+## Why This Kit?
 
-## 5 分钟快速上手
+- **Bookmarks (Static Map) != RSS (Live Stream)**: Bookmarks are for opening tools, live leaderboards, and landmark papers on demand; RSS is for tracking official lab blogs and research orgs without email overload or algorithmic feeds.
+- **Less Is More**: Instead of an ever-growing list of 1,000+ links, each category stays tight and primary-source first. Deeper exploration is delegated to maintained community `[Radar]` Awesome Lists at the bottom of each section.
+- **Single Source of Truth**: Edit [`catalog.json`](./catalog.json) once and run `python build.py` (zero dependencies) to regenerate both English & Chinese READMEs, browser bookmark files, and `feeds.opml`.
 
-1. **导入浏览器书签（Chrome / Edge / Firefox / Safari）**：
-   - 打开浏览器「书签管理器」→「导入书签」→ 选择本仓库的 [`bookmarks.html`](./bookmarks.html)。
-   - 导入前若已有旧版 `AI` 书签夹，建议先删掉避免重复。
-2. **导入 RSS 订阅源（零邮箱污染）**：
-   - 在任意 RSS 阅读器（如 Folo / NetNewsWire / Inoreader / Feedly）中选择「导入 OPML」→ 选择 [`feeds.opml`](./feeds.opml)。
-3. **本地维护与二次定制**：
-   - 编辑 [`catalog.json`](./catalog.json)，运行 `python build.py`（无需安装任何第三方依赖）即可重新生成全部文件。
+## 5-Minute Quickstart
+
+1. **Import Browser Bookmarks (Chrome / Edge / Firefox / Safari)**:
+   - Open your browser's Bookmark Manager -> **Import Bookmarks** -> select [`bookmarks.html`](./bookmarks.html) (English) or [`bookmarks.zh-CN.html`](./bookmarks.zh-CN.html) (Chinese).
+2. **Import RSS Feeds (Zero Inbox Clutter)**:
+   - In any RSS reader (Folo, NetNewsWire, Inoreader, Feedly, FreshRSS), choose **Import OPML** -> select [`feeds.opml`](./feeds.opml).
+3. **Customize Locally**:
+   - Edit [`catalog.json`](./catalog.json) and run `python build.py`.
 
 ---
 
-## AI 全景目录（10 大类）
+## AI Landscape Directory (10 Categories)
 
-### 01 个人助理与日常入口
+### 01 Assistants & Daily Entry
 
-_面向个人的高频对话与搜索入口，放在最顶部方便每天随手点开。_
+_Everyday conversational AI and search assistants placed at the top for fast daily access._
 
-| 名称 | 定位 | RSS |
+| Name | What It Is | RSS |
 | :--- | :--- | :---: |
-| [ChatGPT](https://chatgpt.com/) | OpenAI 对话助手与多模态工作台 | — |
-| [Claude](https://claude.ai/) | Anthropic 对话助手，长文本与编程体验突出 | — |
-| [Gemini](https://gemini.google.com/) | Google 多模态个人助理与 Workspace 集成入口 | — |
-| [Perplexity](https://www.perplexity.ai/) | AI 驱动的联网搜索与深度研究引擎 | — |
-| [Grok](https://grok.com/) | xAI 对话助手，深度结合实时信息流 | — |
-| [DeepSeek Chat](https://chat.deepseek.com/) | 深度求索对话入口，推理与性价比突出 | — |
-| [Kimi](https://www.kimi.com/) | 月之暗面长上下文对话与文档分析助手 | — |
-| [Qwen Chat](https://chat.qwen.ai/) | 阿里通义千问官方多模态对话平台 | — |
-| [Z.ai（智谱清言）](https://chat.z.ai/) | 智谱 GLM 官方国际对话入口 | — |
-| [Microsoft Copilot](https://copilot.microsoft.com/) | 微软生态 AI 助手 | — |
+| [ChatGPT](https://chatgpt.com/) | OpenAI conversational assistant and multimodal workspace | — |
+| [Claude](https://claude.ai/) | Anthropic assistant excelling in long context, writing, and coding | — |
+| [Gemini](https://gemini.google.com/) | Google multimodal assistant deeply integrated with Workspace | — |
+| [Perplexity](https://www.perplexity.ai/) | AI-native web search and deep research engine | — |
+| [Grok](https://grok.com/) | xAI assistant connected to real-time web and X signals | — |
+| [DeepSeek Chat](https://chat.deepseek.com/) | DeepSeek web assistant known for strong reasoning efficiency | — |
+| [Kimi](https://www.kimi.com/) | Moonshot AI assistant for long-context reading and research | — |
+| [Qwen Chat](https://chat.qwen.ai/) | Alibaba Qwen official multimodal chat and reasoning platform | — |
+| [Z.ai (GLM Chat)](https://chat.z.ai/) | Zhipu AI official international chat interface for GLM models | — |
+| [Microsoft Copilot](https://copilot.microsoft.com/) | Microsoft consumer and productivity AI companion | — |
 
-### 02 基础模型与厂商
+### 02 Foundation Models & Labs
 
-_整个 AI 生态的智能源头。所有前沿实验室官网及一手发布动态归于此处，未来新出现的 Frontier Lab 直接追加。_
+_The primary source of frontier intelligence: major foundation model labs and their official release hubs._
 
-| 名称 | 定位 | RSS |
+| Name | What It Is | RSS |
 | :--- | :--- | :---: |
-| [OpenAI](https://openai.com/) | GPT / o 系列前沿基础模型实验室 | [RSS](https://openai.com/news/rss.xml) |
-| [Anthropic](https://www.anthropic.com/) | Claude 系列模型与 AI 安全前沿实验室 | — |
-| [Google DeepMind](https://deepmind.google/) | Gemini、AlphaFold 与 Genie 等前沿研究实验室 | [RSS](https://deepmind.google/blog/rss.xml) |
-| [Meta AI](https://ai.meta.com/) | Llama 开源系列与 JEPA 世界模型研究 | — |
-| [xAI](https://x.ai/) | Grok 系列模型与超大规模集群实验室 | — |
-| [DeepSeek](https://www.deepseek.com/) | 开源推理与高效 MoE 架构代表厂商 | — |
-| [Moonshot AI（月之暗面）](https://www.moonshot.ai/) | Kimi 背后研发团队，主打长上下文与强化学习 | — |
-| [阿里 Qwen](https://qwen.ai/) | 通义千问开源与闭源全尺寸模型家族 | — |
-| [智谱 Z.ai（GLM）](https://z.ai/) | GLM 系列基础模型与 Agent 研究 | — |
-| [Mistral AI](https://mistral.ai/) | 欧洲头部开源与高效模型实验室 | — |
-| [SSI（Safe Superintelligence）](https://ssi.inc/) | Ilya Sutskever 创立的专注安全超级智能实验室 | — |
+| [OpenAI](https://openai.com/) | Frontier lab behind the GPT and reasoning model families | [RSS](https://openai.com/news/rss.xml) |
+| [Anthropic](https://www.anthropic.com/) | Safety-focused frontier lab behind Claude and interpretability research | — |
+| [Google DeepMind](https://deepmind.google/) | Frontier lab behind Gemini, AlphaFold, and Genie world models | [RSS](https://deepmind.google/blog/rss.xml) |
+| [Meta AI](https://ai.meta.com/) | Open-weights Llama models and JEPA world model research | — |
+| [xAI](https://x.ai/) | Frontier lab building Grok models on hyperscale clusters | — |
+| [DeepSeek](https://www.deepseek.com/) | Open-weights reasoning and efficient MoE architecture leader | — |
+| [ByteDance Seed](https://seed.bytedance.com/) | ByteDance frontier AI lab behind Doubao, Seedance, and Seedream | — |
+| [Moonshot AI (Kimi)](https://www.moonshot.ai/) | Research lab behind Kimi, focused on long-context and RL | — |
+| [Alibaba Qwen](https://qwen.ai/) | Open and frontier multilingual & multimodal model family | — |
+| [Zhipu AI / Z.ai (GLM)](https://z.ai/) | GLM foundation model family and agentic systems | — |
+| [MiniMax](https://www.minimax.io/) | Foundation models with linear-attention long context and Hailuo multimodal | — |
+| [Tencent Hunyuan](https://hunyuan.tencent.com/) | Tencent foundation models spanning LLMs, video, and open 3D generation | — |
+| [Mistral AI](https://mistral.ai/) | Leading European open-weights and efficient frontier model lab | — |
+| [NVIDIA Nemotron](https://research.nvidia.com/labs/nemotron/) | NVIDIA open post-training, synthetic data, and reasoning model research | — |
+| [Microsoft Phi](https://azure.microsoft.com/en-us/products/phi) | Microsoft high-efficiency small language and reasoning models | — |
+| [Amazon Nova](https://nova.amazon.com/) | Amazon multimodal foundation model family on AWS | — |
+| [SSI (Safe Superintelligence)](https://ssi.inc/) | Focused superintelligence lab co-founded by Ilya Sutskever | — |
 
-**🔭 延伸领域雷达（社区持续维护）**
-- **[Awesome-LLM（Hannibal046）](https://github.com/Hannibal046/Awesome-LLM)**：社区维护的大模型论文、开源权重与工具总索引
+**Community Radars (Deep Dives)**
+- **[Awesome-LLM (Hannibal046)](https://github.com/Hannibal046/Awesome-LLM)**: Community index of LLM papers, open weights, and tooling
 
-### 03 榜单、评测与方法论
+### 03 Benchmarks, Evals & Methodology
 
-_衡量智能的“尺子”以及防止刷榜失真的判分方法论。不按模态过度切碎，只保留权威主入口。_
+_How intelligence is measured—and how to audit benchmarks against Goodharting and verifier flaws._
 
-#### 模型榜单与基准
+#### Leaderboards & Benchmarks
 
-| 名称 | 定位 | RSS |
+| Name | What It Is | RSS |
 | :--- | :--- | :---: |
-| [Artificial Analysis（AA）](https://artificialanalysis.ai/) | 综合智能指数、速度、价格及多模态模型横向对比主站 | — |
-| [Fidian Frontier Leaderboards](https://fidian.ai/leaderboard/) | 公开可切换基准与判分方式的前沿模型榜单 | — |
-| [Terminal-Bench Science（TBS）](https://terminal-bench-science.ai/) | 斯坦福与 Laude Institute 推出的科研终端任务公开基准 | — |
-| [Arena（原 LMArena）](https://arena.ai/leaderboard) | 大规模人类盲测投票综合榜单 | — |
-| [SWE-bench](https://www.swebench.com/) | 真实软件工程与代码修复能力权威基准 | — |
-| [LiveBench](https://livebench.ai/) | 持续更新题库以防数据污染的动态评测榜 | — |
+| [Artificial Analysis (AA)](https://artificialanalysis.ai/) | Independent intelligence index, speed, pricing, and multimodal leaderboards | — |
+| [Fidian Frontier Leaderboards](https://fidian.ai/leaderboard/) | Public frontier leaderboards with switchable benchmarks and grading methods | — |
+| [Terminal-Bench Science (TBS)](https://terminal-bench-science.ai/) | Stanford & Laude Institute public benchmark for scientific terminal workflows | — |
+| [Arena (formerly LMArena)](https://arena.ai/leaderboard) | Crowdsourced blind human preference leaderboard | — |
+| [SWE-bench](https://www.swebench.com/) | Authoritative benchmark for real-world software engineering | — |
+| [LiveBench](https://livebench.ai/) | Contamination-resistant benchmark refreshed continuously with new tasks | — |
 
-#### 评测方法论与判分
+#### Eval Methodology & Verifiers
 
-| 名称 | 定位 | RSS |
+| Name | What It Is | RSS |
 | :--- | :--- | :---: |
-| [AA 评测方法论](https://artificialanalysis.ai/methodology/intelligence-benchmarking) | Artificial Analysis 智能指数的构建与加权说明 | — |
-| [Fidian：Benchmarking the Benchmarks](https://fidian.ai/blog/benchmarking-the-benchmarks/) | 审计前沿基准测试缺陷与排名失真的深度分析 | — |
-| [Fidian Collina 验证器](https://fidian.ai/collina/) | 面向前沿 Agent 任务的智能体判分与验证系统 | — |
-| [The Goodhart Mirage 论文（arXiv:2612.39507）](https://arxiv.org/abs/2612.39507) | 揭示脆弱自动化判分器如何扭曲榜单与夸大优化收益 | — |
+| [AA Benchmarking Methodology](https://artificialanalysis.ai/methodology/intelligence-benchmarking) | How Artificial Analysis constructs and weights its Intelligence Index | — |
+| [Fidian: Benchmarking the Benchmarks](https://fidian.ai/blog/benchmarking-the-benchmarks/) | Deep audit of verifier flaws and ranking distortions in frontier evals | — |
+| [Fidian Collina Verifier](https://fidian.ai/collina/) | Agentic verification system designed to align grading with oracle truth | — |
+| [The Goodhart Mirage (arXiv:2612.39507)](https://arxiv.org/abs/2612.39507) | How brittle automated verifiers distort leaderboards and inflate RL gains | — |
 
-**🔭 延伸领域雷达（社区持续维护）**
-- **[AI Agent Benchmark Compendium（philschmid）](https://github.com/philschmid/ai-agent-benchmark-compendium)**：50+ 现代 AI Agent 评测基准速查手册
-- **[Awesome AI Benchmarks（FrontierMiningLab）](https://github.com/FrontierMiningLab/awesome-ai-benchmarks)**：全领域 LLM / Agent / 物理 AI 基准地图
+**Community Radars (Deep Dives)**
+- **[AI Agent Benchmark Compendium (philschmid)](https://github.com/philschmid/ai-agent-benchmark-compendium)**: Curated guide to 50+ modern AI agent benchmarks
+- **[Awesome AI Benchmarks (FrontierMiningLab)](https://github.com/FrontierMiningLab/awesome-ai-benchmarks)**: Map of benchmarks across LLMs, agents, and physical AI
 
-### 04 智能体与开源开发
+### 04 Agents, Open Source & Dev
 
-_让 AI 自主执行任务的 Agentic 生态，以及开源模型、协议、数据集与训练微调工具链。_
+_Autonomous agentic systems, tool protocols, open-weights hubs, datasets, and post-training toolchains._
 
-#### 智能体 Agent / Agentic
+#### Agents & Protocols
 
-| 名称 | 定位 | RSS |
+| Name | What It Is | RSS |
 | :--- | :--- | :---: |
-| [Claude Code](https://www.anthropic.com/claude-code) | Anthropic 官方终端编码智能体 | — |
-| [OpenAI Codex](https://openai.com/codex/) | OpenAI 自主软件工程智能体 | — |
-| [Model Context Protocol（MCP）](https://modelcontextprotocol.io/) | 连接 AI 应用与外部工具/数据源的开放标准协议 | — |
-| [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | 极简轻量级 SWE 编码智能体开源实现 | — |
-| [LangGraph](https://github.com/langchain-ai/langgraph) | 有状态、可控循环的 Agent 工作流编排框架 | — |
-| [AutoGen](https://github.com/microsoft/autogen) | 微软多智能体协作框架 | — |
-| [CrewAI](https://github.com/crewAIInc/crewAI) | 面向角色分工的多智能体编排框架 | — |
+| [Claude Code](https://www.anthropic.com/claude-code) | Anthropic official agentic terminal coding tool | — |
+| [OpenAI Codex](https://openai.com/codex/) | OpenAI autonomous software engineering agent | — |
+| [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) | Open standard connecting AI models to external tools and data sources | — |
+| [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | Minimalist open-source SWE coding agent reference implementation | — |
+| [LangGraph](https://github.com/langchain-ai/langgraph) | Stateful, controllable graph framework for agent workflows | — |
+| [AutoGen](https://github.com/microsoft/autogen) | Microsoft multi-agent orchestration framework | — |
+| [CrewAI](https://github.com/crewAIInc/crewAI) | Role-based multi-agent workflow framework | — |
 
-#### 开源社区、数据与训练
+#### Open Source, Data & Training
 
-| 名称 | 定位 | RSS |
+| Name | What It Is | RSS |
 | :--- | :--- | :---: |
-| [Hugging Face](https://huggingface.co/) | 开源模型、数据集与 Demo 的核心枢纽 | [RSS](https://huggingface.co/blog/feed.xml) |
-| [Hugging Face Datasets](https://huggingface.co/datasets) | 公开训练与评测数据集仓库 | — |
-| [Smol Training Playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook) | 从零训练与微调现代语言模型的实战指南 | — |
-| [Transformers 文档](https://huggingface.co/docs/transformers) | 最广泛使用的开源模型推理与微调库文档 | — |
-| [Ollama](https://ollama.com/) | 本机一键运行开源大模型的轻量工具 | — |
-| [GitHub](https://github.com/) | 开源 AI 代码与前沿项目发源地 | — |
+| [Hugging Face](https://huggingface.co/) | Central hub for open models, datasets, and demos | [RSS](https://huggingface.co/blog/feed.xml) |
+| [Hugging Face Datasets](https://huggingface.co/datasets) | Open repository of training and evaluation datasets | — |
+| [Smol Training Playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook) | Practical guide to pre-training and post-training modern LLMs | — |
+| [Transformers Docs](https://huggingface.co/docs/transformers) | Core library documentation for open-source inference and fine-tuning | — |
+| [Ollama](https://ollama.com/) | Simple local runner for open-weights LLMs | — |
+| [GitHub](https://github.com/) | Home of open-source AI codebases and frontier releases | — |
 
-**🔭 延伸领域雷达（社区持续维护）**
-- **[Awesome Agents（t-ai-labs）](https://github.com/t-ai-labs/awesome-agents)**：开源智能体、终端代理与自动化框架目录
+**Community Radars (Deep Dives)**
+- **[Awesome Agents (t-ai-labs)](https://github.com/t-ai-labs/awesome-agents)**: Directory of open-source agents, terminal runners, and automation frameworks
 
-### 05 多模态与内容生成
+### 05 Multimodal & Creative Generation
 
-_覆盖图像、视频、语音、音乐以及未来全模态实时交互创作工具。_
+_Leading platforms for image, video, speech, music, and next-gen multimodal creation._
 
-| 名称 | 定位 | RSS |
+| Name | What It Is | RSS |
 | :--- | :--- | :---: |
-| [Google Flow（Veo）](https://labs.google/fx/tools/flow) | Google 视频生成与创意工作流工具 | — |
-| [Runway](https://runwayml.com/) | AI 视频生成与影视级视觉创作平台 | — |
-| [Midjourney](https://www.midjourney.com/) | 审美与艺术表现领先的 AI 图像生成平台 | — |
-| [ElevenLabs](https://elevenlabs.io/) | 高拟真 AI 语音合成、配音与实时对话引擎 | — |
-| [Suno](https://suno.com/) | 端到端 AI 音乐与歌曲创作平台 | — |
+| [Google Flow (Veo)](https://labs.google/fx/tools/flow) | Google video generation and filmmaking workflow tool | — |
+| [Dreamina / Seedance (ByteDance)](https://dreamina.capcut.com/) | ByteDance creative platform powered by Seedance video and Seedream image models | — |
+| [Kling AI](https://klingai.com/) | High-realism AI video and motion generation platform by Kuaishou | — |
+| [Hailuo AI (MiniMax)](https://www.hailuoai.video/) | MiniMax expressive video and multimodal creation platform | — |
+| [Runway](https://runwayml.com/) | Pioneering AI video generation and studio visual tools | — |
+| [Midjourney](https://www.midjourney.com/) | Aesthetics-leading AI image generation platform | — |
+| [ElevenLabs](https://elevenlabs.io/) | Lifelike AI voice synthesis, dubbing, and real-time audio agents | — |
+| [Suno](https://suno.com/) | End-to-end AI music and song generation platform | — |
 
-### 06 世界模型与具身智能
+### 06 World Models & Embodied AI
 
-_AI 走向物理世界的两条交汇主线：世界模型负责理解与预测物理规律（大脑），具身智能负责操作物理世界（身体）。_
+_AI entering the physical world: world models for understanding physics (brain) and robotics for acting in reality (body)._
 
-#### 世界模型与空间智能
+#### World Models & Spatial Intelligence
 
-| 名称 | 定位 | RSS |
+| Name | What It Is | RSS |
 | :--- | :--- | :---: |
-| [World Labs（李飞飞）](https://worldlabs.ai/about) | 空间智能路线，构建可持久、可探索的 3D 世界模型 | — |
-| [Marble（World Labs）](https://marble.worldlabs.ai/) | World Labs 推出的交互式 3D 世界生成平台 | — |
-| [Meta V-JEPA 2 官方博客](https://ai.meta.com/blog/v-jepa-2-world-model-benchmarks/) | LeCun 主导的抽象表征预测路线（JEPA）视频世界模型 | — |
-| [Meta V-JEPA 2（GitHub）](https://github.com/facebookresearch/vjepa2) | V-JEPA 2 官方开源代码与评测入口 | — |
-| [Google DeepMind Genie](https://deepmind.google/discover/blog/genie-2-a-large-scale-foundation-world-model/) | 生成式可交互基础世界模型路线 | — |
-| [NVIDIA Cosmos](https://developer.nvidia.com/cosmos) | 面向机器人与自动驾驶的物理 AI 世界基础模型平台 | — |
+| [World Labs (Fei-Fei Li)](https://worldlabs.ai/about) | Spatial intelligence lab building persistent, explorable 3D worlds | — |
+| [Marble (World Labs)](https://marble.worldlabs.ai/) | Interactive 3D world generation platform from World Labs | — |
+| [Meta V-JEPA 2 Blog](https://ai.meta.com/blog/v-jepa-2-world-model-benchmarks/) | LeCun's representation-space predictive world model for video & planning | — |
+| [Meta V-JEPA 2 (GitHub)](https://github.com/facebookresearch/vjepa2) | Official open-source code and benchmarks for V-JEPA 2 | — |
+| [Google DeepMind Genie](https://deepmind.google/discover/blog/genie-2-a-large-scale-foundation-world-model/) | Generative interactive foundation world model line | — |
+| [NVIDIA Cosmos](https://developer.nvidia.com/cosmos) | Physical AI world foundation model platform for robotics & AVs | — |
 
-#### 具身智能与机器人
+#### Embodied AI & Robotics
 
-| 名称 | 定位 | RSS |
+| Name | What It Is | RSS |
 | :--- | :--- | :---: |
-| [Figure AI](https://www.figure.ai/) | 通用人形机器人与视觉语言动作模型代表公司 | — |
-| [Boston Dynamics Atlas](https://bostondynamics.com/atlas/) | 高动态运动控制全电动人形机器人标杆 | — |
-| [Tesla AI / Optimus](https://www.tesla.com/AI) | 端到端自动驾驶与人形机器人量产路线 | — |
-| [宇树科技 Unitree](https://www.unitree.com/) | 四足与人形机器人硬件开源及普及化代表 | — |
-| [智元机器人 Agibot](https://agibot.com/) | 具身智能本体、开源数据集与大模型协同代表 | — |
+| [Figure AI](https://www.figure.ai/) | General-purpose humanoid robotics and vision-language-action models | — |
+| [Boston Dynamics Atlas](https://bostondynamics.com/atlas/) | Benchmark all-electric humanoid platform for dynamic locomotion | — |
+| [Tesla AI / Optimus](https://www.tesla.com/AI) | End-to-end autonomy and mass-scale humanoid robotics | — |
+| [Unitree Robotics](https://www.unitree.com/) | Accessible quadruped and humanoid hardware ecosystem | — |
+| [Agibot](https://agibot.com/) | Embodied robotics hardware, open datasets, and foundation policies | — |
 
-**🔭 延伸领域雷达（社区持续维护）**
-- **[Awesome-World-Models（NeuraLiying）](https://github.com/NeuraLiying/Awesome-World-Models)**：持续追踪 340+ 篇世界模型与物理仿真论文
+**Community Radars (Deep Dives)**
+- **[Awesome-World-Models (NeuraLiying)](https://github.com/NeuraLiying/Awesome-World-Models)**: 340+ curated papers on world models and physical simulation
 
 ### 07 AI for Science
 
-_AI 驱动生物、制药、材料、数学与基础科学发现的长期赛道。_
+_AI accelerating biology, drug discovery, materials science, mathematics, and fundamental research._
 
-| 名称 | 定位 | RSS |
+| Name | What It Is | RSS |
 | :--- | :--- | :---: |
-| [AlphaFold 蛋白质结构数据库](https://alphafold.ebi.ac.uk/) | DeepMind 与 EMBL-EBI 联合维护的开源蛋白 3D 结构库 | — |
-| [AlphaFold Server（AF3）](https://alphafoldserver.com/) | 在线运行 AlphaFold 3 预测蛋白、DNA/RNA 与配体相互作用 | — |
-| [AlphaFold 开源代码](https://github.com/google-deepmind/alphafold) | DeepMind 官方 AlphaFold 代码仓库 | — |
-| [ESM 蛋白质语言模型](https://github.com/facebookresearch/esm) | Meta 开源的进化尺度蛋白质语言模型家族 | — |
+| [AlphaFold Protein Structure DB](https://alphafold.ebi.ac.uk/) | Open 3D protein structure database by DeepMind & EMBL-EBI | — |
+| [AlphaFold Server (AF3)](https://alphafoldserver.com/) | Web interface for AlphaFold 3 biomolecular interaction predictions | — |
+| [AlphaFold Open Source](https://github.com/google-deepmind/alphafold) | Official DeepMind AlphaFold repository | — |
+| [ESM (EvolutionaryScale / Meta)](https://github.com/facebookresearch/esm) | Open evolutionary-scale protein language models | — |
 
-### 08 算力、芯片与基础设施
+### 08 Compute, Chips & Infrastructure
 
-_AI 的物理与经济底座：芯片、硬件基准、算力趋势与半导体供应链研究。_
+_The physical and economic foundation of AI: silicon, hardware benchmarks, compute scaling, and supply chains._
 
-| 名称 | 定位 | RSS |
+| Name | What It Is | RSS |
 | :--- | :--- | :---: |
-| [NVIDIA AI 硬件基准](https://developer.nvidia.com/ai-hardware-benchmarks) | GPU 训练与推理性能官方基准数据 | [RSS](https://developer.nvidia.com/blog/feed/) |
-| [Epoch AI](https://epoch.ai/) | AI 算力规模、训练成本与趋势定量研究机构 | [RSS](https://epoch.ai/changelog.xml) |
-| [Epoch AI 芯片供应链方法论](https://epoch.ai/data/ai-chip-components-documentation/methodology) | AI 芯片制程、封装与供应链数据追踪文档 | — |
-| [SemiAnalysis](https://semianalysis.com/) | 半导体、数据中心与 AI 集群深度行业研究 | [RSS](https://newsletter.semianalysis.com/feed) |
+| [NVIDIA AI Hardware Benchmarks](https://developer.nvidia.com/ai-hardware-benchmarks) | Official GPU training and inference performance benchmarks | [RSS](https://developer.nvidia.com/blog/feed/) |
+| [Epoch AI](https://epoch.ai/) | Quantitative research on compute trends, training costs, and AI trajectories | [RSS](https://epoch.ai/changelog.xml) |
+| [Epoch AI Chip Supply Chain Docs](https://epoch.ai/data/ai-chip-components-documentation/methodology) | Methodology tracking semiconductor nodes, packaging, and AI chip supply | — |
+| [SemiAnalysis](https://semianalysis.com/) | In-depth semiconductor, datacenter, and AI cluster economics research | [RSS](https://newsletter.semianalysis.com/feed) |
 
-**🔭 延伸领域雷达（社区持续维护）**
-- **[Awesome AI Infrastructure（awelist）](https://github.com/awelist/awesome-ai-infrastructure)**：分布式训练、推理引擎与 MLOps 基础设施索引
+**Community Radars (Deep Dives)**
+- **[Awesome AI Infrastructure (awelist)](https://github.com/awelist/awesome-ai-infrastructure)**: Index of distributed training, serving engines, and MLOps infrastructure
 
-### 09 论文、里程碑与学习
+### 09 Research & Landmark Papers
 
-_思想与技术的源头：既包含日常追前沿的论文平台，也沉淀改变 AI 范式的里程碑经典论文。_
+_Where breakthroughs originate: daily paper feeds alongside the paradigm-defining papers of modern AI._
 
-#### 论文与研究平台
+#### Paper Hubs & Lab Blogs
 
-| 名称 | 定位 | RSS |
+| Name | What It Is | RSS |
 | :--- | :--- | :---: |
-| [arXiv](https://arxiv.org/) | AI 领域最新预印本论文首发阵地 | [RSS](https://rss.arxiv.org/rss/cs.AI) |
-| [Hugging Face Daily Papers](https://huggingface.co/papers) | 社区筛选的每日热门 AI 论文与代码入口 | — |
-| [Google Research Blog](https://research.google/blog/) | Google 基础算法与系统研究官方博客 | [RSS](https://research.google/blog/rss/) |
-| [BAIR Blog（UC Berkeley）](https://bair.berkeley.edu/blog/) | 伯克利人工智能实验室深度技术博客 | [RSS](https://bair.berkeley.edu/blog/feed.xml) |
+| [arXiv](https://arxiv.org/) | Primary preprint server for frontier AI research | [RSS](https://rss.arxiv.org/rss/cs.AI) |
+| [Hugging Face Daily Papers](https://huggingface.co/papers) | Community-curated daily trending AI papers with code links | — |
+| [Google Research Blog](https://research.google/blog/) | Official blog covering core algorithms and systems research | [RSS](https://research.google/blog/rss/) |
+| [BAIR Blog (UC Berkeley)](https://bair.berkeley.edu/blog/) | Deep technical articles from Berkeley AI Research | [RSS](https://bair.berkeley.edu/blog/feed.xml) |
 
-#### 里程碑与奠基论文
+#### Landmark Papers (Chronological)
 
-| 名称 | 定位 | RSS |
+| Name | What It Is | RSS |
 | :--- | :--- | :---: |
-| [Attention Is All You Need（Transformer, 2017）](https://arxiv.org/abs/1706.03762) | 提出 Transformer 架构，现代大模型的绝对基石 | — |
-| [ResNet：Deep Residual Learning（2015）](https://arxiv.org/abs/1512.03385) | 残差连接突破深层网络退化，深刻影响现代架构设计 | — |
-| [Scaling Laws for Neural Language Models（2020）](https://arxiv.org/abs/2001.08361) | 揭示算力、数据与参数量的幂律缩放规律，开启大模型时代 | — |
-| [Chain-of-Thought Prompting（2022）](https://arxiv.org/abs/2201.11903) | 思维链激发大语言模型多步推理能力 | — |
-| [InstructGPT / RLHF（2022）](https://arxiv.org/abs/2203.02155) | 确立指令微调 + 人类反馈强化学习（RLHF）对齐范式 | — |
-| [A Path Towards Autonomous Machine Intelligence（JEPA, 2022）](https://openreview.net/forum?id=BZ5a1r-kVsf) | Yann LeCun 提出世界模型与 JEPA 非生成式表征预测蓝图 | — |
-| [DeepSeek-R1：Incentivizing Reasoning via RL（2025）](https://arxiv.org/abs/2501.12948) | 开源验证纯强化学习激发长思维链与自我反思能力 | — |
-| [V-JEPA 2：Self-Supervised Video World Model（2025）](https://arxiv.org/abs/2506.09985) | 基于自监督视频表征预测的世界模型与机器人规划进展 | — |
-| [AlphaFold 2（Nature, 2021）](https://www.nature.com/articles/s41586-021-03819-2) | 原子级精度预测蛋白质结构，AI for Science 里程碑 | — |
+| [ResNet: Deep Residual Learning (2015)](https://arxiv.org/abs/1512.03385) | Residual connections unlocked very deep neural architectures | — |
+| [Attention Is All You Need (Transformer, 2017)](https://arxiv.org/abs/1706.03762) | Introduced the Transformer architecture—the bedrock of modern AI | — |
+| [Scaling Laws for Neural Language Models (2020)](https://arxiv.org/abs/2001.08361) | Kaplan, Amodei et al. revealed power-law scaling of compute, data, and parameters | — |
+| [LoRA: Low-Rank Adaptation (2021)](https://arxiv.org/abs/2106.09685) | Made parameter-efficient fine-tuning of large models practical | — |
+| [AlphaFold 2 (Nature, 2021)](https://www.nature.com/articles/s41586-021-03819-2) | Atomic-accuracy protein structure prediction—landmark of AI for Science | — |
+| [Chain-of-Thought Prompting (2022)](https://arxiv.org/abs/2201.11903) | Demonstrated step-by-step reasoning emergence in large language models | — |
+| [InstructGPT / RLHF (2022)](https://arxiv.org/abs/2203.02155) | Established SFT + reinforcement learning from human feedback alignment | — |
+| [Chinchilla: Compute-Optimal LLMs (2022)](https://arxiv.org/abs/2203.15556) | Refined scaling laws showing tokens must scale proportionally with parameters | — |
+| [FlashAttention (2022)](https://arxiv.org/abs/2205.14135) | IO-aware exact attention enabling fast, memory-efficient long context | — |
+| [A Path Towards Autonomous Machine Intelligence (JEPA, 2022)](https://openreview.net/forum?id=BZ5a1r-kVsf) | Yann LeCun's blueprint for world models and non-generative JEPA architectures | — |
+| [Constitutional AI / RLAIF (Anthropic, 2022)](https://arxiv.org/abs/2212.08073) | Anthropic's paradigm for scalable alignment via AI feedback and explicit principles | — |
+| [Scaling Monosemanticity (Anthropic, 2024)](https://transformer-circuits.pub/2024/scaling-monosemanticity/) | Extracted millions of interpretable features from Claude 3 Sonnet via SAEs | — |
+| [Tülu 3 & RLVR (AllenAI, 2024)](https://arxiv.org/abs/2411.15124) | Formalized RLVR (Reinforcement Learning with Verifiable Rewards) in open post-training | — |
+| [DeepSeek-R1: Incentivizing Reasoning via RL (2025)](https://arxiv.org/abs/2501.12948) | Openly demonstrated emergent long-CoT reasoning and self-verification via RLVR | — |
+| [V-JEPA 2: Self-Supervised Video World Model (2025)](https://arxiv.org/abs/2506.09985) | Scaled representation-space video world models for robot planning | — |
 
-### 10 行业、安全与治理
+### 10 Industry, Safety & Governance
 
-_高信噪比技术洞察、一线工程师博客，以及前沿 AI 安全评测与政策护栏。_
+_High-signal technical blogs, builder communities, frontier safety evaluations, and AI policy._
 
-#### 行业洞察与高信噪比博客
+#### High-Signal Blogs & Community
 
-| 名称 | 定位 | RSS |
+| Name | What It Is | RSS |
 | :--- | :--- | :---: |
-| [Hacker News](https://news.ycombinator.com/) | 硅谷开发者与创业者实时技术风向标 | [RSS](https://news.ycombinator.com/rss) |
-| [Lil'Log（Lilian Weng）](https://lilianweng.github.io/) | 极具深度的大模型、Agent 与安全专题综述博客 | [RSS](https://lilianweng.github.io/index.xml) |
-| [Ahead of AI（Sebastian Raschka）](https://magazine.sebastianraschka.com/) | 大模型架构拆解与论文精读专栏 | [RSS](https://magazine.sebastianraschka.com/feed) |
-| [Simon Willison's Weblog](https://simonwillison.net/) | AI 工程实践、工具评测与一线动态追踪 | [RSS](https://simonwillison.net/atom/everything/) |
+| [Hacker News](https://news.ycombinator.com/) | Real-time pulse of builders, researchers, and startups | [RSS](https://news.ycombinator.com/rss) |
+| [Lil'Log (Lilian Weng)](https://lilianweng.github.io/) | In-depth technical syntheses on LLMs, agents, and AI safety | [RSS](https://lilianweng.github.io/index.xml) |
+| [Ahead of AI (Sebastian Raschka)](https://magazine.sebastianraschka.com/) | Clear architectural breakdowns and research deep dives | [RSS](https://magazine.sebastianraschka.com/feed) |
+| [Simon Willison's Weblog](https://simonwillison.net/) | Hands-on AI engineering notes, tool reviews, and field tracking | [RSS](https://simonwillison.net/atom/everything/) |
 
-#### 安全、对齐与政策
+#### Safety, Alignment & Policy
 
-| 名称 | 定位 | RSS |
+| Name | What It Is | RSS |
 | :--- | :--- | :---: |
-| [METR](https://metr.org/) | 前沿模型自主能力与风险评测独立研究机构 | [RSS](https://metr.org/blog/rss.xml) |
-| [METR 前沿 AI 安全政策对比](https://metr.org/common-elements) | 各大前沿实验室 Responsible Scaling Policy 横向对比 | — |
+| [METR](https://metr.org/) | Independent research org evaluating frontier autonomous capabilities & risks | [RSS](https://metr.org/blog/rss.xml) |
+| [METR Frontier Safety Policies](https://metr.org/common-elements) | Side-by-side comparison of frontier lab Responsible Scaling Policies | — |
 
-**🔭 延伸领域雷达（社区持续维护）**
-- **[Awesome AI Market Maps（joylarkin）](https://github.com/joylarkin/Awesome-AI-Market-Maps)**：全球 VC 与研究机构的 AI 产业图谱合集
-- **[Awesome ML Blogs（antoinebrl）](https://github.com/antoinebrl/awesome-ml-blogs)**：顶尖 AI 实验室与个人研究者博客目录
-- **[AI RSS Feeds（Alan Turing Institute）](https://github.com/alan-turing-institute/ai-rss-feeds)**：图灵研究所维护的 AI 学术与新闻 RSS 列表
+**Community Radars (Deep Dives)**
+- **[Awesome AI Market Maps (joylarkin)](https://github.com/joylarkin/Awesome-AI-Market-Maps)**: 500+ VC and industry AI market maps
+- **[Awesome ML Blogs (antoinebrl)](https://github.com/antoinebrl/awesome-ml-blogs)**: Curated directory of top AI lab and researcher blogs
+- **[AI RSS Feeds (Alan Turing Institute)](https://github.com/alan-turing-institute/ai-rss-feeds)**: Maintained OPML list of AI research and news feeds
 
 ---
 
-## 收录与共建原则（PR 指南）
+## Curation & Contributing (PR Guide)
 
-欢迎提 Issue / PR 共建，但为了保持高信噪比，请遵守以下原则：
+Issues and PRs are welcome! To keep the signal-to-noise ratio high:
 
-1. **一手优先**：优先收录模型厂商、研究机构、官方榜单与开源项目一手入口，不收二手搬运站或软文导航站。
-2. **加新必汰旧**：每个大类保持精炼，新增条目请说明它填补了哪块空白，或可以替代哪条过时链接。
-3. **只改数据源**：提交 PR 时只需修改 `catalog.json` 并运行 `python build.py` 更新生成产物。
+1. **Primary sources first**: Prefer official labs, research orgs, public benchmarks, and foundational papers over aggregators or SEO directories.
+2. **One in, one out mindset**: Keep each category concise; explain what gap a new entry fills or which outdated link it replaces.
+3. **Edit the source only**: Update `catalog.json` and run `python build.py` so all generated artifacts stay in sync.
