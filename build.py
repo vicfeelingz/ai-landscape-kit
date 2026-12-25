@@ -306,6 +306,10 @@ def build_readme_md(catalog: dict, lang: str) -> str:
         ]
 
     lines = [
+        '<p align="center">',
+        '  <img src="./assets/banner.jpg" alt="AI Landscape Kit" width="100%" />',
+        "</p>",
+        "",
         f"# {catalog['title'][lang]}",
         "",
         switcher,
