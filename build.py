@@ -586,16 +586,16 @@ def build_readme_md(catalog: dict, lang: str) -> str:
         if lang == "en":
             radar_part = f" · {radar_count} radar{'s' if radar_count != 1 else ''}" if radar_count else ""
             summary_label = (
-                f"<strong>{html.escape(cat[name_key])}</strong>"
+                f"<h3>{html.escape(cat[name_key])}"
                 f" ({len(cat_items)} entries{radar_part}) &nbsp;"
-                f"<kbd>🔽 Click to Expand / Collapse</kbd>"
+                f"<kbd>🔽 Click to Expand / Collapse</kbd></h3>"
             )
         else:
             radar_part = f" · {radar_count} 个雷达" if radar_count else ""
             summary_label = (
-                f"<strong>{html.escape(cat[name_key])}</strong>"
+                f"<h3>{html.escape(cat[name_key])}"
                 f"（{len(cat_items)} 条{radar_part}）&nbsp;"
-                f"<kbd>🔽 点击展开 / 收起</kbd>"
+                f"<kbd>🔽 点击展开 / 收起</kbd></h3>"
             )
 
         details_tag = "<details open>" if idx == 0 else "<details>"
