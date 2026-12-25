@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 812" width="960" height="812" role="img" aria-label="AI Landscape Architecture Map">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 854" width="960" height="854" role="img" aria-label="AI Landscape Architecture Map">
   <defs>
     <pattern id="lightDots" width="22" height="22" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#CBD5E1" fill-opacity="0.7"/>
     </pattern>
     <filter id="cardShadow" x="-4%" y="-6%" width="108%" height="118%">
-      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0F172A" flood-opacity="0.07"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0F172A" flood-opacity="0.08"/>
     </filter>
     <marker id="arrBlue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284C7"/>
@@ -18,11 +18,11 @@
   </defs>
 
   <!-- Crisp Light Canvas -->
-  <rect x="0" y="0" width="960" height="812" rx="16" fill="#F8FAFC"/>
-  <rect x="0" y="0" width="960" height="812" rx="16" fill="url(#lightDots)"/>
-  <rect x="1.5" y="1.5" width="957" height="809" rx="15" fill="none" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="960" height="854" rx="16" fill="#F8FAFC"/>
+  <rect x="0" y="0" width="960" height="854" rx="16" fill="url(#lightDots)"/>
+  <rect x="1.5" y="1.5" width="957" height="851" rx="15" fill="none" stroke="#CBD5E1" stroke-width="2"/>
 
-  <!-- Code-style Top Header Bar (Dark Slate for crisp tech contrast) -->
+  <!-- Code-style Top Header Bar -->
   <rect x="1.5" y="1.5" width="957" height="46" rx="15" fill="#0F172A"/>
   <circle cx="26" cy="24.5" r="5.5" fill="#F87171"/>
   <circle cx="44" cy="24.5" r="5.5" fill="#FBBF24"/>
@@ -32,9 +32,9 @@
   <text x="819" y="29" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="700" fill="#7DD3FC">10 大类 · 111 入口 · 14 RSS</text>
 
   <!-- LAYER 03: Applications & Physical World (Sky Blue) -->
-  <rect x="20" y="64" width="920" height="148" rx="12" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.8"/>
-  <text x="34" y="88" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="800" fill="#0369A1">LAYER 03  ·  应用层与物理世界</text>
-    <g transform="translate(34,102)" filter="url(#cardShadow)">
+  <rect x="20" y="62" width="920" height="148" rx="12" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.8"/>
+  <text x="34" y="86" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="800" fill="#0369A1">LAYER 03  ·  应用层与物理世界</text>
+    <g transform="translate(34,100)" filter="url(#cardShadow)">
       <rect width="214" height="94" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
       <rect x="0" y="0" width="6" height="94" rx="3" fill="#0284C7"/>
       <rect x="16" y="10" width="28" height="20" rx="5" fill="#E0F2FE"/>
@@ -44,7 +44,7 @@
       <text x="16" y="55" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="17" font-weight="800" fill="#0F172A">个人助理与智能体</text>
       <text x="16" y="79" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">对话 · 办公 · OpenClaw</text>
     </g>
-    <g transform="translate(260,102)" filter="url(#cardShadow)">
+    <g transform="translate(260,100)" filter="url(#cardShadow)">
       <rect width="214" height="94" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
       <rect x="0" y="0" width="6" height="94" rx="3" fill="#0284C7"/>
       <rect x="16" y="10" width="28" height="20" rx="5" fill="#E0F2FE"/>
@@ -54,7 +54,7 @@
       <text x="16" y="55" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="17" font-weight="800" fill="#0F172A">多模态内容生成</text>
       <text x="16" y="79" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">Veo · Seedance · 可灵</text>
     </g>
-    <g transform="translate(486,102)" filter="url(#cardShadow)">
+    <g transform="translate(486,100)" filter="url(#cardShadow)">
       <rect width="214" height="94" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
       <rect x="0" y="0" width="6" height="94" rx="3" fill="#0284C7"/>
       <rect x="16" y="10" width="28" height="20" rx="5" fill="#E0F2FE"/>
@@ -64,7 +64,7 @@
       <text x="16" y="55" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="17" font-weight="800" fill="#0F172A">世界模型与具身</text>
       <text x="16" y="79" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">JEPA · 机器人 · FSD</text>
     </g>
-    <g transform="translate(712,102)" filter="url(#cardShadow)">
+    <g transform="translate(712,100)" filter="url(#cardShadow)">
       <rect width="214" height="94" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
       <rect x="0" y="0" width="6" height="94" rx="3" fill="#0284C7"/>
       <rect x="16" y="10" width="28" height="20" rx="5" fill="#E0F2FE"/>
@@ -75,49 +75,53 @@
       <text x="16" y="79" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">AlphaFold · ESM · 科研</text>
     </g>
 
-  <!-- Explicit Relationship Row: Layer 02 -> Layer 03 -->
-  <line x1="250" y1="256" x2="250" y2="217" stroke="#0284C7" stroke-width="2.4" marker-end="url(#arrBlue)"/>
-  <line x1="710" y1="256" x2="710" y2="217" stroke="#0284C7" stroke-width="2.4" marker-end="url(#arrBlue)"/>
-  <rect x="346" y="222" width="268" height="26" rx="13" fill="#0284C7"/>
-  <text x="480" y="239.5" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">▲  能力赋能各类应用与物理世界  ▲</text>
+  <!-- Sculpted Upward Flow Band: Layer 02 -> Layer 03 -->
+  <g>
+    <line x1="150" y1="268" x2="150" y2="220" stroke="#0284C7" stroke-width="2.8" marker-end="url(#arrBlue)"/>
+    <line x1="810" y1="268" x2="810" y2="220" stroke="#0284C7" stroke-width="2.8" marker-end="url(#arrBlue)"/>
+    <path d="M 250,266 L 250,230 L 444,230 L 480,216 L 516,230 L 710,230 L 710,266 Z" fill="#0284C7" filter="url(#cardShadow)"/>
+    <text x="480" y="254" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="15.5" font-weight="800" fill="#FFFFFF">能力赋能各类应用与物理世界</text>
+  </g>
 
   <!-- LAYER 02: Intelligence Core & Measurement (Deep Violet) -->
-  <rect x="20" y="260" width="920" height="148" rx="12" fill="#F5F3FF" stroke="#6D28D9" stroke-width="2"/>
-  <text x="34" y="284" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="800" fill="#5B21B6">LAYER 02  ·  智能源头与评测尺子</text>
-    <g transform="translate(34,298)" filter="url(#cardShadow)">
-      <rect width="374" height="94" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="20" y="274" width="920" height="148" rx="12" fill="#F5F3FF" stroke="#6D28D9" stroke-width="2"/>
+  <text x="34" y="298" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="800" fill="#5B21B6">LAYER 02  ·  智能源头与评测尺子</text>
+    <g transform="translate(34,312)" filter="url(#cardShadow)">
+      <rect width="360" height="94" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
       <rect x="0" y="0" width="6" height="94" rx="3" fill="#6D28D9"/>
       <rect x="16" y="10" width="28" height="20" rx="5" fill="#EDE9FE"/>
       <text x="30" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#6D28D9">01</text>
-      <rect x="312" y="10" width="52" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="338.0" y="23.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">17 条</text>
+      <rect x="298" y="10" width="52" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="324.0" y="23.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">17 条</text>
       <text x="16" y="55" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="19" font-weight="800" fill="#0F172A">基础模型与厂商</text>
       <text x="16" y="79" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">OpenAI · Anthropic · DeepMind · DeepSeek · Seed 等</text>
     </g>
-  <line x1="416" y1="345" x2="544" y2="345" stroke="#6D28D9" stroke-width="2.5" marker-start="url(#arrPurple)" marker-end="url(#arrPurple)"/>
-  <rect x="424" y="317" width="112" height="22" rx="6" fill="#6D28D9"/>
-  <text x="480" y="332" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">评测与防刷榜反馈</text>
-    <g transform="translate(552,298)" filter="url(#cardShadow)">
-      <rect width="374" height="94" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <line x1="402" y1="376" x2="558" y2="376" stroke="#6D28D9" stroke-width="2.8" marker-start="url(#arrPurple)" marker-end="url(#arrPurple)"/>
+  <rect x="406" y="334" width="148" height="30" rx="8" fill="#6D28D9"/>
+  <text x="480" y="354" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">评测与防刷榜反馈</text>
+    <g transform="translate(566,312)" filter="url(#cardShadow)">
+      <rect width="360" height="94" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
       <rect x="0" y="0" width="6" height="94" rx="3" fill="#6D28D9"/>
       <rect x="16" y="10" width="28" height="20" rx="5" fill="#EDE9FE"/>
       <text x="30" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="800" fill="#6D28D9">02</text>
-      <rect x="312" y="10" width="52" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="338.0" y="23.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">10 条</text>
+      <rect x="298" y="10" width="52" height="20" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="324.0" y="23.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">10 条</text>
       <text x="16" y="55" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="19" font-weight="800" fill="#0F172A">榜单、评测与方法论</text>
       <text x="16" y="79" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">AA · Fidian · TBS · Arena · Collina 验证器</text>
     </g>
 
-  <!-- Explicit Relationship Row: Layer 01 -> Layer 02 -->
-  <line x1="250" y1="452" x2="250" y2="413" stroke="#6D28D9" stroke-width="2.4" marker-end="url(#arrPurple)"/>
-  <line x1="710" y1="452" x2="710" y2="413" stroke="#6D28D9" stroke-width="2.4" marker-end="url(#arrPurple)"/>
-  <rect x="346" y="418" width="268" height="26" rx="13" fill="#6D28D9"/>
-  <text x="480" y="435.5" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">▲  算力 · 数据 · 开源工程支撑  ▲</text>
+  <!-- Sculpted Upward Flow Band: Layer 01 -> Layer 02 -->
+  <g>
+    <line x1="150" y1="480" x2="150" y2="432" stroke="#6D28D9" stroke-width="2.8" marker-end="url(#arrPurple)"/>
+    <line x1="810" y1="480" x2="810" y2="432" stroke="#6D28D9" stroke-width="2.8" marker-end="url(#arrPurple)"/>
+    <path d="M 250,478 L 250,442 L 444,442 L 480,428 L 516,442 L 710,442 L 710,478 Z" fill="#6D28D9" filter="url(#cardShadow)"/>
+    <text x="480" y="466" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="15.5" font-weight="800" fill="#FFFFFF">算力 · 数据 · 开源工程支撑</text>
+  </g>
 
   <!-- LAYER 01: Engineering & Compute Base (Emerald) -->
-  <rect x="20" y="456" width="920" height="148" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
-  <text x="34" y="480" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="800" fill="#047857">LAYER 01  ·  工程与物理底座</text>
-    <g transform="translate(34,494)" filter="url(#cardShadow)">
+  <rect x="20" y="486" width="920" height="148" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <text x="34" y="510" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="800" fill="#047857">LAYER 01  ·  工程与物理底座</text>
+    <g transform="translate(34,524)" filter="url(#cardShadow)">
       <rect width="440" height="94" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
       <rect x="0" y="0" width="6" height="94" rx="3" fill="#059669"/>
       <rect x="16" y="10" width="28" height="20" rx="5" fill="#D1FAE5"/>
@@ -127,7 +131,7 @@
       <text x="16" y="55" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="19" font-weight="800" fill="#0F172A">开源生态、数据与工程开发</text>
       <text x="16" y="79" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">Hugging Face · 数据集 · 训练指南 · MCP 与框架</text>
     </g>
-    <g transform="translate(486,494)" filter="url(#cardShadow)">
+    <g transform="translate(486,524)" filter="url(#cardShadow)">
       <rect width="440" height="94" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
       <rect x="0" y="0" width="6" height="94" rx="3" fill="#059669"/>
       <rect x="16" y="10" width="28" height="20" rx="5" fill="#D1FAE5"/>
@@ -138,16 +142,18 @@
       <text x="16" y="79" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">NVIDIA 硬件基准 · Epoch AI 算力研究 · SemiAnalysis</text>
     </g>
 
-  <!-- Explicit Relationship Row: Cross-Cutting -> Entire Stack -->
-  <line x1="250" y1="648" x2="250" y2="609" stroke="#B45309" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#arrAmber)"/>
-  <line x1="710" y1="648" x2="710" y2="609" stroke="#B45309" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#arrAmber)"/>
-  <rect x="310" y="614" width="340" height="26" rx="13" fill="#B45309"/>
-  <text x="480" y="631.5" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">▲  前沿论文引领 · 行业观察与安全对齐约束  ▲</text>
+  <!-- Sculpted Upward Flow Band: Cross-Cutting -> Entire Stack -->
+  <g>
+    <line x1="150" y1="692" x2="150" y2="644" stroke="#B45309" stroke-width="2.8" stroke-dasharray="6 4" marker-end="url(#arrAmber)"/>
+    <line x1="810" y1="692" x2="810" y2="644" stroke="#B45309" stroke-width="2.8" stroke-dasharray="6 4" marker-end="url(#arrAmber)"/>
+    <path d="M 250,690 L 250,654 L 444,654 L 480,640 L 516,654 L 710,654 L 710,690 Z" fill="#B45309" filter="url(#cardShadow)"/>
+    <text x="480" y="678" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="15.5" font-weight="800" fill="#FFFFFF">前沿论文引领 · 行业观察与安全约束</text>
+  </g>
 
   <!-- CROSS-CUTTING: Knowledge & Guardrails (Amber) -->
-  <rect x="20" y="652" width="920" height="144" rx="12" fill="#FFFBEB" stroke="#B45309" stroke-width="1.8" stroke-dasharray="7 4"/>
-  <text x="34" y="676" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="800" fill="#92400E">横向支撑  ·  思想源头与安全护栏</text>
-    <g transform="translate(34,688)" filter="url(#cardShadow)">
+  <rect x="20" y="698" width="920" height="142" rx="12" fill="#FFFBEB" stroke="#B45309" stroke-width="1.8" stroke-dasharray="7 4"/>
+  <text x="34" y="722" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="800" fill="#92400E">横向支撑  ·  思想源头与安全护栏</text>
+    <g transform="translate(34,734)" filter="url(#cardShadow)">
       <rect width="440" height="92" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
       <rect x="0" y="0" width="6" height="92" rx="3" fill="#B45309"/>
       <rect x="16" y="10" width="28" height="20" rx="5" fill="#FEF3C7"/>
@@ -157,7 +163,7 @@
       <text x="16" y="55" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#0F172A">论文、里程碑与学习</text>
       <text x="16" y="79" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">arXiv · HF Papers · 15 篇奠基名作（Transformer / RLVR）</text>
     </g>
-    <g transform="translate(486,688)" filter="url(#cardShadow)">
+    <g transform="translate(486,734)" filter="url(#cardShadow)">
       <rect width="440" height="92" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
       <rect x="0" y="0" width="6" height="92" rx="3" fill="#B45309"/>
       <rect x="16" y="10" width="28" height="20" rx="5" fill="#FEF3C7"/>
