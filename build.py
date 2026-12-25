@@ -240,10 +240,10 @@ def build_landscape_svg(catalog: dict, lang: str) -> str:
         l2_title = "LAYER 02  ·  INTELLIGENCE CORE &amp; MEASUREMENT"
         l1_title = "LAYER 01  ·  ENGINEERING &amp; COMPUTE FOUNDATION"
         meta_title = "CROSS-CUTTING  ·  KNOWLEDGE &amp; GUARDRAILS"
-        rel_up_top = "POWERS APPLICATIONS"
+        rel_up_top = "POWERS APPLICATIONS &amp; PHYSICAL WORLD"
         rel_mid = "EVAL &amp; FEEDBACK"
-        rel_up_core = "COMPUTE, DATA &amp; DEV SUPPORT"
-        rel_meta = "RESEARCH IDEAS &amp; SAFETY CONSTRAINTS"
+        rel_up_core = "COMPUTE · DATA · DEV SUPPORT"
+        rel_meta = "RESEARCH IDEAS · SAFETY CONSTRAINTS"
         cards = {
             "01": ("01", "Foundation Models &amp; Labs", "OpenAI · Anthropic · DeepMind · DeepSeek · Seed", f"{counts['01']} nodes"),
             "02": ("02", "Benchmarks &amp; Methodology", "AA · Fidian · TBS · Arena · Collina Verifier", f"{counts['02']} nodes"),
@@ -266,7 +266,7 @@ def build_landscape_svg(catalog: dict, lang: str) -> str:
         rel_up_top = "能力赋能各类应用与物理世界"
         rel_mid = "评测与防刷榜反馈"
         rel_up_core = "算力 · 数据 · 开源工程支撑"
-        rel_meta = "前沿论文引领 · 行业观察与安全对齐约束"
+        rel_meta = "前沿论文引领 · 行业观察与安全约束"
         cards = {
             "01": ("01", "基础模型与厂商", "OpenAI · Anthropic · DeepMind · DeepSeek · Seed 等", f"{counts['01']} 条"),
             "02": ("02", "榜单、评测与方法论", "AA · Fidian · TBS · Arena · Collina 验证器", f"{counts['02']} 条"),
@@ -297,13 +297,26 @@ def build_landscape_svg(catalog: dict, lang: str) -> str:
       <text x="16" y="79" font-family="{font_sans}" font-size="13" font-weight="500" fill="#334155">{sub}</text>
     </g>"""
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 812" width="960" height="812" role="img" aria-label="AI Landscape Architecture Map">
+    def render_flow_band(y_top: int, label: str, fill: str, marker_id: str, dashed: bool = False) -> str:
+        dash_attr = ' stroke-dasharray="6 4"' if dashed else ""
+        # Sculpted upward-pointing wide arrow banner centered at x=480 (width 460)
+        y_tip = y_top + 4
+        y_shoulder = y_top + 18
+        y_bottom = y_top + 54
+        return f"""  <g>
+    <line x1="150" y1="{y_top + 56}" x2="150" y2="{y_top + 8}" stroke="{fill}" stroke-width="2.8"{dash_attr} marker-end="url(#{marker_id})"/>
+    <line x1="810" y1="{y_top + 56}" x2="810" y2="{y_top + 8}" stroke="{fill}" stroke-width="2.8"{dash_attr} marker-end="url(#{marker_id})"/>
+    <path d="M 250,{y_bottom} L 250,{y_shoulder} L 444,{y_shoulder} L 480,{y_tip} L 516,{y_shoulder} L 710,{y_shoulder} L 710,{y_bottom} Z" fill="{fill}" filter="url(#cardShadow)"/>
+    <text x="480" y="{y_shoulder + 24}" text-anchor="middle" font-family="{font_sans}" font-size="15.5" font-weight="800" fill="#FFFFFF">{label}</text>
+  </g>"""
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 854" width="960" height="854" role="img" aria-label="AI Landscape Architecture Map">
   <defs>
     <pattern id="lightDots" width="22" height="22" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1" fill="#CBD5E1" fill-opacity="0.7"/>
     </pattern>
     <filter id="cardShadow" x="-4%" y="-6%" width="108%" height="118%">
-      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0F172A" flood-opacity="0.07"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0F172A" flood-opacity="0.08"/>
     </filter>
     <marker id="arrBlue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284C7"/>
@@ -317,11 +330,11 @@ def build_landscape_svg(catalog: dict, lang: str) -> str:
   </defs>
 
   <!-- Crisp Light Canvas -->
-  <rect x="0" y="0" width="960" height="812" rx="16" fill="#F8FAFC"/>
-  <rect x="0" y="0" width="960" height="812" rx="16" fill="url(#lightDots)"/>
-  <rect x="1.5" y="1.5" width="957" height="809" rx="15" fill="none" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="0" y="0" width="960" height="854" rx="16" fill="#F8FAFC"/>
+  <rect x="0" y="0" width="960" height="854" rx="16" fill="url(#lightDots)"/>
+  <rect x="1.5" y="1.5" width="957" height="851" rx="15" fill="none" stroke="#CBD5E1" stroke-width="2"/>
 
-  <!-- Code-style Top Header Bar (Dark Slate for crisp tech contrast) -->
+  <!-- Code-style Top Header Bar -->
   <rect x="1.5" y="1.5" width="957" height="46" rx="15" fill="#0F172A"/>
   <circle cx="26" cy="24.5" r="5.5" fill="#F87171"/>
   <circle cx="44" cy="24.5" r="5.5" fill="#FBBF24"/>
@@ -331,51 +344,42 @@ def build_landscape_svg(catalog: dict, lang: str) -> str:
   <text x="819" y="29" text-anchor="middle" font-family="{font_mono}" font-size="12" font-weight="700" fill="#7DD3FC">{header_right}</text>
 
   <!-- LAYER 03: Applications & Physical World (Sky Blue) -->
-  <rect x="20" y="64" width="920" height="148" rx="12" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.8"/>
-  <text x="34" y="88" font-family="{font_mono}" font-size="13.5" font-weight="800" fill="#0369A1">{l3_title}</text>
-{render_card(34, 102, 214, 94, "03", "#0284C7", "#E0F2FE", 17)}
-{render_card(260, 102, 214, 94, "04", "#0284C7", "#E0F2FE", 17)}
-{render_card(486, 102, 214, 94, "05", "#0284C7", "#E0F2FE", 17)}
-{render_card(712, 102, 214, 94, "06", "#0284C7", "#E0F2FE", 17)}
+  <rect x="20" y="62" width="920" height="148" rx="12" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.8"/>
+  <text x="34" y="86" font-family="{font_mono}" font-size="13.5" font-weight="800" fill="#0369A1">{l3_title}</text>
+{render_card(34, 100, 214, 94, "03", "#0284C7", "#E0F2FE", 17)}
+{render_card(260, 100, 214, 94, "04", "#0284C7", "#E0F2FE", 17)}
+{render_card(486, 100, 214, 94, "05", "#0284C7", "#E0F2FE", 17)}
+{render_card(712, 100, 214, 94, "06", "#0284C7", "#E0F2FE", 17)}
 
-  <!-- Explicit Relationship Row: Layer 02 -> Layer 03 -->
-  <line x1="250" y1="256" x2="250" y2="217" stroke="#0284C7" stroke-width="2.4" marker-end="url(#arrBlue)"/>
-  <line x1="710" y1="256" x2="710" y2="217" stroke="#0284C7" stroke-width="2.4" marker-end="url(#arrBlue)"/>
-  <rect x="346" y="222" width="268" height="26" rx="13" fill="#0284C7"/>
-  <text x="480" y="239.5" text-anchor="middle" font-family="{font_sans}" font-size="12.5" font-weight="700" fill="#FFFFFF">▲  {rel_up_top}  ▲</text>
+  <!-- Sculpted Upward Flow Band: Layer 02 -> Layer 03 -->
+{render_flow_band(212, rel_up_top, "#0284C7", "arrBlue", False)}
 
   <!-- LAYER 02: Intelligence Core & Measurement (Deep Violet) -->
-  <rect x="20" y="260" width="920" height="148" rx="12" fill="#F5F3FF" stroke="#6D28D9" stroke-width="2"/>
-  <text x="34" y="284" font-family="{font_mono}" font-size="13.5" font-weight="800" fill="#5B21B6">{l2_title}</text>
-{render_card(34, 298, 374, 94, "01", "#6D28D9", "#EDE9FE", 19)}
-  <line x1="416" y1="345" x2="544" y2="345" stroke="#6D28D9" stroke-width="2.5" marker-start="url(#arrPurple)" marker-end="url(#arrPurple)"/>
-  <rect x="424" y="317" width="112" height="22" rx="6" fill="#6D28D9"/>
-  <text x="480" y="332" text-anchor="middle" font-family="{font_sans}" font-size="11.5" font-weight="700" fill="#FFFFFF">{rel_mid}</text>
-{render_card(552, 298, 374, 94, "02", "#6D28D9", "#EDE9FE", 19)}
+  <rect x="20" y="274" width="920" height="148" rx="12" fill="#F5F3FF" stroke="#6D28D9" stroke-width="2"/>
+  <text x="34" y="298" font-family="{font_mono}" font-size="13.5" font-weight="800" fill="#5B21B6">{l2_title}</text>
+{render_card(34, 312, 360, 94, "01", "#6D28D9", "#EDE9FE", 19)}
+  <line x1="402" y1="376" x2="558" y2="376" stroke="#6D28D9" stroke-width="2.8" marker-start="url(#arrPurple)" marker-end="url(#arrPurple)"/>
+  <rect x="406" y="334" width="148" height="30" rx="8" fill="#6D28D9"/>
+  <text x="480" y="354" text-anchor="middle" font-family="{font_sans}" font-size="14" font-weight="800" fill="#FFFFFF">{rel_mid}</text>
+{render_card(566, 312, 360, 94, "02", "#6D28D9", "#EDE9FE", 19)}
 
-  <!-- Explicit Relationship Row: Layer 01 -> Layer 02 -->
-  <line x1="250" y1="452" x2="250" y2="413" stroke="#6D28D9" stroke-width="2.4" marker-end="url(#arrPurple)"/>
-  <line x1="710" y1="452" x2="710" y2="413" stroke="#6D28D9" stroke-width="2.4" marker-end="url(#arrPurple)"/>
-  <rect x="346" y="418" width="268" height="26" rx="13" fill="#6D28D9"/>
-  <text x="480" y="435.5" text-anchor="middle" font-family="{font_sans}" font-size="12.5" font-weight="700" fill="#FFFFFF">▲  {rel_up_core}  ▲</text>
+  <!-- Sculpted Upward Flow Band: Layer 01 -> Layer 02 -->
+{render_flow_band(424, rel_up_core, "#6D28D9", "arrPurple", False)}
 
   <!-- LAYER 01: Engineering & Compute Base (Emerald) -->
-  <rect x="20" y="456" width="920" height="148" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
-  <text x="34" y="480" font-family="{font_mono}" font-size="13.5" font-weight="800" fill="#047857">{l1_title}</text>
-{render_card(34, 494, 440, 94, "07", "#059669", "#D1FAE5", 19)}
-{render_card(486, 494, 440, 94, "08", "#059669", "#D1FAE5", 19)}
+  <rect x="20" y="486" width="920" height="148" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <text x="34" y="510" font-family="{font_mono}" font-size="13.5" font-weight="800" fill="#047857">{l1_title}</text>
+{render_card(34, 524, 440, 94, "07", "#059669", "#D1FAE5", 19)}
+{render_card(486, 524, 440, 94, "08", "#059669", "#D1FAE5", 19)}
 
-  <!-- Explicit Relationship Row: Cross-Cutting -> Entire Stack -->
-  <line x1="250" y1="648" x2="250" y2="609" stroke="#B45309" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#arrAmber)"/>
-  <line x1="710" y1="648" x2="710" y2="609" stroke="#B45309" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#arrAmber)"/>
-  <rect x="310" y="614" width="340" height="26" rx="13" fill="#B45309"/>
-  <text x="480" y="631.5" text-anchor="middle" font-family="{font_sans}" font-size="12.5" font-weight="700" fill="#FFFFFF">▲  {rel_meta}  ▲</text>
+  <!-- Sculpted Upward Flow Band: Cross-Cutting -> Entire Stack -->
+{render_flow_band(636, rel_meta, "#B45309", "arrAmber", True)}
 
   <!-- CROSS-CUTTING: Knowledge & Guardrails (Amber) -->
-  <rect x="20" y="652" width="920" height="144" rx="12" fill="#FFFBEB" stroke="#B45309" stroke-width="1.8" stroke-dasharray="7 4"/>
-  <text x="34" y="676" font-family="{font_mono}" font-size="13.5" font-weight="800" fill="#92400E">{meta_title}</text>
-{render_card(34, 688, 440, 92, "09", "#B45309", "#FEF3C7", 18)}
-{render_card(486, 688, 440, 92, "10", "#B45309", "#FEF3C7", 18)}
+  <rect x="20" y="698" width="920" height="142" rx="12" fill="#FFFBEB" stroke="#B45309" stroke-width="1.8" stroke-dasharray="7 4"/>
+  <text x="34" y="722" font-family="{font_mono}" font-size="13.5" font-weight="800" fill="#92400E">{meta_title}</text>
+{render_card(34, 734, 440, 92, "09", "#B45309", "#FEF3C7", 18)}
+{render_card(486, 734, 440, 92, "10", "#B45309", "#FEF3C7", 18)}
 </svg>
 """
 
