@@ -16,8 +16,10 @@
 
 1. **导入浏览器书签（Chrome / Edge / Firefox / Safari）**：
    - 打开浏览器「书签管理器」→「导入书签」→ 选择 [`bookmarks.zh-CN.html`](./bookmarks.zh-CN.html)（中文版）或 [`bookmarks.html`](./bookmarks.html)（英文版）。
+   - **安全升级小贴士**：导入不会影响你原有的其他书签，但浏览器默认是“追加”而非覆盖。建议保持独立的 `AI` 文件夹；以后升级新版时，先删掉旧的 `AI` 文件夹再导入即可，零重复且同步增删。
 2. **导入 RSS 订阅源（零邮箱污染）**：
    - 在任意 RSS 阅读器（如 Folo / NetNewsWire / Inoreader / Feedly）中选择「导入 OPML」→ 选择 [`feeds.opml`](./feeds.opml)。
+   - **安全升级小贴士**：主流 RSS 阅读器重复导入时会自动按链接去重，不会打乱你原有的其他分组；若新版移除了个别旧源，手动取消订阅即可。
 3. **本地维护与二次定制**：
    - 编辑 [`catalog.json`](./catalog.json)，运行 `python build.py` 即可一键重新生成全部文件。
 
