@@ -4,7 +4,34 @@
 
 > A curated, high-signal starter kit for the AI landscape: one catalog.json generates browser bookmarks (bookmarks.html), RSS feeds (feeds.opml), and bilingual landscape docs.
 
-Currently curated: **10 categories** · **102 primary entries** · **14 high-signal RSS feeds** · **9 community radars**.
+Currently curated: **10 categories** · **111 primary entries** · **14 high-signal RSS feeds** · **9 community radars**.
+
+## AI Landscape Map
+
+```mermaid
+flowchart TB
+    subgraph TOP["Applications & Physical World"]
+        C03["03 Assistants & Agents"]
+        C04["04 Multimodal Generation"]
+        C05["05 World Models & Embodied AI"]
+        C06["06 AI for Science"]
+    end
+    subgraph CORE["Intelligence Core & Measurement"]
+        C01["01 Foundation Models & Labs"]
+        C02["02 Benchmarks, Evals & Methodology"]
+        C01 <--> C02
+    end
+    subgraph BASE["Engineering & Physical Foundation"]
+        C07["07 Open Source, Data & Dev Stack"]
+        C08["08 Compute, Chips & Infrastructure"]
+    end
+    subgraph META["Knowledge & Guardrails"]
+        C09["09 Research & Landmark Papers"]
+        C10["10 Industry, Safety & Governance"]
+    end
+    BASE --> CORE --> TOP
+    META -.-> CORE
+```
 
 ## Why This Kit?
 
@@ -27,24 +54,10 @@ Currently curated: **10 categories** · **102 primary entries** · **14 high-sig
 
 ## AI Landscape Directory (10 Categories)
 
-### 01 Assistants & Daily Entry
+> **Tip**: Click any category header below to expand or collapse its links (`01` is expanded by default).
 
-_Everyday conversational AI and search assistants placed at the top for fast daily access._
-
-| Name | What It Is | RSS |
-| :--- | :--- | :---: |
-| [ChatGPT](https://chatgpt.com/) | OpenAI conversational assistant and multimodal workspace | — |
-| [Claude](https://claude.ai/) | Anthropic assistant excelling in long context, writing, and coding | — |
-| [Gemini](https://gemini.google.com/) | Google multimodal assistant deeply integrated with Workspace | — |
-| [Perplexity](https://www.perplexity.ai/) | AI-native web search and deep research engine | — |
-| [Grok](https://grok.com/) | xAI assistant connected to real-time web and X signals | — |
-| [DeepSeek Chat](https://chat.deepseek.com/) | DeepSeek web assistant known for strong reasoning efficiency | — |
-| [Kimi](https://www.kimi.com/) | Moonshot AI assistant for long-context reading and research | — |
-| [Qwen Chat](https://chat.qwen.ai/) | Alibaba Qwen official multimodal chat and reasoning platform | — |
-| [Z.ai (GLM Chat)](https://chat.z.ai/) | Zhipu AI official international chat interface for GLM models | — |
-| [Microsoft Copilot](https://copilot.microsoft.com/) | Microsoft consumer and productivity AI companion | — |
-
-### 02 Foundation Models & Labs
+<details open>
+<summary><strong>01 Foundation Models &amp; Labs</strong> (17 entries · 1 radar) — <em>click to collapse / expand</em></summary>
 
 _The primary source of frontier intelligence: major foundation model labs and their official release hubs._
 
@@ -71,7 +84,10 @@ _The primary source of frontier intelligence: major foundation model labs and th
 **Community Radars (Deep Dives)**
 - **[Awesome-LLM (Hannibal046)](https://github.com/Hannibal046/Awesome-LLM)**: Community index of LLM papers, open weights, and tooling
 
-### 03 Benchmarks, Evals & Methodology
+</details>
+
+<details>
+<summary><strong>02 Benchmarks, Evals &amp; Methodology</strong> (10 entries · 2 radars) — <em>click to expand</em></summary>
 
 _How intelligence is measured—and how to audit benchmarks against Goodharting and verifier flaws._
 
@@ -99,37 +115,55 @@ _How intelligence is measured—and how to audit benchmarks against Goodharting 
 - **[AI Agent Benchmark Compendium (philschmid)](https://github.com/philschmid/ai-agent-benchmark-compendium)**: Curated guide to 50+ modern AI agent benchmarks
 - **[Awesome AI Benchmarks (FrontierMiningLab)](https://github.com/FrontierMiningLab/awesome-ai-benchmarks)**: Map of benchmarks across LLMs, agents, and physical AI
 
-### 04 Agents, Open Source & Dev
+</details>
 
-_Autonomous agentic systems, tool protocols, open-weights hubs, datasets, and post-training toolchains._
+<details>
+<summary><strong>03 Assistants &amp; Agents</strong> (20 entries · 1 radar) — <em>click to expand</em></summary>
 
-#### Agents & Protocols
+_Human-facing AI products from conversational assistants to autonomous workplace, coding, and local open-source agents._
+
+#### Conversational Assistants
+
+| Name | What It Is | RSS |
+| :--- | :--- | :---: |
+| [ChatGPT](https://chatgpt.com/) | OpenAI conversational assistant and multimodal workspace | — |
+| [Claude](https://claude.ai/) | Anthropic assistant excelling in long context, writing, and coding | — |
+| [Gemini](https://gemini.google.com/) | Google multimodal assistant deeply integrated with Workspace | — |
+| [Perplexity](https://www.perplexity.ai/) | AI-native web search and deep research engine | — |
+| [Grok](https://grok.com/) | xAI assistant connected to real-time web and X signals | — |
+| [DeepSeek Chat](https://chat.deepseek.com/) | DeepSeek web assistant known for strong reasoning efficiency | — |
+| [Kimi](https://www.kimi.com/) | Moonshot AI assistant for long-context reading and research | — |
+| [Qwen Chat](https://chat.qwen.ai/) | Alibaba Qwen official multimodal chat and reasoning platform | — |
+| [Doubao (ByteDance)](https://www.doubao.com/) | ByteDance flagship AI assistant and Feishu-connected workplace agent ecosystem | — |
+| [Z.ai (GLM Chat)](https://chat.z.ai/) | Zhipu AI official international chat interface for GLM models | — |
+| [Microsoft Copilot](https://copilot.microsoft.com/) | Microsoft consumer and productivity AI companion | — |
+
+#### General & Workplace Agents
+
+| Name | What It Is | RSS |
+| :--- | :--- | :---: |
+| [Meta Muse](https://muse.ai/) | Meta personal AI agent running in a Secure VM for autonomous web and background tasks | — |
+| [Manus](https://manus.im/) | General-purpose cloud AI agent for end-to-end task execution (Butterfly Effect) | — |
+| [Tencent WorkBuddy](https://www.workbuddy.cn/) | Tencent hybrid local/cloud workplace agent workbench with multi-agent delivery | — |
+| [Alibaba QwenWork](https://qwenwork.cn/) | Alibaba workplace AI agent deeply integrated with DingTalk and SaaS tools | — |
+
+#### Coding & Local Open-Source Agents
 
 | Name | What It Is | RSS |
 | :--- | :--- | :---: |
 | [Claude Code](https://www.anthropic.com/claude-code) | Anthropic official agentic terminal coding tool | — |
 | [OpenAI Codex](https://openai.com/codex/) | OpenAI autonomous software engineering agent | — |
-| [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) | Open standard connecting AI models to external tools and data sources | — |
+| [OpenClaw](https://github.com/openclaw/openclaw) | Open-source local personal agent gateway connecting LLMs to messaging apps & shell | — |
+| [Hermes Agent (Nous Research)](https://github.com/NousResearch/hermes-agent) | MIT open-source self-improving agent runtime with persistent memory and autonomous skills | — |
 | [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | Minimalist open-source SWE coding agent reference implementation | — |
-| [LangGraph](https://github.com/langchain-ai/langgraph) | Stateful, controllable graph framework for agent workflows | — |
-| [AutoGen](https://github.com/microsoft/autogen) | Microsoft multi-agent orchestration framework | — |
-| [CrewAI](https://github.com/crewAIInc/crewAI) | Role-based multi-agent workflow framework | — |
-
-#### Open Source, Data & Training
-
-| Name | What It Is | RSS |
-| :--- | :--- | :---: |
-| [Hugging Face](https://huggingface.co/) | Central hub for open models, datasets, and demos | [RSS](https://huggingface.co/blog/feed.xml) |
-| [Hugging Face Datasets](https://huggingface.co/datasets) | Open repository of training and evaluation datasets | — |
-| [Smol Training Playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook) | Practical guide to pre-training and post-training modern LLMs | — |
-| [Transformers Docs](https://huggingface.co/docs/transformers) | Core library documentation for open-source inference and fine-tuning | — |
-| [Ollama](https://ollama.com/) | Simple local runner for open-weights LLMs | — |
-| [GitHub](https://github.com/) | Home of open-source AI codebases and frontier releases | — |
 
 **Community Radars (Deep Dives)**
 - **[Awesome Agents (t-ai-labs)](https://github.com/t-ai-labs/awesome-agents)**: Directory of open-source agents, terminal runners, and automation frameworks
 
-### 05 Multimodal & Creative Generation
+</details>
+
+<details>
+<summary><strong>04 Multimodal &amp; Creative Generation</strong> (8 entries) — <em>click to expand</em></summary>
 
 _Leading platforms for image, video, speech, music, and next-gen multimodal creation._
 
@@ -144,9 +178,12 @@ _Leading platforms for image, video, speech, music, and next-gen multimodal crea
 | [ElevenLabs](https://elevenlabs.io/) | Lifelike AI voice synthesis, dubbing, and real-time audio agents | — |
 | [Suno](https://suno.com/) | End-to-end AI music and song generation platform | — |
 
-### 06 World Models & Embodied AI
+</details>
 
-_AI entering the physical world: world models for understanding physics (brain) and robotics for acting in reality (body)._
+<details>
+<summary><strong>05 World Models &amp; Embodied AI</strong> (13 entries · 1 radar) — <em>click to expand</em></summary>
+
+_AI entering the physical world: world models for understanding physics (brain), robotics & autonomous driving for acting in reality (body)._
 
 #### World Models & Spatial Intelligence
 
@@ -159,20 +196,25 @@ _AI entering the physical world: world models for understanding physics (brain) 
 | [Google DeepMind Genie](https://deepmind.google/discover/blog/genie-2-a-large-scale-foundation-world-model/) | Generative interactive foundation world model line | — |
 | [NVIDIA Cosmos](https://developer.nvidia.com/cosmos) | Physical AI world foundation model platform for robotics & AVs | — |
 
-#### Embodied AI & Robotics
+#### Embodied AI, Robotics & Autonomous Driving
 
 | Name | What It Is | RSS |
 | :--- | :--- | :---: |
+| [Tesla AI (FSD / Optimus)](https://www.tesla.com/AI) | End-to-end vision neural networks for Full Self-Driving (FSD) and Optimus humanoids | — |
+| [Waymo Research](https://waymo.com/research/) | Multimodal autonomous driving foundation models (EMMA) and scaled Robotaxi research | — |
+| [Wayve (GAIA World Model)](https://wayve.ai/gaia/) | Embodied AI for driving powered by the GAIA generative world model | — |
 | [Figure AI](https://www.figure.ai/) | General-purpose humanoid robotics and vision-language-action models | — |
 | [Boston Dynamics Atlas](https://bostondynamics.com/atlas/) | Benchmark all-electric humanoid platform for dynamic locomotion | — |
-| [Tesla AI / Optimus](https://www.tesla.com/AI) | End-to-end autonomy and mass-scale humanoid robotics | — |
 | [Unitree Robotics](https://www.unitree.com/) | Accessible quadruped and humanoid hardware ecosystem | — |
 | [Agibot](https://agibot.com/) | Embodied robotics hardware, open datasets, and foundation policies | — |
 
 **Community Radars (Deep Dives)**
 - **[Awesome-World-Models (NeuraLiying)](https://github.com/NeuraLiying/Awesome-World-Models)**: 340+ curated papers on world models and physical simulation
 
-### 07 AI for Science
+</details>
+
+<details>
+<summary><strong>06 AI for Science</strong> (4 entries) — <em>click to expand</em></summary>
 
 _AI accelerating biology, drug discovery, materials science, mathematics, and fundamental research._
 
@@ -183,7 +225,37 @@ _AI accelerating biology, drug discovery, materials science, mathematics, and fu
 | [AlphaFold Open Source](https://github.com/google-deepmind/alphafold) | Official DeepMind AlphaFold repository | — |
 | [ESM (EvolutionaryScale / Meta)](https://github.com/facebookresearch/esm) | Open evolutionary-scale protein language models | — |
 
-### 08 Compute, Chips & Infrastructure
+</details>
+
+<details>
+<summary><strong>07 Open Source, Data &amp; Dev Stack</strong> (10 entries) — <em>click to expand</em></summary>
+
+_Developer-facing engineering foundation spanning open model hubs, datasets, training playbooks, protocols, and agent harnesses._
+
+#### Open Hubs, Data & Training
+
+| Name | What It Is | RSS |
+| :--- | :--- | :---: |
+| [Hugging Face](https://huggingface.co/) | Central hub for open models, datasets, and demos | [RSS](https://huggingface.co/blog/feed.xml) |
+| [Hugging Face Datasets](https://huggingface.co/datasets) | Open repository of training and evaluation datasets | — |
+| [Smol Training Playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook) | Practical guide to pre-training and post-training modern LLMs | — |
+| [Transformers Docs](https://huggingface.co/docs/transformers) | Core library documentation for open-source inference and fine-tuning | — |
+| [Ollama](https://ollama.com/) | Simple local runner for open-weights LLMs | — |
+| [GitHub](https://github.com/) | Home of open-source AI codebases and frontier releases | — |
+
+#### Protocols, Frameworks & Harnesses
+
+| Name | What It Is | RSS |
+| :--- | :--- | :---: |
+| [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) | Open standard connecting AI models to external tools and data sources | — |
+| [LangGraph](https://github.com/langchain-ai/langgraph) | Stateful, controllable graph framework for agent workflows | — |
+| [AutoGen](https://github.com/microsoft/autogen) | Microsoft multi-agent orchestration framework | — |
+| [CrewAI](https://github.com/crewAIInc/crewAI) | Role-based multi-agent workflow framework | — |
+
+</details>
+
+<details>
+<summary><strong>08 Compute, Chips &amp; Infrastructure</strong> (4 entries · 1 radar) — <em>click to expand</em></summary>
 
 _The physical and economic foundation of AI: silicon, hardware benchmarks, compute scaling, and supply chains._
 
@@ -197,7 +269,10 @@ _The physical and economic foundation of AI: silicon, hardware benchmarks, compu
 **Community Radars (Deep Dives)**
 - **[Awesome AI Infrastructure (awelist)](https://github.com/awelist/awesome-ai-infrastructure)**: Index of distributed training, serving engines, and MLOps infrastructure
 
-### 09 Research & Landmark Papers
+</details>
+
+<details>
+<summary><strong>09 Research &amp; Landmark Papers</strong> (19 entries) — <em>click to expand</em></summary>
 
 _Where breakthroughs originate: daily paper feeds alongside the paradigm-defining papers of modern AI._
 
@@ -230,7 +305,10 @@ _Where breakthroughs originate: daily paper feeds alongside the paradigm-definin
 | [DeepSeek-R1: Incentivizing Reasoning via RL (2025)](https://arxiv.org/abs/2501.12948) | Openly demonstrated emergent long-CoT reasoning and self-verification via RLVR | — |
 | [V-JEPA 2: Self-Supervised Video World Model (2025)](https://arxiv.org/abs/2506.09985) | Scaled representation-space video world models for robot planning | — |
 
-### 10 Industry, Safety & Governance
+</details>
+
+<details>
+<summary><strong>10 Industry, Safety &amp; Governance</strong> (6 entries · 3 radars) — <em>click to expand</em></summary>
 
 _High-signal technical blogs, builder communities, frontier safety evaluations, and AI policy._
 
@@ -254,6 +332,8 @@ _High-signal technical blogs, builder communities, frontier safety evaluations, 
 - **[Awesome AI Market Maps (joylarkin)](https://github.com/joylarkin/Awesome-AI-Market-Maps)**: 500+ VC and industry AI market maps
 - **[Awesome ML Blogs (antoinebrl)](https://github.com/antoinebrl/awesome-ml-blogs)**: Curated directory of top AI lab and researcher blogs
 - **[AI RSS Feeds (Alan Turing Institute)](https://github.com/alan-turing-institute/ai-rss-feeds)**: Maintained OPML list of AI research and news feeds
+
+</details>
 
 ---
 
