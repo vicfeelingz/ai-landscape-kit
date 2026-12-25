@@ -20,30 +20,9 @@
 
 ## AI 全景架构图（Landscape Mapping）
 
-```mermaid
-flowchart TB
-    subgraph TOP["应用层与物理世界"]
-        C03["03 个人助理与智能体"]
-        C04["04 多模态与内容生成"]
-        C05["05 世界模型与具身智能"]
-        C06["06 AI for Science"]
-    end
-    subgraph CORE["智能源头与评测尺子"]
-        C01["01 基础模型与厂商"]
-        C02["02 榜单、评测与方法论"]
-        C01 <--> C02
-    end
-    subgraph BASE["工程与物理底座"]
-        C07["07 开源生态、数据与工程开发"]
-        C08["08 算力、芯片与基础设施"]
-    end
-    subgraph META["思想源头与外部护栏"]
-        C09["09 论文、里程碑与学习"]
-        C10["10 行业、安全与治理"]
-    end
-    BASE --> CORE --> TOP
-    META -.-> CORE
-```
+<p align="center">
+  <img src="./assets/landscape-map-zh.svg" alt="AI 全景架构图" width="100%" />
+</p>
 
 ## 为什么做这套信息系统？
 
