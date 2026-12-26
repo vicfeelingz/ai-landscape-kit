@@ -191,6 +191,34 @@
           "handle": "JustinLin610",
           "role_en": "Technical lead of Alibaba Qwen",
           "role_zh": "阿里 Qwen 核心技术负责人"
+        },
+        {
+          "name_en": "Mark Chen",
+          "name_zh": "Mark Chen",
+          "handle": "markchen90",
+          "role_en": "Chief Research Officer, OpenAI",
+          "role_zh": "OpenAI 首席研究官（CRO）"
+        },
+        {
+          "name_en": "Jakub Pachocki",
+          "name_zh": "Jakub Pachocki",
+          "handle": "merettm",
+          "role_en": "Chief Scientist, OpenAI",
+          "role_zh": "OpenAI 首席科学家（GPT-4 与推理核心大脑）"
+        },
+        {
+          "name_en": "Jie Tang",
+          "name_zh": "唐杰（Jie Tang）",
+          "handle": "jietang",
+          "role_en": "Professor at Tsinghua & Founder of Z.ai (GLM)",
+          "role_zh": "清华大学教授、智谱 Z.ai（GLM）创始人"
+        },
+        {
+          "name_en": "Alexandr Wang",
+          "name_zh": "Alexandr Wang",
+          "handle": "alexandr_wang",
+          "role_en": "Chief AI Officer at Meta (Superintelligence Labs) & Founder of Scale AI",
+          "role_zh": "Meta 首席 AI 官（Superintelligence Labs）、Scale AI 创始人"
         }
       ]
     },
@@ -307,6 +335,20 @@
           "handle": "natolambert",
           "role_en": "Post-training, RLVR & open evals researcher (Interconnects / Ai2)",
           "role_zh": "后训练、RLVR 与开源评测专家（Interconnects）"
+        },
+        {
+          "name_en": "François Chollet",
+          "name_zh": "François Chollet",
+          "handle": "fchollet",
+          "role_en": "Co-Founder of ARC Prize & Ndea; creator of ARC-AGI & Keras",
+          "role_zh": "ARC-AGI 与 Keras 创始人，反刷榜真推理评测旗帜"
+        },
+        {
+          "name_en": "Anastasios Angelopoulos",
+          "name_zh": "Anastasios Angelopoulos",
+          "handle": "ml_angelopoulos",
+          "role_en": "Co-Founder & CEO, Arena (formerly LMArena)",
+          "role_zh": "Arena（原 LMArena）联合创始人兼 CEO"
         }
       ]
     },
@@ -510,6 +552,20 @@
           "handle": "NousResearch",
           "role_en": "Open-source AI lab behind Hermes Agent",
           "role_zh": "Hermes Agent 背后的开源研究团队"
+        },
+        {
+          "name_en": "Tibo",
+          "name_zh": "Tibo",
+          "handle": "thsottiaux",
+          "role_en": "Codex & ChatGPT lead, OpenAI",
+          "role_zh": "OpenAI Codex 与 ChatGPT 核心负责人"
+        },
+        {
+          "name_en": "Varun Mohan",
+          "name_zh": "Varun Mohan",
+          "handle": "_mohansolo",
+          "role_en": "Building Antigravity at Google DeepMind",
+          "role_zh": "Google DeepMind Antigravity 负责人"
         }
       ]
     },
@@ -585,6 +641,13 @@
           "handle": "c_valenzuelab",
           "role_en": "Co-Founder & CEO, Runway",
           "role_zh": "Runway 联合创始人兼 CEO"
+        },
+        {
+          "name_en": "Robin Rombach",
+          "name_zh": "Robin Rombach",
+          "handle": "robrombach",
+          "role_en": "Co-Founder of Black Forest Labs (FLUX) & co-creator of Stable Diffusion",
+          "role_zh": "Black Forest Labs（FLUX）联合创始人、Stable Diffusion 核心作者"
         }
       ]
     },
@@ -729,6 +792,20 @@
           "handle": "DrJimFan",
           "role_en": "Embodied AI & GEAR Lab lead, NVIDIA",
           "role_zh": "NVIDIA 具身智能与物理 AI 负责人"
+        },
+        {
+          "name_en": "Sergey Levine",
+          "name_zh": "Sergey Levine",
+          "handle": "svlevine",
+          "role_en": "Professor at UC Berkeley & Co-Founder of Physical Intelligence (π0)",
+          "role_zh": "UC Berkeley 教授、Physical Intelligence（π0）联合创始人，机器人学习领军者"
+        },
+        {
+          "name_en": "Alex Kendall",
+          "name_zh": "Alex Kendall",
+          "handle": "alexgkendall",
+          "role_en": "Co-Founder & CEO of Wayve (Embodied AI & GAIA driving world model)",
+          "role_zh": "Wayve 联合创始人兼 CEO（端到端自动驾驶与 GAIA 驾驶世界模型）"
         }
       ]
     },
@@ -778,6 +855,13 @@
           "handle": "GoogleDeepMind",
           "role_en": "Official hub for AlphaFold & AI for Science breakthroughs",
           "role_zh": "AlphaFold 与 AI for Science 一手发布官号"
+        },
+        {
+          "name_en": "Alex Rives",
+          "name_zh": "Alex Rives",
+          "handle": "alexrives",
+          "role_en": "Co-Founder & Chief Scientist, EvolutionaryScale (creator of ESM)",
+          "role_zh": "EvolutionaryScale 创始人、ESM 蛋白质语言模型作者"
         }
       ]
     },
@@ -899,6 +983,20 @@
           "handle": "simonw",
           "role_en": "Independent AI engineering practitioner & tool builder",
           "role_zh": "一线 AI 工程实践与工具深度评测博主"
+        },
+        {
+          "name_en": "Leandro von Werra",
+          "name_zh": "Leandro von Werra",
+          "handle": "lvwerra",
+          "role_en": "Head of Research, Hugging Face (SmolLM & Smol Training Playbook)",
+          "role_zh": "Hugging Face 研究负责人（Smol Training Playbook 幕后核心）"
+        },
+        {
+          "name_en": "Tri Dao",
+          "name_zh": "Tri Dao",
+          "handle": "tri_dao",
+          "role_en": "Creator of FlashAttention & co-author of Mamba",
+          "role_zh": "FlashAttention 发明者、Mamba 架构共同作者"
         }
       ]
     },
@@ -960,6 +1058,13 @@
           "handle": "dylan522p",
           "role_en": "Founder & Chief Analyst, SemiAnalysis",
           "role_zh": "SemiAnalysis 创始人，芯片与算力首席分析师"
+        },
+        {
+          "name_en": "Horace He",
+          "name_zh": "Horace He",
+          "handle": "cHHillee",
+          "role_en": "AI systems & GPU performance researcher (ex-PyTorch / Thinking Machines)",
+          "role_zh": "GPU 算力与底层系统专家（前 PyTorch 核心 / Thinking Machines）"
         }
       ]
     },
@@ -1137,6 +1242,20 @@
           "handle": "_akhaliq",
           "role_en": "Curator of daily frontier AI papers on Hugging Face",
           "role_zh": "每日最热 AI 论文一线搬运与筛选者"
+        },
+        {
+          "name_en": "Chris Olah",
+          "name_zh": "Chris Olah",
+          "handle": "ch402",
+          "role_en": "Co-Founder of mechanistic interpretability research at Anthropic",
+          "role_zh": "Anthropic 机制可解释性开山鼻祖"
+        },
+        {
+          "name_en": "Andrew Ng",
+          "name_zh": "吴恩达（Andrew Ng）",
+          "handle": "AndrewYNg",
+          "role_en": "Founder of DeepLearning.AI & Coursera; AI educator and agentic advocate",
+          "role_zh": "DeepLearning.AI 创始人，AI 教育与 Agentic 工作流长期观察者"
         }
       ]
     },
@@ -1256,6 +1375,27 @@
           "handle": "lilianweng",
           "role_en": "AI researcher & author of Lil-Log technical reviews",
           "role_zh": "知名技术综述博客 Lil-Log 作者"
+        },
+        {
+          "name_en": "Geoffrey Hinton",
+          "name_zh": "Geoffrey Hinton",
+          "handle": "geoffreyhinton",
+          "role_en": "Turing Award & Nobel Prize laureate; pioneer of deep learning & AI safety voice",
+          "role_zh": "深度学习教父（图灵奖 & 诺贝尔物理学奖得主），AI 风险重要发声者"
+        },
+        {
+          "name_en": "Sam McCandlish",
+          "name_zh": "Sam McCandlish",
+          "handle": "Sam_McCandlish",
+          "role_en": "Co-Founder & Responsible Scaling Officer, Anthropic; co-author of Scaling Laws",
+          "role_zh": "Anthropic 联合创始人兼首席缩放安全官，Scaling Laws 共同作者"
+        },
+        {
+          "name_en": "Daniel Kokotajlo",
+          "name_zh": "Daniel Kokotajlo",
+          "handle": "DKokotajlo",
+          "role_en": "AI futures & governance researcher (ex-OpenAI)",
+          "role_zh": "前 OpenAI 治理研究员，AI 长期趋势与安全推演代表人物"
         }
       ]
     }
