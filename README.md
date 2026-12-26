@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="AI Landscape Kit · AI 全景信息系统" width="100%" />
+  <img src="https://github.com/user-attachments/assets/e864a243-55fd-442a-970a-f8bb4dcbaf07" alt="AI Landscape Kit · AI 全景信息系统" width="100%" />
 </p>
 
 <p align="center">
-  <a href="./README.zh-CN.md"><img src="./assets/switch-to-zh.png" alt="切换至简体中文版" width="100%" /></a>
+  <a href="./README.zh-CN.md"><img src="https://github.com/user-attachments/assets/12b4d796-2687-4bc9-abe9-d47bf9405aa7" alt="切换至简体中文版" width="100%" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/bookmarks.html"><img src="./assets/btn-dl-en.png" alt="Download English Bookmarks" height="38" /></a>&nbsp;
-  <a href="https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/bookmarks.zh-CN.html"><img src="./assets/btn-dl-zh.png" alt="直接下载中文书签" height="38" /></a>&nbsp;
-  <a href="https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds.opml"><img src="./assets/btn-dl-opml.png" alt="Download RSS OPML" height="38" /></a>
+  <a href="https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/bookmarks.html"><img src="https://github.com/user-attachments/assets/41799ed9-37f7-450e-bc51-28c12e54a3ad" alt="Download English Bookmarks" height="38" /></a>&nbsp;
+  <a href="https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/bookmarks.zh-CN.html"><img src="https://github.com/user-attachments/assets/e2410268-d787-426f-9016-d59c2da80f18" alt="直接下载中文书签" height="38" /></a>&nbsp;
+  <a href="https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds.opml"><img src="https://github.com/user-attachments/assets/48977211-5fbe-4943-8500-28596890201d" alt="Download RSS OPML" height="38" /></a>
 </p>
 
 > A curated, high-signal starter kit for the AI landscape: one catalog.json generates browser bookmarks (bookmarks.html), RSS feeds (feeds.opml), and bilingual landscape docs.
@@ -18,7 +18,7 @@ Currently curated: **10 categories** · **111 primary entries** · **14 high-sig
 ## AI Landscape Map
 
 <p align="center">
-  <img src="./assets/landscape-map-en.png" alt="AI Landscape Architecture Map" width="100%" />
+  <img src="https://github.com/user-attachments/assets/e7688d57-faa2-4753-bfa3-76226b40d159" alt="AI Landscape Architecture Map" width="100%" />
 </p>
 
 ## Why This Kit?
