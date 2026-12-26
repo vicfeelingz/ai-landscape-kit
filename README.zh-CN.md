@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="AI Landscape Kit · AI 全景信息系统" width="100%" />
+  <img src="./assets/banner.png" alt="AI Landscape Kit · AI 全景信息系统" width="100%" />
 </p>
 
 <p align="center">
-  <a href="./README.md"><img src="./assets/switch-to-en.svg" alt="Switch to English" width="100%" /></a>
+  <a href="./README.md"><img src="./assets/switch-to-en.png" alt="Switch to English" width="100%" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/bookmarks.zh-CN.html"><img src="https://img.shields.io/badge/%E7%82%B9%E5%87%BB%E7%9B%B4%E6%8E%A5%E4%B8%8B%E8%BD%BD-%E4%B8%AD%E6%96%87%E4%B9%A6%E7%AD%BE_HTML-10b981?style=for-the-badge" alt="直接下载中文书签" /></a>
-  <a href="https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/bookmarks.html"><img src="https://img.shields.io/badge/Download-English_Bookmarks-0ea5e9?style=for-the-badge" alt="Download English Bookmarks" /></a>
-  <a href="https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds.opml"><img src="https://img.shields.io/badge/%E7%82%B9%E5%87%BB%E7%9B%B4%E6%8E%A5%E4%B8%8B%E8%BD%BD-RSS_%E8%AE%A2%E9%98%85%E6%BA%90_OPML-f59e0b?style=for-the-badge" alt="直接下载 RSS OPML" /></a>
+  <a href="https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/bookmarks.zh-CN.html"><img src="./assets/btn-dl-zh.png" alt="直接下载中文书签" height="38" /></a>&nbsp;
+  <a href="https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/bookmarks.html"><img src="./assets/btn-dl-en.png" alt="Download English Bookmarks" height="38" /></a>&nbsp;
+  <a href="https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds.opml"><img src="./assets/btn-dl-opml.png" alt="直接下载 RSS OPML" height="38" /></a>
 </p>
 
 > 精炼、高信噪比的 AI 领域全景起点：一份 catalog.json，同步生成中英文浏览器书签（bookmarks.html）、RSS 订阅源（feeds.opml）与双语全景地图。
@@ -18,7 +18,7 @@
 ## AI 全景架构图（Landscape Mapping）
 
 <p align="center">
-  <img src="./assets/landscape-map-zh.svg" alt="AI 全景架构图" width="100%" />
+  <img src="./assets/landscape-map-zh.png" alt="AI 全景架构图" width="100%" />
 </p>
 
 ## 为什么做这套信息系统？
