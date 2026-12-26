@@ -148,6 +148,50 @@
           "desc_en": "Community index of LLM papers, open weights, and tooling",
           "desc_zh": "社区维护的大模型论文、开源权重与工具总索引"
         }
+      ],
+      "people": [
+        {
+          "name_en": "Demis Hassabis",
+          "name_zh": "Demis Hassabis",
+          "handle": "demishassabis",
+          "role_en": "CEO & Co-Founder, Google DeepMind",
+          "role_zh": "Google DeepMind CEO / 诺奖得主"
+        },
+        {
+          "name_en": "Jeff Dean",
+          "name_zh": "Jeff Dean",
+          "handle": "JeffDean",
+          "role_en": "Chief Scientist, Google DeepMind & Google Research",
+          "role_zh": "Google 首席科学家"
+        },
+        {
+          "name_en": "Ilya Sutskever",
+          "name_zh": "Ilya Sutskever",
+          "handle": "ilyasut",
+          "role_en": "Co-Founder, Safe Superintelligence (SSI)",
+          "role_zh": "SSI 联合创始人"
+        },
+        {
+          "name_en": "Noam Brown",
+          "name_zh": "Noam Brown",
+          "handle": "polynoamial",
+          "role_en": "Reasoning & test-time scaling researcher, OpenAI",
+          "role_zh": "OpenAI 推理与测试时扩展核心研究者"
+        },
+        {
+          "name_en": "Amanda Askell",
+          "name_zh": "Amanda Askell",
+          "handle": "AmandaAskell",
+          "role_en": "Alignment & character lead for Claude, Anthropic",
+          "role_zh": "Anthropic Claude 对齐与人格核心负责人"
+        },
+        {
+          "name_en": "Junyang Lin",
+          "name_zh": "林俊旸（Junyang Lin）",
+          "handle": "JustinLin610",
+          "role_en": "Technical lead of Alibaba Qwen",
+          "role_zh": "阿里 Qwen 核心技术负责人"
+        }
       ]
     },
     {
@@ -254,6 +298,15 @@
           "url": "https://github.com/FrontierMiningLab/awesome-ai-benchmarks",
           "desc_en": "Map of benchmarks across LLMs, agents, and physical AI",
           "desc_zh": "全领域 LLM / Agent / 物理 AI 基准地图"
+        }
+      ],
+      "people": [
+        {
+          "name_en": "Nathan Lambert",
+          "name_zh": "Nathan Lambert",
+          "handle": "natolambert",
+          "role_en": "Post-training, RLVR & open evals researcher (Interconnects / Ai2)",
+          "role_zh": "后训练、RLVR 与开源评测专家（Interconnects）"
         }
       ]
     },
@@ -404,14 +457,18 @@
               "name_zh": "OpenClaw",
               "url": "https://github.com/openclaw/openclaw",
               "desc_en": "Open-source local personal agent gateway connecting LLMs to messaging apps & shell",
-              "desc_zh": "开源本地个人 Agent 网关，打通多聊天软件、本地执行与 ClawHub 技能生态"
+              "desc_zh": "开源本地个人 Agent 网关，打通多聊天软件、本地执行与 ClawHub 技能生态",
+              "rss": "https://github.com/openclaw/openclaw/releases.atom",
+              "rss_title": "OpenClaw Releases"
             },
             {
               "name_en": "Hermes Agent (Nous Research)",
               "name_zh": "Hermes Agent（Nous Research）",
               "url": "https://github.com/NousResearch/hermes-agent",
               "desc_en": "MIT open-source self-improving agent runtime with persistent memory and autonomous skills",
-              "desc_zh": "Nous Research 开源自进化 Agent 运行时，具备跨会话持久记忆与自主技能迭代"
+              "desc_zh": "Nous Research 开源自进化 Agent 运行时，具备跨会话持久记忆与自主技能迭代",
+              "rss": "https://github.com/NousResearch/hermes-agent/releases.atom",
+              "rss_title": "Hermes Agent Releases"
             },
             {
               "name_en": "mini-swe-agent",
@@ -430,6 +487,29 @@
           "url": "https://github.com/t-ai-labs/awesome-agents",
           "desc_en": "Directory of open-source agents, terminal runners, and automation frameworks",
           "desc_zh": "开源智能体、终端代理与自动化框架目录"
+        }
+      ],
+      "people": [
+        {
+          "name_en": "Boris Cherny",
+          "name_zh": "Boris Cherny",
+          "handle": "bcherny",
+          "role_en": "Creator of Claude Code, Anthropic",
+          "role_zh": "Anthropic Claude Code 创建者"
+        },
+        {
+          "name_en": "Harrison Chase",
+          "name_zh": "Harrison Chase",
+          "handle": "hwchase17",
+          "role_en": "Co-Founder & CEO, LangChain",
+          "role_zh": "LangChain / LangGraph 联合创始人"
+        },
+        {
+          "name_en": "Nous Research",
+          "name_zh": "Nous Research",
+          "handle": "NousResearch",
+          "role_en": "Open-source AI lab behind Hermes Agent",
+          "role_zh": "Hermes Agent 背后的开源研究团队"
         }
       ]
     },
@@ -497,7 +577,16 @@
           "desc_zh": "端到端 AI 音乐与歌曲创作平台"
         }
       ],
-      "radars": []
+      "radars": [],
+      "people": [
+        {
+          "name_en": "Cristóbal Valenzuela",
+          "name_zh": "Cristóbal Valenzuela",
+          "handle": "c_valenzuelab",
+          "role_en": "Co-Founder & CEO, Runway",
+          "role_zh": "Runway 联合创始人兼 CEO"
+        }
+      ]
     },
     {
       "id": "05",
@@ -618,6 +707,29 @@
           "desc_en": "340+ curated papers on world models and physical simulation",
           "desc_zh": "持续追踪 340+ 篇世界模型与物理仿真论文"
         }
+      ],
+      "people": [
+        {
+          "name_en": "Yann LeCun",
+          "name_zh": "Yann LeCun（杨立昆）",
+          "handle": "ylecun",
+          "role_en": "Turing Award laureate; champion of JEPA & world models",
+          "role_zh": "图灵奖得主，JEPA 世界模型路线领军人物"
+        },
+        {
+          "name_en": "Fei-Fei Li",
+          "name_zh": "李飞飞（Fei-Fei Li）",
+          "handle": "drfeifei",
+          "role_en": "Co-Founder, World Labs (Spatial Intelligence)",
+          "role_zh": "World Labs 创始人，空间智能领军人物"
+        },
+        {
+          "name_en": "Jim Fan",
+          "name_zh": "Jim Fan（范麟熙）",
+          "handle": "DrJimFan",
+          "role_en": "Embodied AI & GEAR Lab lead, NVIDIA",
+          "role_zh": "NVIDIA 具身智能与物理 AI 负责人"
+        }
       ]
     },
     {
@@ -646,7 +758,9 @@
           "name_zh": "AlphaFold 开源代码",
           "url": "https://github.com/google-deepmind/alphafold",
           "desc_en": "Official DeepMind AlphaFold repository",
-          "desc_zh": "DeepMind 官方 AlphaFold 代码仓库"
+          "desc_zh": "DeepMind 官方 AlphaFold 代码仓库",
+          "rss": "https://github.com/google-deepmind/alphafold/releases.atom",
+          "rss_title": "AlphaFold Releases"
         },
         {
           "name_en": "ESM (EvolutionaryScale / Meta)",
@@ -656,7 +770,16 @@
           "desc_zh": "Meta 开源的进化尺度蛋白质语言模型家族"
         }
       ],
-      "radars": []
+      "radars": [],
+      "people": [
+        {
+          "name_en": "Google DeepMind",
+          "name_zh": "Google DeepMind",
+          "handle": "GoogleDeepMind",
+          "role_en": "Official hub for AlphaFold & AI for Science breakthroughs",
+          "role_zh": "AlphaFold 与 AI for Science 一手发布官号"
+        }
+      ]
     },
     {
       "id": "07",
@@ -704,7 +827,9 @@
               "name_zh": "Ollama",
               "url": "https://ollama.com/",
               "desc_en": "Simple local runner for open-weights LLMs",
-              "desc_zh": "本机一键运行开源大模型的轻量工具"
+              "desc_zh": "本机一键运行开源大模型的轻量工具",
+              "rss": "https://github.com/ollama/ollama/releases.atom",
+              "rss_title": "Ollama Releases"
             },
             {
               "name_en": "GitHub",
@@ -731,7 +856,9 @@
               "name_zh": "LangGraph",
               "url": "https://github.com/langchain-ai/langgraph",
               "desc_en": "Stateful, controllable graph framework for agent workflows",
-              "desc_zh": "有状态、可控循环的 Agent 工作流编排框架"
+              "desc_zh": "有状态、可控循环的 Agent 工作流编排框架",
+              "rss": "https://github.com/langchain-ai/langgraph/releases.atom",
+              "rss_title": "LangGraph Releases"
             },
             {
               "name_en": "AutoGen",
@@ -750,7 +877,30 @@
           ]
         }
       ],
-      "radars": []
+      "radars": [],
+      "people": [
+        {
+          "name_en": "Andrej Karpathy",
+          "name_zh": "Andrej Karpathy",
+          "handle": "karpathy",
+          "role_en": "AI researcher, educator & former Tesla AI / OpenAI",
+          "role_zh": "顶尖 AI 研究者与布道者，前 OpenAI / Tesla AI 总监"
+        },
+        {
+          "name_en": "Clem Delangue",
+          "name_zh": "Clem Delangue",
+          "handle": "ClementDelangue",
+          "role_en": "Co-Founder & CEO, Hugging Face",
+          "role_zh": "Hugging Face 联合创始人兼 CEO"
+        },
+        {
+          "name_en": "Simon Willison",
+          "name_zh": "Simon Willison",
+          "handle": "simonw",
+          "role_en": "Independent AI engineering practitioner & tool builder",
+          "role_zh": "一线 AI 工程实践与工具深度评测博主"
+        }
+      ]
     },
     {
       "id": "08",
@@ -801,6 +951,15 @@
           "url": "https://github.com/awelist/awesome-ai-infrastructure",
           "desc_en": "Index of distributed training, serving engines, and MLOps infrastructure",
           "desc_zh": "分布式训练、推理引擎与 MLOps 基础设施索引"
+        }
+      ],
+      "people": [
+        {
+          "name_en": "Dylan Patel",
+          "name_zh": "Dylan Patel",
+          "handle": "dylan522p",
+          "role_en": "Founder & Chief Analyst, SemiAnalysis",
+          "role_zh": "SemiAnalysis 创始人，芯片与算力首席分析师"
         }
       ]
     },
@@ -963,7 +1122,23 @@
           ]
         }
       ],
-      "radars": []
+      "radars": [],
+      "people": [
+        {
+          "name_en": "Sebastian Raschka",
+          "name_zh": "Sebastian Raschka",
+          "handle": "rasbt",
+          "role_en": "Author of Build a Large Language Model & Ahead of AI",
+          "role_zh": "大模型架构拆解与论文精读专栏作者"
+        },
+        {
+          "name_en": "AK (Daily Papers)",
+          "name_zh": "AK（HF Daily Papers）",
+          "handle": "_akhaliq",
+          "role_en": "Curator of daily frontier AI papers on Hugging Face",
+          "role_zh": "每日最热 AI 论文一线搬运与筛选者"
+        }
+      ]
     },
     {
       "id": "10",
@@ -1058,6 +1233,29 @@
           "url": "https://github.com/alan-turing-institute/ai-rss-feeds",
           "desc_en": "Maintained OPML list of AI research and news feeds",
           "desc_zh": "图灵研究所维护的 AI 学术与新闻 RSS 列表"
+        }
+      ],
+      "people": [
+        {
+          "name_en": "Ethan Mollick",
+          "name_zh": "Ethan Mollick",
+          "handle": "emollick",
+          "role_en": "Wharton professor tracking real-world AI adoption & impact",
+          "role_zh": "沃顿商学院教授，AI 真实应用与影响观察家"
+        },
+        {
+          "name_en": "Jack Clark",
+          "name_zh": "Jack Clark",
+          "handle": "jackclarkSF",
+          "role_en": "Co-Founder of Anthropic & author of Import AI",
+          "role_zh": "Anthropic 联合创始人，Import AI 周刊作者"
+        },
+        {
+          "name_en": "Lilian Weng",
+          "name_zh": "Lilian Weng（翁荔）",
+          "handle": "lilianweng",
+          "role_en": "AI researcher & author of Lil-Log technical reviews",
+          "role_zh": "知名技术综述博客 Lil-Log 作者"
         }
       ]
     }
