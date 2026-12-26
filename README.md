@@ -16,7 +16,7 @@
 
 > A curated, high-signal starter kit for the AI landscape: one catalog.json generates browser bookmarks (bookmarks.html), RSS feeds (feeds.opml), and bilingual landscape docs.
 
-Currently curated: **10 categories** · **111 primary entries** · **19 standard RSS feeds** · **44 key people on X** · **9 community radars**.
+Currently curated: **10 categories** · **111 browser bookmarks** · **19 standard RSS feeds** · **44 AI key people on X** · **9 GitHub domain radars**.
 
 ## AI Landscape Map
 
