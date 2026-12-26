@@ -6,35 +6,36 @@
   <body>
     <outline text="AI / 01 Foundation Models &amp; Labs" title="AI / 01 Foundation Models &amp; Labs">
       <outline type="rss" text="OpenAI News" title="OpenAI News" xmlUrl="https://openai.com/news/rss.xml" htmlUrl="https://openai.com/" />
+      <outline type="rss" text="Anthropic News (Community Mirror)" title="Anthropic News (Community Mirror)" xmlUrl="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml" htmlUrl="https://www.anthropic.com/" />
       <outline type="rss" text="Google DeepMind Blog" title="Google DeepMind Blog" xmlUrl="https://deepmind.google/blog/rss.xml" htmlUrl="https://deepmind.google/" />
     </outline>
-    <outline text="AI / 03 Assistants &amp; Agents" title="AI / 03 Assistants &amp; Agents">
-      <outline type="rss" text="OpenClaw Releases" title="OpenClaw Releases" xmlUrl="https://github.com/openclaw/openclaw/releases.atom" htmlUrl="https://github.com/openclaw/openclaw" />
-      <outline type="rss" text="Hermes Agent Releases" title="Hermes Agent Releases" xmlUrl="https://github.com/NousResearch/hermes-agent/releases.atom" htmlUrl="https://github.com/NousResearch/hermes-agent" />
-    </outline>
-    <outline text="AI / 06 AI for Science" title="AI / 06 AI for Science">
-      <outline type="rss" text="AlphaFold Releases" title="AlphaFold Releases" xmlUrl="https://github.com/google-deepmind/alphafold/releases.atom" htmlUrl="https://github.com/google-deepmind/alphafold" />
+    <outline text="AI / 05 World Models &amp; Embodied AI" title="AI / 05 World Models &amp; Embodied AI">
+      <outline type="rss" text="Waymo Blog" title="Waymo Blog" xmlUrl="https://waymo.com/blog/rss.xml" htmlUrl="https://waymo.com/research/" />
     </outline>
     <outline text="AI / 07 Open Source, Data &amp; Dev Stack" title="AI / 07 Open Source, Data &amp; Dev Stack">
       <outline type="rss" text="Hugging Face Blog" title="Hugging Face Blog" xmlUrl="https://huggingface.co/blog/feed.xml" htmlUrl="https://huggingface.co/" />
-      <outline type="rss" text="Ollama Releases" title="Ollama Releases" xmlUrl="https://github.com/ollama/ollama/releases.atom" htmlUrl="https://ollama.com/" />
-      <outline type="rss" text="LangGraph Releases" title="LangGraph Releases" xmlUrl="https://github.com/langchain-ai/langgraph/releases.atom" htmlUrl="https://github.com/langchain-ai/langgraph" />
+      <outline type="rss" text="PyTorch Blog" title="PyTorch Blog" xmlUrl="https://pytorch.org/blog/feed.xml" htmlUrl="https://pytorch.org/blog/" />
     </outline>
     <outline text="AI / 08 Compute, Chips &amp; Infrastructure" title="AI / 08 Compute, Chips &amp; Infrastructure">
       <outline type="rss" text="NVIDIA Technical Blog" title="NVIDIA Technical Blog" xmlUrl="https://developer.nvidia.com/blog/feed/" htmlUrl="https://developer.nvidia.com/ai-hardware-benchmarks" />
-      <outline type="rss" text="Epoch AI Updates" title="Epoch AI Updates" xmlUrl="https://epoch.ai/changelog.xml" htmlUrl="https://epoch.ai/" />
+      <outline type="rss" text="Epoch AI" title="Epoch AI" xmlUrl="https://epoch.ai/atom.xml" htmlUrl="https://epoch.ai/" />
       <outline type="rss" text="SemiAnalysis" title="SemiAnalysis" xmlUrl="https://newsletter.semianalysis.com/feed" htmlUrl="https://semianalysis.com/" />
     </outline>
     <outline text="AI / 09 Research &amp; Landmark Papers" title="AI / 09 Research &amp; Landmark Papers">
-      <outline type="rss" text="arXiv cs.AI" title="arXiv cs.AI" xmlUrl="https://rss.arxiv.org/rss/cs.AI" htmlUrl="https://arxiv.org/" />
       <outline type="rss" text="Google Research Blog" title="Google Research Blog" xmlUrl="https://research.google/blog/rss/" htmlUrl="https://research.google/blog/" />
       <outline type="rss" text="BAIR Blog" title="BAIR Blog" xmlUrl="https://bair.berkeley.edu/blog/feed.xml" htmlUrl="https://bair.berkeley.edu/blog/" />
+      <outline type="rss" text="Anthropic Engineering (Community Mirror)" title="Anthropic Engineering (Community Mirror)" xmlUrl="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml" htmlUrl="https://www.anthropic.com/engineering" />
+      <outline type="rss" text="Microsoft Research Blog" title="Microsoft Research Blog" xmlUrl="https://www.microsoft.com/en-us/research/feed/" htmlUrl="https://www.microsoft.com/en-us/research/blog/" />
+      <outline type="rss" text="Apple ML Research" title="Apple ML Research" xmlUrl="https://machinelearning.apple.com/rss.xml" htmlUrl="https://machinelearning.apple.com/" />
     </outline>
     <outline text="AI / 10 Industry, Safety &amp; Governance" title="AI / 10 Industry, Safety &amp; Governance">
-      <outline type="rss" text="Hacker News" title="Hacker News" xmlUrl="https://news.ycombinator.com/rss" htmlUrl="https://news.ycombinator.com/" />
       <outline type="rss" text="Lil'Log (Lilian Weng)" title="Lil'Log (Lilian Weng)" xmlUrl="https://lilianweng.github.io/index.xml" htmlUrl="https://lilianweng.github.io/" />
       <outline type="rss" text="Ahead of AI" title="Ahead of AI" xmlUrl="https://magazine.sebastianraschka.com/feed" htmlUrl="https://magazine.sebastianraschka.com/" />
+      <outline type="rss" text="Interconnects (Nathan Lambert)" title="Interconnects (Nathan Lambert)" xmlUrl="https://www.interconnects.ai/feed" htmlUrl="https://www.interconnects.ai/" />
+      <outline type="rss" text="Import AI (Jack Clark)" title="Import AI (Jack Clark)" xmlUrl="https://importai.substack.com/feed" htmlUrl="https://importai.substack.com/" />
       <outline type="rss" text="Simon Willison's Weblog" title="Simon Willison's Weblog" xmlUrl="https://simonwillison.net/atom/everything/" htmlUrl="https://simonwillison.net/" />
+      <outline type="rss" text="Andrej Karpathy Blog" title="Andrej Karpathy Blog" xmlUrl="https://karpathy.github.io/feed.xml" htmlUrl="https://karpathy.github.io/" />
+      <outline type="rss" text="Chip Huyen Blog" title="Chip Huyen Blog" xmlUrl="https://huyenchip.com/feed.xml" htmlUrl="https://huyenchip.com/" />
       <outline type="rss" text="METR Blog" title="METR Blog" xmlUrl="https://metr.org/blog/rss.xml" htmlUrl="https://metr.org/" />
     </outline>
   </body>

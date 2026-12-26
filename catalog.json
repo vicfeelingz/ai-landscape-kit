@@ -30,7 +30,9 @@
           "name_zh": "Anthropic",
           "url": "https://www.anthropic.com/",
           "desc_en": "Safety-focused frontier lab behind Claude and interpretability research",
-          "desc_zh": "Claude 系列模型与 AI 安全、可解释性前沿实验室"
+          "desc_zh": "Claude 系列模型与 AI 安全、可解释性前沿实验室",
+          "rss": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
+          "rss_title": "Anthropic News (Community Mirror)"
         },
         {
           "name_en": "Google DeepMind",
@@ -499,18 +501,14 @@
               "name_zh": "OpenClaw",
               "url": "https://github.com/openclaw/openclaw",
               "desc_en": "Open-source local personal agent gateway connecting LLMs to messaging apps & shell",
-              "desc_zh": "开源本地个人 Agent 网关，打通多聊天软件、本地执行与 ClawHub 技能生态",
-              "rss": "https://github.com/openclaw/openclaw/releases.atom",
-              "rss_title": "OpenClaw Releases"
+              "desc_zh": "开源本地个人 Agent 网关，打通多聊天软件、本地执行与 ClawHub 技能生态"
             },
             {
               "name_en": "Hermes Agent (Nous Research)",
               "name_zh": "Hermes Agent（Nous Research）",
               "url": "https://github.com/NousResearch/hermes-agent",
               "desc_en": "MIT open-source self-improving agent runtime with persistent memory and autonomous skills",
-              "desc_zh": "Nous Research 开源自进化 Agent 运行时，具备跨会话持久记忆与自主技能迭代",
-              "rss": "https://github.com/NousResearch/hermes-agent/releases.atom",
-              "rss_title": "Hermes Agent Releases"
+              "desc_zh": "Nous Research 开源自进化 Agent 运行时，具备跨会话持久记忆与自主技能迭代"
             },
             {
               "name_en": "mini-swe-agent",
@@ -722,7 +720,9 @@
               "name_zh": "Waymo Research",
               "url": "https://waymo.com/research/",
               "desc_en": "Multimodal autonomous driving foundation models (EMMA) and scaled Robotaxi research",
-              "desc_zh": "多传感器融合、EMMA 自动驾驶多模态基础模型与 Robotaxi 规模化落地研究"
+              "desc_zh": "多传感器融合、EMMA 自动驾驶多模态基础模型与 Robotaxi 规模化落地研究",
+              "rss": "https://waymo.com/blog/rss.xml",
+              "rss_title": "Waymo Blog"
             },
             {
               "name_en": "Wayve (GAIA World Model)",
@@ -835,9 +835,7 @@
           "name_zh": "AlphaFold 开源代码",
           "url": "https://github.com/google-deepmind/alphafold",
           "desc_en": "Official DeepMind AlphaFold repository",
-          "desc_zh": "DeepMind 官方 AlphaFold 代码仓库",
-          "rss": "https://github.com/google-deepmind/alphafold/releases.atom",
-          "rss_title": "AlphaFold Releases"
+          "desc_zh": "DeepMind 官方 AlphaFold 代码仓库"
         },
         {
           "name_en": "ESM (EvolutionaryScale / Meta)",
@@ -907,13 +905,20 @@
               "desc_zh": "最广泛使用的开源模型推理与微调库文档"
             },
             {
+              "name_en": "PyTorch",
+              "name_zh": "PyTorch",
+              "url": "https://pytorch.org/blog/",
+              "desc_en": "Core deep learning framework, compiler stack, and distributed AI engineering blog",
+              "desc_zh": "深度学习核心框架、编译优化与分布式训练/推理工程博客",
+              "rss": "https://pytorch.org/blog/feed.xml",
+              "rss_title": "PyTorch Blog"
+            },
+            {
               "name_en": "Ollama",
               "name_zh": "Ollama",
               "url": "https://ollama.com/",
               "desc_en": "Simple local runner for open-weights LLMs",
-              "desc_zh": "本机一键运行开源大模型的轻量工具",
-              "rss": "https://github.com/ollama/ollama/releases.atom",
-              "rss_title": "Ollama Releases"
+              "desc_zh": "本机一键运行开源大模型的轻量工具"
             },
             {
               "name_en": "GitHub",
@@ -940,9 +945,7 @@
               "name_zh": "LangGraph",
               "url": "https://github.com/langchain-ai/langgraph",
               "desc_en": "Stateful, controllable graph framework for agent workflows",
-              "desc_zh": "有状态、可控循环的 Agent 工作流编排框架",
-              "rss": "https://github.com/langchain-ai/langgraph/releases.atom",
-              "rss_title": "LangGraph Releases"
+              "desc_zh": "有状态、可控循环的 Agent 工作流编排框架"
             },
             {
               "name_en": "AutoGen",
@@ -1004,42 +1007,145 @@
       "id": "08",
       "name_en": "08 Compute, Chips & Infrastructure",
       "name_zh": "08 算力、芯片与基础设施",
-      "summary_en": "The physical and economic foundation of AI: silicon, hardware benchmarks, compute scaling, and supply chains.",
-      "summary_zh": "AI 的物理与经济底座：芯片、硬件基准、算力趋势与半导体供应链研究。",
-      "items": [
+      "summary_en": "The physical, serving, and economic foundation of AI: silicon, inference engines, KV cache systems, compute scaling, and supply chains.",
+      "summary_zh": "AI 的物理、推理系统与经济底座：芯片、推理引擎、KV Cache 架构、算力趋势与半导体供应链研究。",
+      "subfolders": [
         {
-          "name_en": "NVIDIA AI Hardware Benchmarks",
-          "name_zh": "NVIDIA AI 硬件基准",
-          "url": "https://developer.nvidia.com/ai-hardware-benchmarks",
-          "desc_en": "Official GPU training and inference performance benchmarks",
-          "desc_zh": "GPU 训练与推理性能官方基准数据",
-          "rss": "https://developer.nvidia.com/blog/feed/",
-          "rss_title": "NVIDIA Technical Blog"
+          "name_en": "Chips, Architectures & Supply Chain",
+          "name_zh": "芯片架构、HBM/封装与供应链",
+          "items": [
+            {
+              "name_en": "MLCommons (MLPerf)",
+              "name_zh": "MLCommons（MLPerf 基准）",
+              "url": "https://mlcommons.org/benchmarks/",
+              "desc_en": "Neutral industry-standard training and inference benchmarks across GPUs, TPUs, and ASICs",
+              "desc_zh": "横跨 GPU / TPU / ASIC 的行业中立 AI 训练与推理性能权威基准"
+            },
+            {
+              "name_en": "NVIDIA AI Hardware Benchmarks",
+              "name_zh": "NVIDIA AI 硬件基准",
+              "url": "https://developer.nvidia.com/ai-hardware-benchmarks",
+              "desc_en": "Official GPU training and inference performance benchmarks and CUDA architecture hub",
+              "desc_zh": "GPU 训练与推理性能官方基准数据与 CUDA 生态核心入口",
+              "rss": "https://developer.nvidia.com/blog/feed/",
+              "rss_title": "NVIDIA Technical Blog"
+            },
+            {
+              "name_en": "AMD Instinct & ROCm",
+              "name_zh": "AMD Instinct 与 ROCm",
+              "url": "https://www.amd.com/en/products/accelerators/instinct.html",
+              "desc_en": "Primary open-stack GPU alternative to CUDA for datacenter AI training and inference",
+              "desc_zh": "CUDA 之外最核心的数据中心通用 GPU 与开源 ROCm 软件栈替代路线"
+            },
+            {
+              "name_en": "Google Cloud TPU Architecture",
+              "name_zh": "Google Cloud TPU 架构",
+              "url": "https://docs.cloud.google.com/tpu/docs/system-architecture-tpu-vm",
+              "desc_en": "Flagship custom AI ASIC (systolic array + ICI interconnect) proven at frontier training scale",
+              "desc_zh": "脉动阵列 + ICI 高速互联的定制 AI ASIC 标杆，大规模前沿训练核心底座"
+            },
+            {
+              "name_en": "AWS Trainium",
+              "name_zh": "AWS Trainium",
+              "url": "https://aws.amazon.com/ai/machine-learning/trainium/",
+              "desc_en": "Hyperscaler custom AI ASIC optimized for cloud-scale training and inference TCO",
+              "desc_zh": "云厂商自研定制 ASIC 代表，主打大规模云端训练与推理性价比路线"
+            },
+            {
+              "name_en": "Cerebras",
+              "name_zh": "Cerebras（晶圆级芯片）",
+              "url": "https://www.cerebras.ai/",
+              "desc_en": "Wafer-scale engine (WSE) and on-chip SRAM architecture for ultra-low-latency AI inference",
+              "desc_zh": "晶圆级引擎（WSE）与片上 SRAM 异构架构代表，主打极致低延迟推理"
+            },
+            {
+              "name_en": "Huawei Ascend & CANN",
+              "name_zh": "华为昇腾 Ascend 与 CANN",
+              "url": "https://www.hiascend.com/",
+              "desc_en": "Flagship China domestic AI compute stack (Ascend NPU, CANN software, and supernode scale-up)",
+              "desc_zh": "中国国产 AI 算力核心路径：昇腾 NPU、CANN 软件栈与超节点规模扩展路线"
+            },
+            {
+              "name_en": "TSMC 3DFabric (CoWoS / Advanced Packaging)",
+              "name_zh": "台积电 TSMC 3DFabric（CoWoS 先进封装）",
+              "url": "https://3dfabric.tsmc.com/english/dedicatedFoundry/technology/cowos.htm",
+              "desc_en": "Physical bottleneck of frontier AI silicon: leading-edge logic, CoWoS 2.5D/3D packaging & HBM integration",
+              "desc_zh": "全球 AI 算力的核心物理咽喉：先进制程、CoWoS 2.5D/3D 先进封装与 HBM 集成技术"
+            },
+            {
+              "name_en": "SK hynix HBM",
+              "name_zh": "SK hynix HBM 高带宽内存",
+              "url": "https://product.skhynix.com/products/dram/hbm/hbm3e.go",
+              "desc_en": "High Bandwidth Memory (HBM) technology hub—the key memory-bandwidth driver for modern AI chips",
+              "desc_zh": "高带宽内存（HBM）技术与规格入口，大模型推理与训练显存带宽的核心命脉"
+            },
+            {
+              "name_en": "Epoch AI",
+              "name_zh": "Epoch AI",
+              "url": "https://epoch.ai/",
+              "desc_en": "Quantitative research on compute trends, training costs, and AI trajectories",
+              "desc_zh": "AI 算力规模、训练成本与趋势定量研究机构",
+              "rss": "https://epoch.ai/atom.xml",
+              "rss_title": "Epoch AI"
+            },
+            {
+              "name_en": "Epoch AI Chip Supply Chain Docs",
+              "name_zh": "Epoch AI 芯片供应链方法论",
+              "url": "https://epoch.ai/data/ai-chip-components-documentation/methodology",
+              "desc_en": "Methodology tracking semiconductor nodes, HBM, advanced packaging, and global AI chip supply",
+              "desc_zh": "追踪半导体先进制程、HBM、先进封装与全球 AI 芯片供应链的定量文档"
+            },
+            {
+              "name_en": "SemiAnalysis",
+              "name_zh": "SemiAnalysis",
+              "url": "https://semianalysis.com/",
+              "desc_en": "In-depth semiconductor, HBM/CoWoS, datacenter, and global AI cluster economics research",
+              "desc_zh": "半导体、HBM/先进封装、数据中心与全球 AI 集群（含中美算力）深度行业研究",
+              "rss": "https://newsletter.semianalysis.com/feed",
+              "rss_title": "SemiAnalysis"
+            }
+          ]
         },
         {
-          "name_en": "Epoch AI",
-          "name_zh": "Epoch AI",
-          "url": "https://epoch.ai/",
-          "desc_en": "Quantitative research on compute trends, training costs, and AI trajectories",
-          "desc_zh": "AI 算力规模、训练成本与趋势定量研究机构",
-          "rss": "https://epoch.ai/changelog.xml",
-          "rss_title": "Epoch AI Updates"
-        },
-        {
-          "name_en": "Epoch AI Chip Supply Chain Docs",
-          "name_zh": "Epoch AI 芯片供应链方法论",
-          "url": "https://epoch.ai/data/ai-chip-components-documentation/methodology",
-          "desc_en": "Methodology tracking semiconductor nodes, packaging, and AI chip supply",
-          "desc_zh": "AI 芯片制程、封装与供应链数据追踪文档"
-        },
-        {
-          "name_en": "SemiAnalysis",
-          "name_zh": "SemiAnalysis",
-          "url": "https://semianalysis.com/",
-          "desc_en": "In-depth semiconductor, datacenter, and AI cluster economics research",
-          "desc_zh": "半导体、数据中心与 AI 集群深度行业研究",
-          "rss": "https://newsletter.semianalysis.com/feed",
-          "rss_title": "SemiAnalysis"
+          "name_en": "Inference Engines & KV Cache Systems",
+          "name_zh": "推理引擎与 KV Cache 系统",
+          "items": [
+            {
+              "name_en": "vLLM",
+              "name_zh": "vLLM",
+              "url": "https://github.com/vllm-project/vllm",
+              "desc_en": "PagedAttention pioneer and industry-standard open-source LLM serving engine",
+              "desc_zh": "PagedAttention 开创者，工业界最通用的开源大模型推理引擎"
+            },
+            {
+              "name_en": "SGLang",
+              "name_zh": "SGLang",
+              "url": "https://github.com/sgl-project/sglang",
+              "desc_en": "High-throughput serving engine with RadixAttention prefix KV-cache reuse and PD disaggregation",
+              "desc_zh": "RadixAttention 前缀 KV Cache 复用、结构化生成与高吞吐 MoE/PD 分离推理引擎"
+            },
+            {
+              "name_en": "Mooncake (Kimi / kvcache-ai)",
+              "name_zh": "Mooncake（Kimi / kvcache-ai）",
+              "url": "https://github.com/kvcache-ai/Mooncake",
+              "desc_en": "KVCache-centric disaggregated prefill-decode (PD) architecture for large-scale LLM serving",
+              "desc_zh": "以 KVCache 为中心的 Prefill-Decode 分离大规模推理架构"
+            },
+            {
+              "name_en": "LMCache",
+              "name_zh": "LMCache",
+              "url": "https://github.com/LMCache/LMCache",
+              "desc_en": "Cross-node and tiered KV-cache sharing layer for long-context and multi-turn agents",
+              "desc_zh": "面向长上下文与多轮 Agent 的跨节点/分层 KV Cache 复用引擎"
+            },
+            {
+              "name_en": "llama.cpp",
+              "name_zh": "llama.cpp",
+              "url": "https://github.com/ggml-org/llama.cpp",
+              "desc_en": "Foundational C/C++ local and edge LLM inference engine powering local runners",
+              "desc_zh": "端侧与本地大模型推理核心 C/C++ 底层引擎（Ollama 等工具底层基座）"
+            }
+          ]
         }
       ],
       "radars": [
@@ -1084,9 +1190,7 @@
               "name_zh": "arXiv",
               "url": "https://arxiv.org/",
               "desc_en": "Primary preprint server for frontier AI research",
-              "desc_zh": "AI 领域最新预印本论文首发阵地",
-              "rss": "https://rss.arxiv.org/rss/cs.AI",
-              "rss_title": "arXiv cs.AI"
+              "desc_zh": "AI 领域最新预印本论文首发阵地"
             },
             {
               "name_en": "Hugging Face Daily Papers",
@@ -1112,6 +1216,33 @@
               "desc_zh": "伯克利人工智能实验室深度技术博客",
               "rss": "https://bair.berkeley.edu/blog/feed.xml",
               "rss_title": "BAIR Blog"
+            },
+            {
+              "name_en": "Anthropic Engineering",
+              "name_zh": "Anthropic Engineering 工程博客",
+              "url": "https://www.anthropic.com/engineering",
+              "desc_en": "First-hand engineering deep dives on agents, evals, and Claude production systems",
+              "desc_zh": "Anthropic 一线工程深度文，涵盖 Agent 架构、评测与生产系统实践",
+              "rss": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml",
+              "rss_title": "Anthropic Engineering (Community Mirror)"
+            },
+            {
+              "name_en": "Microsoft Research Blog",
+              "name_zh": "Microsoft Research 博客",
+              "url": "https://www.microsoft.com/en-us/research/blog/",
+              "desc_en": "Research breakthroughs across Phi models, AI for Science, and systems",
+              "desc_zh": "微软研究院官方博客，覆盖 Phi 模型、AI for Science 与底层系统研究",
+              "rss": "https://www.microsoft.com/en-us/research/feed/",
+              "rss_title": "Microsoft Research Blog"
+            },
+            {
+              "name_en": "Apple Machine Learning Research",
+              "name_zh": "Apple ML Research 博客",
+              "url": "https://machinelearning.apple.com/",
+              "desc_en": "Official research hub for on-device foundation models, MLX, and reasoning",
+              "desc_zh": "苹果机器学习研究官博，聚焦端侧基础模型、MLX 与高效推理研究",
+              "rss": "https://machinelearning.apple.com/rss.xml",
+              "rss_title": "Apple ML Research"
             }
           ]
         },
@@ -1267,17 +1398,15 @@
       "summary_zh": "高信噪比技术洞察、一线工程师博客，以及前沿 AI 安全评测与政策护栏。",
       "subfolders": [
         {
-          "name_en": "High-Signal Blogs & Community",
-          "name_zh": "行业洞察与高信噪比博客",
+          "name_en": "High-Signal Blogs, Reports & Community",
+          "name_zh": "行业洞察、研究报告与一线博客",
           "items": [
             {
               "name_en": "Hacker News",
               "name_zh": "Hacker News",
               "url": "https://news.ycombinator.com/",
               "desc_en": "Real-time pulse of builders, researchers, and startups",
-              "desc_zh": "硅谷开发者与创业者实时技术风向标",
-              "rss": "https://news.ycombinator.com/rss",
-              "rss_title": "Hacker News"
+              "desc_zh": "硅谷开发者与创业者实时技术风向标"
             },
             {
               "name_en": "Lil'Log (Lilian Weng)",
@@ -1298,6 +1427,24 @@
               "rss_title": "Ahead of AI"
             },
             {
+              "name_en": "Interconnects (Nathan Lambert)",
+              "name_zh": "Interconnects（Nathan Lambert）",
+              "url": "https://www.interconnects.ai/",
+              "desc_en": "Weekly deep dives on post-training, RLVR, and the open-model ecosystem",
+              "desc_zh": "后训练、RLVR 与开源模型格局周更深度专栏",
+              "rss": "https://www.interconnects.ai/feed",
+              "rss_title": "Interconnects (Nathan Lambert)"
+            },
+            {
+              "name_en": "Import AI (Jack Clark)",
+              "name_zh": "Import AI（Jack Clark）",
+              "url": "https://importai.substack.com/",
+              "desc_en": "Weekly curated synthesis of frontier papers, industry reports, and AI policy",
+              "desc_zh": "Anthropic 联创主理的全球重磅 AI 论文、报告与治理周刊",
+              "rss": "https://importai.substack.com/feed",
+              "rss_title": "Import AI (Jack Clark)"
+            },
+            {
               "name_en": "Simon Willison's Weblog",
               "name_zh": "Simon Willison's Weblog",
               "url": "https://simonwillison.net/",
@@ -1305,6 +1452,24 @@
               "desc_zh": "AI 工程实践、工具评测与一线动态追踪",
               "rss": "https://simonwillison.net/atom/everything/",
               "rss_title": "Simon Willison's Weblog"
+            },
+            {
+              "name_en": "Andrej Karpathy Blog",
+              "name_zh": "Andrej Karpathy 博客",
+              "url": "https://karpathy.github.io/",
+              "desc_en": "Rare, foundational technical essays on neural networks and LLM systems",
+              "desc_zh": "低频但篇篇经典的神经网络与大模型深度技术长文",
+              "rss": "https://karpathy.github.io/feed.xml",
+              "rss_title": "Andrej Karpathy Blog"
+            },
+            {
+              "name_en": "Chip Huyen Blog",
+              "name_zh": "Chip Huyen 博客",
+              "url": "https://huyenchip.com/",
+              "desc_en": "Authoritative deep dives on AI engineering, production systems, and evals",
+              "desc_zh": "AI 工程化、生产系统架构与评测经典深度博客",
+              "rss": "https://huyenchip.com/feed.xml",
+              "rss_title": "Chip Huyen Blog"
             }
           ]
         },

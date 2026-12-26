@@ -29,7 +29,7 @@
   <circle cx="62" cy="24.5" r="5.5" fill="#34D399"/>
   <text x="84" y="29" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="700" fill="#F8FAFC">ai-landscape-kit // architecture.map</text>
   <rect x="698" y="11" width="242" height="27" rx="13.5" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
-  <text x="819" y="29" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="700" fill="#7DD3FC">4 层架构 · 10 大类 · 111 入口</text>
+  <text x="819" y="29" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="700" fill="#7DD3FC">4 层架构 · 10 大类 · 132 入口</text>
 
   <!-- LAYER 03: Applications & Physical World (Sky Blue) -->
   <rect x="20" y="62" width="920" height="148" rx="12" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.8"/>
@@ -127,9 +127,9 @@
       <rect x="15" y="9" width="36" height="24" rx="6" fill="#059669"/>
       <text x="33" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="900" fill="#FFFFFF">07</text>
       <rect x="378" y="10" width="52" height="21" rx="10.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="404.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">10 条</text>
+      <text x="404.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">11 条</text>
       <text x="16" y="58" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="19" font-weight="800" fill="#0F172A">开源生态、数据与工程开发</text>
-      <text x="16" y="81" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">Hugging Face · 数据集 · 训练指南 · MCP 与框架</text>
+      <text x="16" y="81" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">Hugging Face · PyTorch · 数据集 · MCP 与框架</text>
     </g>
     <g transform="translate(486,524)" filter="url(#cardShadow)">
       <rect width="440" height="94" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
@@ -137,9 +137,9 @@
       <rect x="15" y="9" width="36" height="24" rx="6" fill="#059669"/>
       <text x="33" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="900" fill="#FFFFFF">08</text>
       <rect x="378" y="10" width="52" height="21" rx="10.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="404.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">4 条</text>
+      <text x="404.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">17 条</text>
       <text x="16" y="58" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="19" font-weight="800" fill="#0F172A">算力、芯片与基础设施</text>
-      <text x="16" y="81" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">NVIDIA 硬件基准 · Epoch AI 算力研究 · SemiAnalysis</text>
+      <text x="16" y="81" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">GPU/TPU/ASIC · 昇腾 · HBM/CoWoS · vLLM/SGLang</text>
     </g>
 
   <!-- Sculpted Upward Flow Band: Cross-Cutting -> Entire Stack -->
@@ -159,9 +159,9 @@
       <rect x="15" y="9" width="36" height="24" rx="6" fill="#B45309"/>
       <text x="33" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="900" fill="#FFFFFF">09</text>
       <rect x="378" y="10" width="52" height="21" rx="10.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="404.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">19 条</text>
+      <text x="404.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">22 条</text>
       <text x="16" y="58" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#0F172A">论文、里程碑与学习</text>
-      <text x="16" y="81" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">arXiv · HF Papers · 15 篇奠基名作（Transformer / RLVR）</text>
+      <text x="16" y="81" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">arXiv · 实验室官博 · 15 篇奠基名作（Transformer / RLVR）</text>
     </g>
     <g transform="translate(486,734)" filter="url(#cardShadow)">
       <rect width="440" height="92" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
@@ -169,8 +169,8 @@
       <rect x="15" y="9" width="36" height="24" rx="6" fill="#B45309"/>
       <text x="33" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="900" fill="#FFFFFF">10</text>
       <rect x="378" y="10" width="52" height="21" rx="10.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="404.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">6 条</text>
+      <text x="404.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">10 条</text>
       <text x="16" y="58" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="18" font-weight="800" fill="#0F172A">行业、安全与治理</text>
-      <text x="16" y="81" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">Hacker News · 一线技术博客 · METR 安全评测与政策</text>
+      <text x="16" y="81" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="500" fill="#334155">一线博客 · Interconnects · Import AI · METR 安全与政策</text>
     </g>
 </svg>

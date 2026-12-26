@@ -16,18 +16,18 @@
 
 > 精炼、高信噪比的 AI 领域全景起点：一份 catalog.json，同步生成中英文浏览器书签（bookmarks.html）、RSS 订阅源（feeds.opml）与双语全景地图。
 
-当前收录：**10 大类** · **111 个浏览器书签** · **19 个通用标准 RSS 源** · **44 位 X 一线人物** · **9 个 AI 细分领域 GitHub 追踪雷达**。
+当前收录：**10 大类** · **132 个浏览器书签** · **22 个通用标准 RSS 源** · **44 位 X 一线人物** · **9 个 AI 细分领域 GitHub 追踪雷达**。
 
 ## AI 全景架构图（Landscape Mapping）
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/9ad6273c-9e7f-4557-8f5c-6e1865ef283e" alt="AI 全景架构图" width="100%" />
+  <img src="https://github.com/user-attachments/assets/e851566a-bc9d-45ec-94cb-5b5aa6dd5991" alt="AI 全景架构图" width="100%" />
 </p>
 
 ## 为什么做这套信息系统？（三层分流架构）
 
 - **浏览器书签 = 静态地图与工具箱（按需查用）**：存放高频对话与办公产品、实时榜单、交互工具与 15 篇里程碑论文——需要用时随手点开，零推送打扰。
-- **RSS 订阅 = 深度慢变量流（官方博客 + 开源版本）**：追踪大厂实验室博客、深度研究机构与核心开源项目的 GitHub Releases（`feeds.opml`）——**不进邮箱、无算法推荐、所有阅读器 100% 免费通用**。
+- **RSS 订阅 = 深度慢变量流（官方博客 + 研究报告 + 顶级专栏）**：精选实验室官博、定量研究机构与一线技术专栏（`feeds.opml`）——**刻意剔除了高频小版本发版日志与每日刷屏的原始瀑布流（如 arXiv / HN）**，确保篇篇高信噪比、**不进邮箱、无算法推荐、所有阅读器 100% 免费通用**。
 - **X 公开列表 = 前沿快变量流（44 位一线人物）**：追踪 10 大赛道核心科学家与开发者的即时思考与一手进展。之所以单独拆成**公开 X List** 而非硬塞进通用 RSS，是因为 X 已关闭原生免费 RSS（在 RSS 软件里抓 X 通常受限或需付费会员），用 X 原生公开列表既**100% 免费、按时间倒序无推荐流噪音**，又能一键关注全部核心大脑。
 - **克制策展 + 单一数据源**：拒绝上千条大杂烩，细分深挖交给末尾的 GitHub `[雷达]` 仓库；全部内容只在 [`catalog.json`](./catalog.json) 维护，运行 `python build.py` 即可一键同步生成中英文文档、书签与 OPML。
 
@@ -38,9 +38,9 @@
    - 打开浏览器书签管理器（Windows 按 `Ctrl+Shift+O`，Mac 按 `Cmd+Option+B`）→ 点击右上角菜单「导入书签」→ 选中刚下载的 `.html` 文件。
    - **安全升级小贴士**：导入**绝不会影响你原有的其他书签**，但浏览器默认是“追加”而非覆盖。建议保持独立的 `AI` 文件夹；以后升级新版时，先删掉旧的 `AI` 文件夹再导入即可，零重复且同步增删。
 2. **一键下载并导入 RSS 订阅源（100% 免费、零邮箱污染）**：
-   - **通用标准版（所有阅读器免费通用）**：点击直接下载 [**`feeds.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds.opml)（官方博客 + 一线技术博客 + 核心开源项目 GitHub Releases，统一带 `AI / ` 前缀分组）。
+   - **通用标准版（所有阅读器免费通用）**：点击直接下载 [**`feeds.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds.opml)（官方博客 + 工程博客 + 研究报告 + 一线深度专栏，统一带 `AI / ` 前缀分组，无发版刷屏噪音）。
    - 在任意 RSS 阅读器（如 Folo / NetNewsWire / Inoreader / Feedly / Fluent Reader）中选择「导入 OPML」→ 选中 `feeds.opml`。
-   - **安全升级小贴士**：主流 RSS 阅读器重复导入时会自动按链接去重，不会打乱你原有的其他分组；若新版移除了个别旧源，手动取消订阅即可。
+   - **使用与升级小贴士**：主流阅读器重复导入时会自动按链接去重，不会打乱原有分组（若新版移除了旧源，手动取消订阅即可）。*注：`OpenAI News` 套有 Cloudflare 反爬，部分云端抓取型阅读器可能偶发 403（本地桌面客户端通常正常）；`Anthropic News / Engineering` 因官方暂无原生 RSS，采用开源社区稳定维护的 `Olshansk/rss-feeds` 镜像。*
 3. **一键追踪 44 位 AI 一线核心人物（X 动态）**：
    - **最推荐（完全免费）**：直接打开并关注我们维护的公开 X List：[**AI Landscape Core（44 位核心大脑）**](https://x.com/i/lists/2136756696055980509)——纯按时间倒序、无推荐流算法噪音、无需一个个手动点关注。
    - **可选（Folo 付费版 / 自建 RSSHub 用户）**：也可下载 [**`feeds-x-folo.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds-x-folo.opml) 批量导入阅读器 *（注：Folo 订阅 X 源需要 Basic 付费会员，免费用户直接使用上方公开 X List 即可）*。
@@ -61,7 +61,7 @@ _整个 AI 生态的智能源头。汇聚前沿基础模型实验室官网与一
 | 名称 | 定位 | RSS |
 | :--- | :--- | :---: |
 | [OpenAI](https://openai.com/) | GPT / 推理系列前沿基础模型实验室 | [RSS](https://openai.com/news/rss.xml) |
-| [Anthropic](https://www.anthropic.com/) | Claude 系列模型与 AI 安全、可解释性前沿实验室 | — |
+| [Anthropic](https://www.anthropic.com/) | Claude 系列模型与 AI 安全、可解释性前沿实验室 | [RSS](https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml) |
 | [Google DeepMind](https://deepmind.google/) | Gemini、AlphaFold 与 Genie 等前沿研究实验室 | [RSS](https://deepmind.google/blog/rss.xml) |
 | [Meta AI](https://ai.meta.com/) | Llama 开源系列与 JEPA 世界模型研究 | — |
 | [xAI](https://x.ai/) | Grok 系列模型与超大规模集群实验室 | — |
@@ -167,8 +167,8 @@ _面向人直接交互与替人干活的产品层：覆盖日常对话助理、�
 | :--- | :--- | :---: |
 | [Claude Code](https://www.anthropic.com/claude-code) | Anthropic 官方终端编码智能体 | — |
 | [OpenAI Codex](https://openai.com/codex/) | OpenAI 自主软件工程智能体 | — |
-| [OpenClaw](https://github.com/openclaw/openclaw) | 开源本地个人 Agent 网关，打通多聊天软件、本地执行与 ClawHub 技能生态 | [RSS](https://github.com/openclaw/openclaw/releases.atom) |
-| [Hermes Agent（Nous Research）](https://github.com/NousResearch/hermes-agent) | Nous Research 开源自进化 Agent 运行时，具备跨会话持久记忆与自主技能迭代 | [RSS](https://github.com/NousResearch/hermes-agent/releases.atom) |
+| [OpenClaw](https://github.com/openclaw/openclaw) | 开源本地个人 Agent 网关，打通多聊天软件、本地执行与 ClawHub 技能生态 | — |
+| [Hermes Agent（Nous Research）](https://github.com/NousResearch/hermes-agent) | Nous Research 开源自进化 Agent 运行时，具备跨会话持久记忆与自主技能迭代 | — |
 | [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | 极简轻量级 SWE 编码智能体开源实现 | — |
 
 **👤 值得关注的一线人物（X）**
@@ -226,7 +226,7 @@ _AI 走向物理世界的交汇主线：世界模型负责理解与预测物理�
 | 名称 | 定位 | RSS |
 | :--- | :--- | :---: |
 | [Tesla AI（FSD / Optimus）](https://www.tesla.com/AI) | 纯视觉端到端自动驾驶（FSD）神经网络、驾驶世界仿真与 Optimus 人形机器人 | — |
-| [Waymo Research](https://waymo.com/research/) | 多传感器融合、EMMA 自动驾驶多模态基础模型与 Robotaxi 规模化落地研究 | — |
+| [Waymo Research](https://waymo.com/research/) | 多传感器融合、EMMA 自动驾驶多模态基础模型与 Robotaxi 规模化落地研究 | [RSS](https://waymo.com/blog/rss.xml) |
 | [Wayve（GAIA 驾驶世界模型）](https://wayve.ai/gaia/) | 主打 Embodied AI 端到端自动驾驶与 GAIA 驾驶世界模型 | — |
 | [Figure AI](https://www.figure.ai/) | 通用人形机器人与视觉语言动作模型代表公司 | — |
 | [Boston Dynamics Atlas](https://bostondynamics.com/atlas/) | 高动态运动控制全电动人形机器人标杆 | — |
@@ -254,7 +254,7 @@ _AI 驱动生物、制药、材料、数学与基础科学发现的长期赛道�
 | :--- | :--- | :---: |
 | [AlphaFold 蛋白质结构数据库](https://alphafold.ebi.ac.uk/) | DeepMind 与 EMBL-EBI 联合维护的开源蛋白 3D 结构库 | — |
 | [AlphaFold Server（AF3）](https://alphafoldserver.com/) | 在线运行 AlphaFold 3 预测蛋白、DNA/RNA 与配体相互作用 | — |
-| [AlphaFold 开源代码](https://github.com/google-deepmind/alphafold) | DeepMind 官方 AlphaFold 代码仓库 | [RSS](https://github.com/google-deepmind/alphafold/releases.atom) |
+| [AlphaFold 开源代码](https://github.com/google-deepmind/alphafold) | DeepMind 官方 AlphaFold 代码仓库 | — |
 | [ESM 蛋白质语言模型](https://github.com/facebookresearch/esm) | Meta 开源的进化尺度蛋白质语言模型家族 | — |
 
 **👤 值得关注的一线人物（X）**
@@ -264,7 +264,7 @@ _AI 驱动生物、制药、材料、数学与基础科学发现的长期赛道�
 </details>
 
 <details>
-<summary><h3>07 开源生态、数据与工程开发（10 条）&nbsp;<kbd>🔽 点击展开 / 收起</kbd></h3></summary>
+<summary><h3>07 开源生态、数据与工程开发（11 条）&nbsp;<kbd>🔽 点击展开 / 收起</kbd></h3></summary>
 
 _贯穿全栈的开发者工程底座：开源模型枢纽、数据集、训练微调指南、协议与 Agent Harness 框架。_
 
@@ -276,7 +276,8 @@ _贯穿全栈的开发者工程底座：开源模型枢纽、数据集、训练�
 | [Hugging Face Datasets](https://huggingface.co/datasets) | 公开训练与评测数据集仓库 | — |
 | [Smol Training Playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook) | 从零训练与微调现代语言模型的实战指南 | — |
 | [Transformers 文档](https://huggingface.co/docs/transformers) | 最广泛使用的开源模型推理与微调库文档 | — |
-| [Ollama](https://ollama.com/) | 本机一键运行开源大模型的轻量工具 | [RSS](https://github.com/ollama/ollama/releases.atom) |
+| [PyTorch](https://pytorch.org/blog/) | 深度学习核心框架、编译优化与分布式训练/推理工程博客 | [RSS](https://pytorch.org/blog/feed.xml) |
+| [Ollama](https://ollama.com/) | 本机一键运行开源大模型的轻量工具 | — |
 | [GitHub](https://github.com/) | 开源 AI 代码与前沿项目发源地 | — |
 
 #### 协议、框架与 Harness
@@ -284,7 +285,7 @@ _贯穿全栈的开发者工程底座：开源模型枢纽、数据集、训练�
 | 名称 | 定位 | RSS |
 | :--- | :--- | :---: |
 | [Model Context Protocol（MCP）](https://modelcontextprotocol.io/) | 连接 AI 应用与外部工具/数据源的开放标准协议 | — |
-| [LangGraph](https://github.com/langchain-ai/langgraph) | 有状态、可控循环的 Agent 工作流编排框架 | [RSS](https://github.com/langchain-ai/langgraph/releases.atom) |
+| [LangGraph](https://github.com/langchain-ai/langgraph) | 有状态、可控循环的 Agent 工作流编排框架 | — |
 | [AutoGen](https://github.com/microsoft/autogen) | 微软多智能体协作框架 | — |
 | [CrewAI](https://github.com/crewAIInc/crewAI) | 面向角色分工的多智能体编排框架 | — |
 
@@ -298,16 +299,36 @@ _贯穿全栈的开发者工程底座：开源模型枢纽、数据集、训练�
 </details>
 
 <details>
-<summary><h3>08 算力、芯片与基础设施（4 条 · 1 个雷达）&nbsp;<kbd>🔽 点击展开 / 收起</kbd></h3></summary>
+<summary><h3>08 算力、芯片与基础设施（17 条 · 1 个雷达）&nbsp;<kbd>🔽 点击展开 / 收起</kbd></h3></summary>
 
-_AI 的物理与经济底座：芯片、硬件基准、算力趋势与半导体供应链研究。_
+_AI 的物理、推理系统与经济底座：芯片、推理引擎、KV Cache 架构、算力趋势与半导体供应链研究。_
+
+#### 芯片架构、HBM/封装与供应链
 
 | 名称 | 定位 | RSS |
 | :--- | :--- | :---: |
-| [NVIDIA AI 硬件基准](https://developer.nvidia.com/ai-hardware-benchmarks) | GPU 训练与推理性能官方基准数据 | [RSS](https://developer.nvidia.com/blog/feed/) |
-| [Epoch AI](https://epoch.ai/) | AI 算力规模、训练成本与趋势定量研究机构 | [RSS](https://epoch.ai/changelog.xml) |
-| [Epoch AI 芯片供应链方法论](https://epoch.ai/data/ai-chip-components-documentation/methodology) | AI 芯片制程、封装与供应链数据追踪文档 | — |
-| [SemiAnalysis](https://semianalysis.com/) | 半导体、数据中心与 AI 集群深度行业研究 | [RSS](https://newsletter.semianalysis.com/feed) |
+| [MLCommons（MLPerf 基准）](https://mlcommons.org/benchmarks/) | 横跨 GPU / TPU / ASIC 的行业中立 AI 训练与推理性能权威基准 | — |
+| [NVIDIA AI 硬件基准](https://developer.nvidia.com/ai-hardware-benchmarks) | GPU 训练与推理性能官方基准数据与 CUDA 生态核心入口 | [RSS](https://developer.nvidia.com/blog/feed/) |
+| [AMD Instinct 与 ROCm](https://www.amd.com/en/products/accelerators/instinct.html) | CUDA 之外最核心的数据中心通用 GPU 与开源 ROCm 软件栈替代路线 | — |
+| [Google Cloud TPU 架构](https://docs.cloud.google.com/tpu/docs/system-architecture-tpu-vm) | 脉动阵列 + ICI 高速互联的定制 AI ASIC 标杆，大规模前沿训练核心底座 | — |
+| [AWS Trainium](https://aws.amazon.com/ai/machine-learning/trainium/) | 云厂商自研定制 ASIC 代表，主打大规模云端训练与推理性价比路线 | — |
+| [Cerebras（晶圆级芯片）](https://www.cerebras.ai/) | 晶圆级引擎（WSE）与片上 SRAM 异构架构代表，主打极致低延迟推理 | — |
+| [华为昇腾 Ascend 与 CANN](https://www.hiascend.com/) | 中国国产 AI 算力核心路径：昇腾 NPU、CANN 软件栈与超节点规模扩展路线 | — |
+| [台积电 TSMC 3DFabric（CoWoS 先进封装）](https://3dfabric.tsmc.com/english/dedicatedFoundry/technology/cowos.htm) | 全球 AI 算力的核心物理咽喉：先进制程、CoWoS 2.5D/3D 先进封装与 HBM 集成技术 | — |
+| [SK hynix HBM 高带宽内存](https://product.skhynix.com/products/dram/hbm/hbm3e.go) | 高带宽内存（HBM）技术与规格入口，大模型推理与训练显存带宽的核心命脉 | — |
+| [Epoch AI](https://epoch.ai/) | AI 算力规模、训练成本与趋势定量研究机构 | [RSS](https://epoch.ai/atom.xml) |
+| [Epoch AI 芯片供应链方法论](https://epoch.ai/data/ai-chip-components-documentation/methodology) | 追踪半导体先进制程、HBM、先进封装与全球 AI 芯片供应链的定量文档 | — |
+| [SemiAnalysis](https://semianalysis.com/) | 半导体、HBM/先进封装、数据中心与全球 AI 集群（含中美算力）深度行业研究 | [RSS](https://newsletter.semianalysis.com/feed) |
+
+#### 推理引擎与 KV Cache 系统
+
+| 名称 | 定位 | RSS |
+| :--- | :--- | :---: |
+| [vLLM](https://github.com/vllm-project/vllm) | PagedAttention 开创者，工业界最通用的开源大模型推理引擎 | — |
+| [SGLang](https://github.com/sgl-project/sglang) | RadixAttention 前缀 KV Cache 复用、结构化生成与高吞吐 MoE/PD 分离推理引擎 | — |
+| [Mooncake（Kimi / kvcache-ai）](https://github.com/kvcache-ai/Mooncake) | 以 KVCache 为中心的 Prefill-Decode 分离大规模推理架构 | — |
+| [LMCache](https://github.com/LMCache/LMCache) | 面向长上下文与多轮 Agent 的跨节点/分层 KV Cache 复用引擎 | — |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | 端侧与本地大模型推理核心 C/C++ 底层引擎（Ollama 等工具底层基座） | — |
 
 **👤 值得关注的一线人物（X）**
 - **[Dylan Patel](https://x.com/dylan522p)** (`@dylan522p`): SemiAnalysis 创始人，芯片与算力首席分析师
@@ -319,7 +340,7 @@ _AI 的物理与经济底座：芯片、硬件基准、算力趋势与半导体�
 </details>
 
 <details>
-<summary><h3>09 论文、里程碑与学习（19 条）&nbsp;<kbd>🔽 点击展开 / 收起</kbd></h3></summary>
+<summary><h3>09 论文、里程碑与学习（22 条）&nbsp;<kbd>🔽 点击展开 / 收起</kbd></h3></summary>
 
 _思想与技术的源头：既包含日常追前沿的论文平台，也沉淀改变 AI 范式的里程碑经典论文。_
 
@@ -327,10 +348,13 @@ _思想与技术的源头：既包含日常追前沿的论文平台，也沉淀�
 
 | 名称 | 定位 | RSS |
 | :--- | :--- | :---: |
-| [arXiv](https://arxiv.org/) | AI 领域最新预印本论文首发阵地 | [RSS](https://rss.arxiv.org/rss/cs.AI) |
+| [arXiv](https://arxiv.org/) | AI 领域最新预印本论文首发阵地 | — |
 | [Hugging Face Daily Papers](https://huggingface.co/papers) | 社区筛选的每日热门 AI 论文与代码入口 | — |
 | [Google Research Blog](https://research.google/blog/) | Google 基础算法与系统研究官方博客 | [RSS](https://research.google/blog/rss/) |
 | [BAIR Blog（UC Berkeley）](https://bair.berkeley.edu/blog/) | 伯克利人工智能实验室深度技术博客 | [RSS](https://bair.berkeley.edu/blog/feed.xml) |
+| [Anthropic Engineering 工程博客](https://www.anthropic.com/engineering) | Anthropic 一线工程深度文，涵盖 Agent 架构、评测与生产系统实践 | [RSS](https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml) |
+| [Microsoft Research 博客](https://www.microsoft.com/en-us/research/blog/) | 微软研究院官方博客，覆盖 Phi 模型、AI for Science 与底层系统研究 | [RSS](https://www.microsoft.com/en-us/research/feed/) |
+| [Apple ML Research 博客](https://machinelearning.apple.com/) | 苹果机器学习研究官博，聚焦端侧基础模型、MLX 与高效推理研究 | [RSS](https://machinelearning.apple.com/rss.xml) |
 
 #### 里程碑与奠基论文
 
@@ -361,18 +385,22 @@ _思想与技术的源头：既包含日常追前沿的论文平台，也沉淀�
 </details>
 
 <details>
-<summary><h3>10 行业、安全与治理（6 条 · 3 个雷达）&nbsp;<kbd>🔽 点击展开 / 收起</kbd></h3></summary>
+<summary><h3>10 行业、安全与治理（10 条 · 3 个雷达）&nbsp;<kbd>🔽 点击展开 / 收起</kbd></h3></summary>
 
 _高信噪比技术洞察、一线工程师博客，以及前沿 AI 安全评测与政策护栏。_
 
-#### 行业洞察与高信噪比博客
+#### 行业洞察、研究报告与一线博客
 
 | 名称 | 定位 | RSS |
 | :--- | :--- | :---: |
-| [Hacker News](https://news.ycombinator.com/) | 硅谷开发者与创业者实时技术风向标 | [RSS](https://news.ycombinator.com/rss) |
+| [Hacker News](https://news.ycombinator.com/) | 硅谷开发者与创业者实时技术风向标 | — |
 | [Lil'Log（Lilian Weng）](https://lilianweng.github.io/) | 极具深度的大模型、Agent 与安全专题综述博客 | [RSS](https://lilianweng.github.io/index.xml) |
 | [Ahead of AI（Sebastian Raschka）](https://magazine.sebastianraschka.com/) | 大模型架构拆解与论文精读专栏 | [RSS](https://magazine.sebastianraschka.com/feed) |
+| [Interconnects（Nathan Lambert）](https://www.interconnects.ai/) | 后训练、RLVR 与开源模型格局周更深度专栏 | [RSS](https://www.interconnects.ai/feed) |
+| [Import AI（Jack Clark）](https://importai.substack.com/) | Anthropic 联创主理的全球重磅 AI 论文、报告与治理周刊 | [RSS](https://importai.substack.com/feed) |
 | [Simon Willison's Weblog](https://simonwillison.net/) | AI 工程实践、工具评测与一线动态追踪 | [RSS](https://simonwillison.net/atom/everything/) |
+| [Andrej Karpathy 博客](https://karpathy.github.io/) | 低频但篇篇经典的神经网络与大模型深度技术长文 | [RSS](https://karpathy.github.io/feed.xml) |
+| [Chip Huyen 博客](https://huyenchip.com/) | AI 工程化、生产系统架构与评测经典深度博客 | [RSS](https://huyenchip.com/feed.xml) |
 
 #### 安全、对齐与政策
 

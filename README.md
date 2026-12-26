@@ -16,18 +16,18 @@
 
 > A curated, high-signal starter kit for the AI landscape: one catalog.json generates browser bookmarks (bookmarks.html), RSS feeds (feeds.opml), and bilingual landscape docs.
 
-Currently curated: **10 categories** · **111 browser bookmarks** · **19 standard RSS feeds** · **44 AI key people on X** · **9 GitHub domain radars**.
+Currently curated: **10 categories** · **132 browser bookmarks** · **22 standard RSS feeds** · **44 AI key people on X** · **9 GitHub domain radars**.
 
 ## AI Landscape Map
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e7688d57-faa2-4753-bfa3-76226b40d159" alt="AI Landscape Architecture Map" width="100%" />
+  <img src="https://github.com/user-attachments/assets/1f892ffc-14f9-4710-b6e8-cc4f60dbf6a6" alt="AI Landscape Architecture Map" width="100%" />
 </p>
 
 ## Why This Kit? (3-Layer Information System)
 
 - **Bookmarks = Static Map & Toolbox (On-Demand)**: Stores AI assistants, live leaderboards, interactive tools, and 15 landmark papers—open whenever you need them, with zero notification noise.
-- **RSS = Slow, Deep Signals (Blogs & Releases)**: Tracks official lab blogs, research orgs, and core open-source GitHub Releases (`feeds.opml`)—**zero inbox clutter, no algorithms, 100% free in any RSS reader**.
+- **RSS = Slow, Deep Signals (Blogs & Research Reports)**: Tracks official lab & engineering blogs, quantitative research orgs, and top technical columns (`feeds.opml`)—**deliberately excluding noisy patch-release changelogs and daily firehoses (like raw arXiv/HN)** so every item is worth reading. **Zero inbox clutter, no algorithms, 100% free in any RSS reader**.
 - **X List = Fast, Frontline Signals (44 Key People)**: Tracks real-time breakthroughs and thoughts from 44 scientists and builders across all 10 domains. Kept separate as a **free public X List** because X discontinued native free RSS (scraping X in RSS apps typically requires paid plans or self-hosted proxies)—giving everyone a **free, chronological, algorithm-free** timeline in one click.
 - **Less Is More & Single Source of Truth**: Each category stays concise and primary-source first (deeper exploration goes to the community GitHub `[Radar]` repos). Everything lives in [`catalog.json`](./catalog.json); running `python build.py` regenerates all bilingual docs, bookmarks, and OPMLs.
 
@@ -38,9 +38,9 @@ Currently curated: **10 categories** · **111 browser bookmarks** · **19 standa
    - Open your browser's Bookmark Manager (`Ctrl+Shift+O` on Windows / `Cmd+Option+B` on Mac) -> **Import Bookmarks** -> choose the downloaded `.html` file.
    - **Safe Updates**: Importing never touches your other bookmarks, but browsers append rather than replace. Keep this kit in its own `AI` folder; when upgrading to a new version, delete the old `AI` folder first, then re-import to avoid duplicates.
 2. **One-Click Download & Import RSS Feeds (Zero Inbox Clutter)**:
-   - **Standard RSS (100% free, works in every reader)**: [**`feeds.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds.opml) — official lab blogs, top tech blogs & open-source GitHub Releases (grouped under `AI / ...`).
+   - **Standard RSS (100% free, works in every reader)**: [**`feeds.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds.opml) — curated high-signal official lab/engineering blogs, research reports & top technical columns (grouped under `AI / ...`, free of patch-release spam).
    - In any RSS reader (Folo, NetNewsWire, Inoreader, Feedly, FreshRSS), choose **Import OPML** -> select `feeds.opml`.
-   - **Safe Updates**: Most RSS readers automatically deduplicate by feed URL on re-import (and won't touch your other folders), though removed feeds need manual unsubscribing.
+   - **Notes & Safe Updates**: Most RSS readers deduplicate by URL on re-import (removed feeds need manual unsubscribing). *Note: `OpenAI News` sits behind Cloudflare WAF and may return 403 on some cloud-hosted readers (local/desktop readers usually work); `Anthropic News & Engineering` use the open-source `Olshansk/rss-feeds` mirror since Anthropic does not offer native RSS yet.*
 3. **Follow 44 Frontline AI Key People on X (100% Free, Zero Algorithm Noise)**:
    - **Recommended (Free for everyone)**: Open & follow our curated public X List [**AI Landscape Core (44 People)**](https://x.com/i/lists/2136756696055980509) — chronological timeline, no algorithmic For You noise, no need to follow accounts one by one.
    - **Optional (Folo Paid / Self-Hosted RSSHub)**: Download [**`feeds-x-folo.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds-x-folo.opml) *(note: subscribing to X routes in Folo requires a Basic paid plan or a self-hosted RSSHub instance)*.
@@ -61,7 +61,7 @@ _The primary source of frontier intelligence: major foundation model labs and th
 | Name | What It Is | RSS |
 | :--- | :--- | :---: |
 | [OpenAI](https://openai.com/) | Frontier lab behind the GPT and reasoning model families | [RSS](https://openai.com/news/rss.xml) |
-| [Anthropic](https://www.anthropic.com/) | Safety-focused frontier lab behind Claude and interpretability research | — |
+| [Anthropic](https://www.anthropic.com/) | Safety-focused frontier lab behind Claude and interpretability research | [RSS](https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml) |
 | [Google DeepMind](https://deepmind.google/) | Frontier lab behind Gemini, AlphaFold, and Genie world models | [RSS](https://deepmind.google/blog/rss.xml) |
 | [Meta AI](https://ai.meta.com/) | Open-weights Llama models and JEPA world model research | — |
 | [xAI](https://x.ai/) | Frontier lab building Grok models on hyperscale clusters | — |
@@ -167,8 +167,8 @@ _Human-facing AI products from conversational assistants to autonomous workplace
 | :--- | :--- | :---: |
 | [Claude Code](https://www.anthropic.com/claude-code) | Anthropic official agentic terminal coding tool | — |
 | [OpenAI Codex](https://openai.com/codex/) | OpenAI autonomous software engineering agent | — |
-| [OpenClaw](https://github.com/openclaw/openclaw) | Open-source local personal agent gateway connecting LLMs to messaging apps & shell | [RSS](https://github.com/openclaw/openclaw/releases.atom) |
-| [Hermes Agent (Nous Research)](https://github.com/NousResearch/hermes-agent) | MIT open-source self-improving agent runtime with persistent memory and autonomous skills | [RSS](https://github.com/NousResearch/hermes-agent/releases.atom) |
+| [OpenClaw](https://github.com/openclaw/openclaw) | Open-source local personal agent gateway connecting LLMs to messaging apps & shell | — |
+| [Hermes Agent (Nous Research)](https://github.com/NousResearch/hermes-agent) | MIT open-source self-improving agent runtime with persistent memory and autonomous skills | — |
 | [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | Minimalist open-source SWE coding agent reference implementation | — |
 
 **👤 Key People to Follow (X)**
@@ -226,7 +226,7 @@ _AI entering the physical world: world models for understanding physics (brain),
 | Name | What It Is | RSS |
 | :--- | :--- | :---: |
 | [Tesla AI (FSD / Optimus)](https://www.tesla.com/AI) | End-to-end vision neural networks for Full Self-Driving (FSD) and Optimus humanoids | — |
-| [Waymo Research](https://waymo.com/research/) | Multimodal autonomous driving foundation models (EMMA) and scaled Robotaxi research | — |
+| [Waymo Research](https://waymo.com/research/) | Multimodal autonomous driving foundation models (EMMA) and scaled Robotaxi research | [RSS](https://waymo.com/blog/rss.xml) |
 | [Wayve (GAIA World Model)](https://wayve.ai/gaia/) | Embodied AI for driving powered by the GAIA generative world model | — |
 | [Figure AI](https://www.figure.ai/) | General-purpose humanoid robotics and vision-language-action models | — |
 | [Boston Dynamics Atlas](https://bostondynamics.com/atlas/) | Benchmark all-electric humanoid platform for dynamic locomotion | — |
@@ -254,7 +254,7 @@ _AI accelerating biology, drug discovery, materials science, mathematics, and fu
 | :--- | :--- | :---: |
 | [AlphaFold Protein Structure DB](https://alphafold.ebi.ac.uk/) | Open 3D protein structure database by DeepMind & EMBL-EBI | — |
 | [AlphaFold Server (AF3)](https://alphafoldserver.com/) | Web interface for AlphaFold 3 biomolecular interaction predictions | — |
-| [AlphaFold Open Source](https://github.com/google-deepmind/alphafold) | Official DeepMind AlphaFold repository | [RSS](https://github.com/google-deepmind/alphafold/releases.atom) |
+| [AlphaFold Open Source](https://github.com/google-deepmind/alphafold) | Official DeepMind AlphaFold repository | — |
 | [ESM (EvolutionaryScale / Meta)](https://github.com/facebookresearch/esm) | Open evolutionary-scale protein language models | — |
 
 **👤 Key People to Follow (X)**
@@ -264,7 +264,7 @@ _AI accelerating biology, drug discovery, materials science, mathematics, and fu
 </details>
 
 <details>
-<summary><h3>07 Open Source, Data &amp; Dev Stack (10 entries) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></h3></summary>
+<summary><h3>07 Open Source, Data &amp; Dev Stack (11 entries) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></h3></summary>
 
 _Developer-facing engineering foundation spanning open model hubs, datasets, training playbooks, protocols, and agent harnesses._
 
@@ -276,7 +276,8 @@ _Developer-facing engineering foundation spanning open model hubs, datasets, tra
 | [Hugging Face Datasets](https://huggingface.co/datasets) | Open repository of training and evaluation datasets | — |
 | [Smol Training Playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook) | Practical guide to pre-training and post-training modern LLMs | — |
 | [Transformers Docs](https://huggingface.co/docs/transformers) | Core library documentation for open-source inference and fine-tuning | — |
-| [Ollama](https://ollama.com/) | Simple local runner for open-weights LLMs | [RSS](https://github.com/ollama/ollama/releases.atom) |
+| [PyTorch](https://pytorch.org/blog/) | Core deep learning framework, compiler stack, and distributed AI engineering blog | [RSS](https://pytorch.org/blog/feed.xml) |
+| [Ollama](https://ollama.com/) | Simple local runner for open-weights LLMs | — |
 | [GitHub](https://github.com/) | Home of open-source AI codebases and frontier releases | — |
 
 #### Protocols, Frameworks & Harnesses
@@ -284,7 +285,7 @@ _Developer-facing engineering foundation spanning open model hubs, datasets, tra
 | Name | What It Is | RSS |
 | :--- | :--- | :---: |
 | [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) | Open standard connecting AI models to external tools and data sources | — |
-| [LangGraph](https://github.com/langchain-ai/langgraph) | Stateful, controllable graph framework for agent workflows | [RSS](https://github.com/langchain-ai/langgraph/releases.atom) |
+| [LangGraph](https://github.com/langchain-ai/langgraph) | Stateful, controllable graph framework for agent workflows | — |
 | [AutoGen](https://github.com/microsoft/autogen) | Microsoft multi-agent orchestration framework | — |
 | [CrewAI](https://github.com/crewAIInc/crewAI) | Role-based multi-agent workflow framework | — |
 
@@ -298,16 +299,36 @@ _Developer-facing engineering foundation spanning open model hubs, datasets, tra
 </details>
 
 <details>
-<summary><h3>08 Compute, Chips &amp; Infrastructure (4 entries · 1 radar) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></h3></summary>
+<summary><h3>08 Compute, Chips &amp; Infrastructure (17 entries · 1 radar) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></h3></summary>
 
-_The physical and economic foundation of AI: silicon, hardware benchmarks, compute scaling, and supply chains._
+_The physical, serving, and economic foundation of AI: silicon, inference engines, KV cache systems, compute scaling, and supply chains._
+
+#### Chips, Architectures & Supply Chain
 
 | Name | What It Is | RSS |
 | :--- | :--- | :---: |
-| [NVIDIA AI Hardware Benchmarks](https://developer.nvidia.com/ai-hardware-benchmarks) | Official GPU training and inference performance benchmarks | [RSS](https://developer.nvidia.com/blog/feed/) |
-| [Epoch AI](https://epoch.ai/) | Quantitative research on compute trends, training costs, and AI trajectories | [RSS](https://epoch.ai/changelog.xml) |
-| [Epoch AI Chip Supply Chain Docs](https://epoch.ai/data/ai-chip-components-documentation/methodology) | Methodology tracking semiconductor nodes, packaging, and AI chip supply | — |
-| [SemiAnalysis](https://semianalysis.com/) | In-depth semiconductor, datacenter, and AI cluster economics research | [RSS](https://newsletter.semianalysis.com/feed) |
+| [MLCommons (MLPerf)](https://mlcommons.org/benchmarks/) | Neutral industry-standard training and inference benchmarks across GPUs, TPUs, and ASICs | — |
+| [NVIDIA AI Hardware Benchmarks](https://developer.nvidia.com/ai-hardware-benchmarks) | Official GPU training and inference performance benchmarks and CUDA architecture hub | [RSS](https://developer.nvidia.com/blog/feed/) |
+| [AMD Instinct & ROCm](https://www.amd.com/en/products/accelerators/instinct.html) | Primary open-stack GPU alternative to CUDA for datacenter AI training and inference | — |
+| [Google Cloud TPU Architecture](https://docs.cloud.google.com/tpu/docs/system-architecture-tpu-vm) | Flagship custom AI ASIC (systolic array + ICI interconnect) proven at frontier training scale | — |
+| [AWS Trainium](https://aws.amazon.com/ai/machine-learning/trainium/) | Hyperscaler custom AI ASIC optimized for cloud-scale training and inference TCO | — |
+| [Cerebras](https://www.cerebras.ai/) | Wafer-scale engine (WSE) and on-chip SRAM architecture for ultra-low-latency AI inference | — |
+| [Huawei Ascend & CANN](https://www.hiascend.com/) | Flagship China domestic AI compute stack (Ascend NPU, CANN software, and supernode scale-up) | — |
+| [TSMC 3DFabric (CoWoS / Advanced Packaging)](https://3dfabric.tsmc.com/english/dedicatedFoundry/technology/cowos.htm) | Physical bottleneck of frontier AI silicon: leading-edge logic, CoWoS 2.5D/3D packaging & HBM integration | — |
+| [SK hynix HBM](https://product.skhynix.com/products/dram/hbm/hbm3e.go) | High Bandwidth Memory (HBM) technology hub—the key memory-bandwidth driver for modern AI chips | — |
+| [Epoch AI](https://epoch.ai/) | Quantitative research on compute trends, training costs, and AI trajectories | [RSS](https://epoch.ai/atom.xml) |
+| [Epoch AI Chip Supply Chain Docs](https://epoch.ai/data/ai-chip-components-documentation/methodology) | Methodology tracking semiconductor nodes, HBM, advanced packaging, and global AI chip supply | — |
+| [SemiAnalysis](https://semianalysis.com/) | In-depth semiconductor, HBM/CoWoS, datacenter, and global AI cluster economics research | [RSS](https://newsletter.semianalysis.com/feed) |
+
+#### Inference Engines & KV Cache Systems
+
+| Name | What It Is | RSS |
+| :--- | :--- | :---: |
+| [vLLM](https://github.com/vllm-project/vllm) | PagedAttention pioneer and industry-standard open-source LLM serving engine | — |
+| [SGLang](https://github.com/sgl-project/sglang) | High-throughput serving engine with RadixAttention prefix KV-cache reuse and PD disaggregation | — |
+| [Mooncake (Kimi / kvcache-ai)](https://github.com/kvcache-ai/Mooncake) | KVCache-centric disaggregated prefill-decode (PD) architecture for large-scale LLM serving | — |
+| [LMCache](https://github.com/LMCache/LMCache) | Cross-node and tiered KV-cache sharing layer for long-context and multi-turn agents | — |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | Foundational C/C++ local and edge LLM inference engine powering local runners | — |
 
 **👤 Key People to Follow (X)**
 - **[Dylan Patel](https://x.com/dylan522p)** (`@dylan522p`): Founder & Chief Analyst, SemiAnalysis
@@ -319,7 +340,7 @@ _The physical and economic foundation of AI: silicon, hardware benchmarks, compu
 </details>
 
 <details>
-<summary><h3>09 Research &amp; Landmark Papers (19 entries) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></h3></summary>
+<summary><h3>09 Research &amp; Landmark Papers (22 entries) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></h3></summary>
 
 _Where breakthroughs originate: daily paper feeds alongside the paradigm-defining papers of modern AI._
 
@@ -327,10 +348,13 @@ _Where breakthroughs originate: daily paper feeds alongside the paradigm-definin
 
 | Name | What It Is | RSS |
 | :--- | :--- | :---: |
-| [arXiv](https://arxiv.org/) | Primary preprint server for frontier AI research | [RSS](https://rss.arxiv.org/rss/cs.AI) |
+| [arXiv](https://arxiv.org/) | Primary preprint server for frontier AI research | — |
 | [Hugging Face Daily Papers](https://huggingface.co/papers) | Community-curated daily trending AI papers with code links | — |
 | [Google Research Blog](https://research.google/blog/) | Official blog covering core algorithms and systems research | [RSS](https://research.google/blog/rss/) |
 | [BAIR Blog (UC Berkeley)](https://bair.berkeley.edu/blog/) | Deep technical articles from Berkeley AI Research | [RSS](https://bair.berkeley.edu/blog/feed.xml) |
+| [Anthropic Engineering](https://www.anthropic.com/engineering) | First-hand engineering deep dives on agents, evals, and Claude production systems | [RSS](https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml) |
+| [Microsoft Research Blog](https://www.microsoft.com/en-us/research/blog/) | Research breakthroughs across Phi models, AI for Science, and systems | [RSS](https://www.microsoft.com/en-us/research/feed/) |
+| [Apple Machine Learning Research](https://machinelearning.apple.com/) | Official research hub for on-device foundation models, MLX, and reasoning | [RSS](https://machinelearning.apple.com/rss.xml) |
 
 #### Landmark Papers (Chronological)
 
@@ -361,18 +385,22 @@ _Where breakthroughs originate: daily paper feeds alongside the paradigm-definin
 </details>
 
 <details>
-<summary><h3>10 Industry, Safety &amp; Governance (6 entries · 3 radars) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></h3></summary>
+<summary><h3>10 Industry, Safety &amp; Governance (10 entries · 3 radars) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></h3></summary>
 
 _High-signal technical blogs, builder communities, frontier safety evaluations, and AI policy._
 
-#### High-Signal Blogs & Community
+#### High-Signal Blogs, Reports & Community
 
 | Name | What It Is | RSS |
 | :--- | :--- | :---: |
-| [Hacker News](https://news.ycombinator.com/) | Real-time pulse of builders, researchers, and startups | [RSS](https://news.ycombinator.com/rss) |
+| [Hacker News](https://news.ycombinator.com/) | Real-time pulse of builders, researchers, and startups | — |
 | [Lil'Log (Lilian Weng)](https://lilianweng.github.io/) | In-depth technical syntheses on LLMs, agents, and AI safety | [RSS](https://lilianweng.github.io/index.xml) |
 | [Ahead of AI (Sebastian Raschka)](https://magazine.sebastianraschka.com/) | Clear architectural breakdowns and research deep dives | [RSS](https://magazine.sebastianraschka.com/feed) |
+| [Interconnects (Nathan Lambert)](https://www.interconnects.ai/) | Weekly deep dives on post-training, RLVR, and the open-model ecosystem | [RSS](https://www.interconnects.ai/feed) |
+| [Import AI (Jack Clark)](https://importai.substack.com/) | Weekly curated synthesis of frontier papers, industry reports, and AI policy | [RSS](https://importai.substack.com/feed) |
 | [Simon Willison's Weblog](https://simonwillison.net/) | Hands-on AI engineering notes, tool reviews, and field tracking | [RSS](https://simonwillison.net/atom/everything/) |
+| [Andrej Karpathy Blog](https://karpathy.github.io/) | Rare, foundational technical essays on neural networks and LLM systems | [RSS](https://karpathy.github.io/feed.xml) |
+| [Chip Huyen Blog](https://huyenchip.com/) | Authoritative deep dives on AI engineering, production systems, and evals | [RSS](https://huyenchip.com/feed.xml) |
 
 #### Safety, Alignment & Policy
 

@@ -29,7 +29,7 @@
   <circle cx="62" cy="24.5" r="5.5" fill="#34D399"/>
   <text x="84" y="29" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="14" font-weight="700" fill="#F8FAFC">ai-landscape-kit // architecture.map</text>
   <rect x="698" y="11" width="242" height="27" rx="13.5" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
-  <text x="819" y="29" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="700" fill="#7DD3FC">4 LAYERS · 10 CATEGORIES · 111 NODES</text>
+  <text x="819" y="29" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="700" fill="#7DD3FC">4 LAYERS · 10 CATEGORIES · 132 NODES</text>
 
   <!-- LAYER 03: Applications & Physical World (Sky Blue) -->
   <rect x="20" y="62" width="920" height="148" rx="12" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.8"/>
@@ -127,9 +127,9 @@
       <rect x="15" y="9" width="36" height="24" rx="6" fill="#059669"/>
       <text x="33" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="900" fill="#FFFFFF">07</text>
       <rect x="362" y="10" width="68" height="21" rx="10.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="396.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">10 nodes</text>
+      <text x="396.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">11 nodes</text>
       <text x="16" y="58" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="800" fill="#0F172A">Open Source, Data &amp; Dev Stack</text>
-      <text x="16" y="81" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="500" fill="#334155">Hugging Face · Datasets · Ollama · MCP · Harnesses</text>
+      <text x="16" y="81" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="500" fill="#334155">Hugging Face · PyTorch · Datasets · MCP · Harnesses</text>
     </g>
     <g transform="translate(486,524)" filter="url(#cardShadow)">
       <rect width="440" height="94" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
@@ -137,9 +137,9 @@
       <rect x="15" y="9" width="36" height="24" rx="6" fill="#059669"/>
       <text x="33" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="900" fill="#FFFFFF">08</text>
       <rect x="362" y="10" width="68" height="21" rx="10.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="396.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">4 nodes</text>
+      <text x="396.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">17 nodes</text>
       <text x="16" y="58" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="800" fill="#0F172A">Compute, Chips &amp; Infrastructure</text>
-      <text x="16" y="81" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="500" fill="#334155">NVIDIA Benchmarks · Epoch AI · SemiAnalysis</text>
+      <text x="16" y="81" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="500" fill="#334155">GPU · TPU · ASIC · HBM/CoWoS · vLLM · SGLang · KV Cache</text>
     </g>
 
   <!-- Sculpted Upward Flow Band: Cross-Cutting -> Entire Stack -->
@@ -159,9 +159,9 @@
       <rect x="15" y="9" width="36" height="24" rx="6" fill="#B45309"/>
       <text x="33" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="900" fill="#FFFFFF">09</text>
       <rect x="362" y="10" width="68" height="21" rx="10.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="396.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">19 nodes</text>
+      <text x="396.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">22 nodes</text>
       <text x="16" y="58" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="800" fill="#0F172A">Research &amp; Landmark Papers</text>
-      <text x="16" y="81" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="500" fill="#334155">arXiv · HF Papers · 15 Landmarks (Transformer, RLVR)</text>
+      <text x="16" y="81" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="500" fill="#334155">arXiv · Lab Blogs · 15 Landmarks (Transformer, RLVR)</text>
     </g>
     <g transform="translate(486,734)" filter="url(#cardShadow)">
       <rect width="440" height="92" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
@@ -169,8 +169,8 @@
       <rect x="15" y="9" width="36" height="24" rx="6" fill="#B45309"/>
       <text x="33" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="15" font-weight="900" fill="#FFFFFF">10</text>
       <rect x="362" y="10" width="68" height="21" rx="10.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/>
-      <text x="396.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">6 nodes</text>
+      <text x="396.0" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#334155">10 nodes</text>
       <text x="16" y="58" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="800" fill="#0F172A">Industry, Safety &amp; Governance</text>
-      <text x="16" y="81" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="500" fill="#334155">Hacker News · Top Tech Blogs · METR · AI Policy</text>
+      <text x="16" y="81" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="500" fill="#334155">Top Blogs · Interconnects · Import AI · METR · Policy</text>
     </g>
 </svg>
