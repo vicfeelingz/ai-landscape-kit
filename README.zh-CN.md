@@ -10,6 +10,9 @@
   <a href="https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/bookmarks.html"><img src="https://github.com/user-attachments/assets/41799ed9-37f7-450e-bc51-28c12e54a3ad" alt="Download English Bookmarks" height="38" /></a>&nbsp;
   <a href="https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds.opml"><img src="https://github.com/user-attachments/assets/48977211-5fbe-4943-8500-28596890201d" alt="直接下载 RSS OPML" height="38" /></a>
 </p>
+<p align="center">
+  🐦 <strong>免费一键追 44 位 AI 核心大脑（公开 X List · 纯时间线无算法噪音）：</strong> <a href="https://x.com/i/lists/2136756696055980509"><strong>打开 AI Landscape Core 列表 ➔</strong></a>
+</p>
 
 > 精炼、高信噪比的 AI 领域全景起点：一份 catalog.json，同步生成中英文浏览器书签（bookmarks.html）、RSS 订阅源（feeds.opml）与双语全景地图。
 
@@ -33,12 +36,14 @@
    - 点击直接下载到本地：[**`bookmarks.zh-CN.html`**（中文版）](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/bookmarks.zh-CN.html) 或 [**`bookmarks.html`**（英文版）](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/bookmarks.html)。
    - 打开浏览器书签管理器（Windows 按 `Ctrl+Shift+O`，Mac 按 `Cmd+Option+B`）→ 点击右上角菜单「导入书签」→ 选中刚下载的 `.html` 文件。
    - **安全升级小贴士**：导入**绝不会影响你原有的其他书签**，但浏览器默认是“追加”而非覆盖。建议保持独立的 `AI` 文件夹；以后升级新版时，先删掉旧的 `AI` 文件夹再导入即可，零重复且同步增删。
-2. **一键下载并导入 RSS 订阅源（零邮箱污染、无算法推荐）**：
-   - **通用标准版（所有阅读器 100% 通用）**：点击直接下载 [**`feeds.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds.opml)（官方博客 + 一线技术博客 + 核心开源项目 GitHub Releases，统一带 `AI / ` 前缀分组）。
-   - **Folo / RSSHub 专属扩展包（可选 · 一线人物 X 动态）**：点击直接下载 [**`feeds-x-folo.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds-x-folo.opml)，在 Folo 中一键批量追 44 位一线核心人物的 X 动态，不碰你的 X 账号、0 封号风险。
-   - 在任意 RSS 阅读器（如 Folo / NetNewsWire / Inoreader / Feedly）中选择「导入 OPML」→ 选中下载的 `.opml` 文件。
+2. **一键下载并导入 RSS 订阅源（100% 免费、零邮箱污染）**：
+   - **通用标准版（所有阅读器免费通用）**：点击直接下载 [**`feeds.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds.opml)（官方博客 + 一线技术博客 + 核心开源项目 GitHub Releases，统一带 `AI / ` 前缀分组）。
+   - 在任意 RSS 阅读器（如 Folo / NetNewsWire / Inoreader / Feedly / Fluent Reader）中选择「导入 OPML」→ 选中 `feeds.opml`。
    - **安全升级小贴士**：主流 RSS 阅读器重复导入时会自动按链接去重，不会打乱你原有的其他分组；若新版移除了个别旧源，手动取消订阅即可。
-3. **本地维护与二次定制（可选，面向开发者）**：
+3. **一键追踪 44 位 AI 一线核心人物（X 动态）**：
+   - **最推荐（完全免费）**：直接打开并关注我们维护的公开 X List：[**AI Landscape Core（44 位核心大脑）**](https://x.com/i/lists/2136756696055980509)——纯按时间倒序、无推荐流算法噪音、无需一个个手动点关注。
+   - **可选（Folo 付费版 / 自建 RSSHub 用户）**：也可下载 [**`feeds-x-folo.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds-x-folo.opml) 批量导入阅读器 *（注：Folo 订阅 X 源需要 Basic 付费会员，免费用户直接使用上方公开 X List 即可）*。
+4. **本地维护与二次定制（可选，面向开发者）**：
    - 编辑 [`catalog.json`](./catalog.json)，运行 `python build.py` 即可一键重新生成全部文件。
 
 ---
