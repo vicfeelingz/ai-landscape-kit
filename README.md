@@ -24,11 +24,12 @@ Currently curated: **10 categories** · **111 browser bookmarks** · **19 standa
   <img src="https://github.com/user-attachments/assets/e7688d57-faa2-4753-bfa3-76226b40d159" alt="AI Landscape Architecture Map" width="100%" />
 </p>
 
-## Why This Kit?
+## Why This Kit? (3-Layer Information System)
 
-- **Bookmarks (Static Map) != RSS (Live Stream)**: Bookmarks are for opening tools, live leaderboards, and landmark papers on demand; RSS is for tracking official lab blogs and research orgs without email overload or algorithmic feeds.
-- **Less Is More**: Instead of an ever-growing list of 1,000+ links, each category stays tight and primary-source first. Deeper exploration is delegated to maintained community `[Radar]` Awesome Lists at the bottom of each section.
-- **Single Source of Truth**: Edit [`catalog.json`](./catalog.json) once and run `python build.py` (zero dependencies) to regenerate both English & Chinese READMEs, browser bookmark files, and `feeds.opml`.
+- **Bookmarks = Static Map & Toolbox (On-Demand)**: Stores AI assistants, live leaderboards, interactive tools, and 15 landmark papers—open whenever you need them, with zero notification noise.
+- **RSS = Slow, Deep Signals (Blogs & Releases)**: Tracks official lab blogs, research orgs, and core open-source GitHub Releases (`feeds.opml`)—**zero inbox clutter, no algorithms, 100% free in any RSS reader**.
+- **X List = Fast, Frontline Signals (44 Key People)**: Tracks real-time breakthroughs and thoughts from 44 scientists and builders across all 10 domains. Kept separate as a **free public X List** because X discontinued native free RSS (scraping X in RSS apps typically requires paid plans or self-hosted proxies)—giving everyone a **free, chronological, algorithm-free** timeline in one click.
+- **Less Is More & Single Source of Truth**: Each category stays concise and primary-source first (deeper exploration goes to the community GitHub `[Radar]` repos). Everything lives in [`catalog.json`](./catalog.json); running `python build.py` regenerates all bilingual docs, bookmarks, and OPMLs.
 
 ## 5-Minute Quickstart (Beginner-Friendly)
 
