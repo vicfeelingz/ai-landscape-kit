@@ -13,7 +13,7 @@
 
 > 精炼、高信噪比的 AI 领域全景起点：一份 catalog.json，同步生成中英文浏览器书签（bookmarks.html）、RSS 订阅源（feeds.opml）与双语全景地图。
 
-当前收录：**10 大类** · **111 个精选一手入口** · **19 个通用标准 RSS 源** · **24 位一线人物（X）** · **9 个社区领域雷达**。
+当前收录：**10 大类** · **111 个精选一手入口** · **19 个通用标准 RSS 源** · **44 位一线人物（X）** · **9 个社区领域雷达**。
 
 ## AI 全景架构图（Landscape Mapping）
 
@@ -35,7 +35,7 @@
    - **安全升级小贴士**：导入**绝不会影响你原有的其他书签**，但浏览器默认是“追加”而非覆盖。建议保持独立的 `AI` 文件夹；以后升级新版时，先删掉旧的 `AI` 文件夹再导入即可，零重复且同步增删。
 2. **一键下载并导入 RSS 订阅源（零邮箱污染、无算法推荐）**：
    - **通用标准版（所有阅读器 100% 通用）**：点击直接下载 [**`feeds.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds.opml)（官方博客 + 一线技术博客 + 核心开源项目 GitHub Releases，统一带 `AI / ` 前缀分组）。
-   - **Folo / RSSHub 专属扩展包（可选 · 一线人物 X 动态）**：点击直接下载 [**`feeds-x-folo.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds-x-folo.opml)，在 Folo 中一键批量追 24 位一线核心人物的 X 动态，不碰你的 X 账号、0 封号风险。
+   - **Folo / RSSHub 专属扩展包（可选 · 一线人物 X 动态）**：点击直接下载 [**`feeds-x-folo.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds-x-folo.opml)，在 Folo 中一键批量追 44 位一线核心人物的 X 动态，不碰你的 X 账号、0 封号风险。
    - 在任意 RSS 阅读器（如 Folo / NetNewsWire / Inoreader / Feedly）中选择「导入 OPML」→ 选中下载的 `.opml` 文件。
    - **安全升级小贴士**：主流 RSS 阅读器重复导入时会自动按链接去重，不会打乱你原有的其他分组；若新版移除了个别旧源，手动取消订阅即可。
 3. **本地维护与二次定制（可选，面向开发者）**：
@@ -79,6 +79,10 @@ _整个 AI 生态的智能源头。汇聚前沿基础模型实验室官网与一
 - **[Noam Brown](https://x.com/polynoamial)** (`@polynoamial`): OpenAI 推理与测试时扩展核心研究者
 - **[Amanda Askell](https://x.com/AmandaAskell)** (`@AmandaAskell`): Anthropic Claude 对齐与人格核心负责人
 - **[林俊旸（Junyang Lin）](https://x.com/JustinLin610)** (`@JustinLin610`): 阿里 Qwen 核心技术负责人
+- **[Mark Chen](https://x.com/markchen90)** (`@markchen90`): OpenAI 首席研究官（CRO）
+- **[Jakub Pachocki](https://x.com/merettm)** (`@merettm`): OpenAI 首席科学家（GPT-4 与推理核心大脑）
+- **[唐杰（Jie Tang）](https://x.com/jietang)** (`@jietang`): 清华大学教授、智谱 Z.ai（GLM）创始人
+- **[Alexandr Wang](https://x.com/alexandr_wang)** (`@alexandr_wang`): Meta 首席 AI 官（Superintelligence Labs）、Scale AI 创始人
 
 **延伸领域雷达（社区持续维护）**
 - **[Awesome-LLM（Hannibal046）](https://github.com/Hannibal046/Awesome-LLM)**: 社区维护的大模型论文、开源权重与工具总索引
@@ -112,6 +116,8 @@ _衡量智能的“尺子”以及防止刷榜失真的判分方法论。不按�
 
 **👤 值得关注的一线人物（X）**
 - **[Nathan Lambert](https://x.com/natolambert)** (`@natolambert`): 后训练、RLVR 与开源评测专家（Interconnects）
+- **[François Chollet](https://x.com/fchollet)** (`@fchollet`): ARC-AGI 与 Keras 创始人，反刷榜真推理评测旗帜
+- **[Anastasios Angelopoulos](https://x.com/ml_angelopoulos)** (`@ml_angelopoulos`): Arena（原 LMArena）联合创始人兼 CEO
 
 **延伸领域雷达（社区持续维护）**
 - **[AI Agent Benchmark Compendium（philschmid）](https://github.com/philschmid/ai-agent-benchmark-compendium)**: 50+ 现代 AI Agent 评测基准速查手册
@@ -163,6 +169,8 @@ _面向人直接交互与替人干活的产品层：覆盖日常对话助理、�
 - **[Boris Cherny](https://x.com/bcherny)** (`@bcherny`): Anthropic Claude Code 创建者
 - **[Harrison Chase](https://x.com/hwchase17)** (`@hwchase17`): LangChain / LangGraph 联合创始人
 - **[Nous Research](https://x.com/NousResearch)** (`@NousResearch`): Hermes Agent 背后的开源研究团队
+- **[Tibo](https://x.com/thsottiaux)** (`@thsottiaux`): OpenAI Codex 与 ChatGPT 核心负责人
+- **[Varun Mohan](https://x.com/_mohansolo)** (`@_mohansolo`): Google DeepMind Antigravity 负责人
 
 **延伸领域雷达（社区持续维护）**
 - **[Awesome Agents（t-ai-labs）](https://github.com/t-ai-labs/awesome-agents)**: 开源智能体、终端代理与自动化框架目录
@@ -187,6 +195,7 @@ _覆盖图像、视频、语音、音乐以及未来全模态实时交互创作�
 
 **👤 值得关注的一线人物（X）**
 - **[Cristóbal Valenzuela](https://x.com/c_valenzuelab)** (`@c_valenzuelab`): Runway 联合创始人兼 CEO
+- **[Robin Rombach](https://x.com/robrombach)** (`@robrombach`): Black Forest Labs（FLUX）联合创始人、Stable Diffusion 核心作者
 
 </details>
 
@@ -222,6 +231,8 @@ _AI 走向物理世界的交汇主线：世界模型负责理解与预测物理�
 - **[Yann LeCun（杨立昆）](https://x.com/ylecun)** (`@ylecun`): 图灵奖得主，JEPA 世界模型路线领军人物
 - **[李飞飞（Fei-Fei Li）](https://x.com/drfeifei)** (`@drfeifei`): World Labs 创始人，空间智能领军人物
 - **[Jim Fan（范麟熙）](https://x.com/DrJimFan)** (`@DrJimFan`): NVIDIA 具身智能与物理 AI 负责人
+- **[Sergey Levine](https://x.com/svlevine)** (`@svlevine`): UC Berkeley 教授、Physical Intelligence（π0）联合创始人，机器人学习领军者
+- **[Alex Kendall](https://x.com/alexgkendall)** (`@alexgkendall`): Wayve 联合创始人兼 CEO（端到端自动驾驶与 GAIA 驾驶世界模型）
 
 **延伸领域雷达（社区持续维护）**
 - **[Awesome-World-Models（NeuraLiying）](https://github.com/NeuraLiying/Awesome-World-Models)**: 持续追踪 340+ 篇世界模型与物理仿真论文
@@ -242,6 +253,7 @@ _AI 驱动生物、制药、材料、数学与基础科学发现的长期赛道�
 
 **👤 值得关注的一线人物（X）**
 - **[Google DeepMind](https://x.com/GoogleDeepMind)** (`@GoogleDeepMind`): AlphaFold 与 AI for Science 一手发布官号
+- **[Alex Rives](https://x.com/alexrives)** (`@alexrives`): EvolutionaryScale 创始人、ESM 蛋白质语言模型作者
 
 </details>
 
@@ -274,6 +286,8 @@ _贯穿全栈的开发者工程底座：开源模型枢纽、数据集、训练�
 - **[Andrej Karpathy](https://x.com/karpathy)** (`@karpathy`): 顶尖 AI 研究者与布道者，前 OpenAI / Tesla AI 总监
 - **[Clem Delangue](https://x.com/ClementDelangue)** (`@ClementDelangue`): Hugging Face 联合创始人兼 CEO
 - **[Simon Willison](https://x.com/simonw)** (`@simonw`): 一线 AI 工程实践与工具深度评测博主
+- **[Leandro von Werra](https://x.com/lvwerra)** (`@lvwerra`): Hugging Face 研究负责人（Smol Training Playbook 幕后核心）
+- **[Tri Dao](https://x.com/tri_dao)** (`@tri_dao`): FlashAttention 发明者、Mamba 架构共同作者
 
 </details>
 
@@ -291,6 +305,7 @@ _AI 的物理与经济底座：芯片、硬件基准、算力趋势与半导体�
 
 **👤 值得关注的一线人物（X）**
 - **[Dylan Patel](https://x.com/dylan522p)** (`@dylan522p`): SemiAnalysis 创始人，芯片与算力首席分析师
+- **[Horace He](https://x.com/cHHillee)** (`@cHHillee`): GPU 算力与底层系统专家（前 PyTorch 核心 / Thinking Machines）
 
 **延伸领域雷达（社区持续维护）**
 - **[Awesome AI Infrastructure（awelist）](https://github.com/awelist/awesome-ai-infrastructure)**: 分布式训练、推理引擎与 MLOps 基础设施索引
@@ -334,6 +349,8 @@ _思想与技术的源头：既包含日常追前沿的论文平台，也沉淀�
 **👤 值得关注的一线人物（X）**
 - **[Sebastian Raschka](https://x.com/rasbt)** (`@rasbt`): 大模型架构拆解与论文精读专栏作者
 - **[AK（HF Daily Papers）](https://x.com/_akhaliq)** (`@_akhaliq`): 每日最热 AI 论文一线搬运与筛选者
+- **[Chris Olah](https://x.com/ch402)** (`@ch402`): Anthropic 机制可解释性开山鼻祖
+- **[吴恩达（Andrew Ng）](https://x.com/AndrewYNg)** (`@AndrewYNg`): DeepLearning.AI 创始人，AI 教育与 Agentic 工作流长期观察者
 
 </details>
 
@@ -362,6 +379,9 @@ _高信噪比技术洞察、一线工程师博客，以及前沿 AI 安全评测
 - **[Ethan Mollick](https://x.com/emollick)** (`@emollick`): 沃顿商学院教授，AI 真实应用与影响观察家
 - **[Jack Clark](https://x.com/jackclarkSF)** (`@jackclarkSF`): Anthropic 联合创始人，Import AI 周刊作者
 - **[Lilian Weng（翁荔）](https://x.com/lilianweng)** (`@lilianweng`): 知名技术综述博客 Lil-Log 作者
+- **[Geoffrey Hinton](https://x.com/geoffreyhinton)** (`@geoffreyhinton`): 深度学习教父（图灵奖 & 诺贝尔物理学奖得主），AI 风险重要发声者
+- **[Sam McCandlish](https://x.com/Sam_McCandlish)** (`@Sam_McCandlish`): Anthropic 联合创始人兼首席缩放安全官，Scaling Laws 共同作者
+- **[Daniel Kokotajlo](https://x.com/DKokotajlo)** (`@DKokotajlo`): 前 OpenAI 治理研究员，AI 长期趋势与安全推演代表人物
 
 **延伸领域雷达（社区持续维护）**
 - **[Awesome AI Market Maps（joylarkin）](https://github.com/joylarkin/Awesome-AI-Market-Maps)**: 全球 VC 与研究机构的 AI 产业图谱合集
