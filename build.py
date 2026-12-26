@@ -561,10 +561,10 @@ def build_readme_md(catalog: dict, lang: str) -> str:
         )
         stats = (
             f"Currently curated: **{len(catalog['categories'])} categories** · "
-            f"**{total_bookmarks} primary entries** · "
+            f"**{total_bookmarks} browser bookmarks** · "
             f"**{total_feeds} standard RSS feeds** · "
-            f"**{total_people} key people on X** · "
-            f"**{total_radars} community radars**."
+            f"**{total_people} AI key people on X** · "
+            f"**{total_radars} GitHub domain radars**."
         )
         intro = [
             "## AI Landscape Map",
@@ -634,10 +634,10 @@ def build_readme_md(catalog: dict, lang: str) -> str:
         )
         stats = (
             f"当前收录：**{len(catalog['categories'])} 大类** · "
-            f"**{total_bookmarks} 个精选一手入口** · "
+            f"**{total_bookmarks} 个浏览器书签** · "
             f"**{total_feeds} 个通用标准 RSS 源** · "
-            f"**{total_people} 位一线人物（X）** · "
-            f"**{total_radars} 个社区领域雷达**。"
+            f"**{total_people} 位 X 一线人物** · "
+            f"**{total_radars} 个 AI 细分领域 GitHub 追踪雷达**。"
         )
         intro = [
             "## AI 全景架构图（Landscape Mapping）",
