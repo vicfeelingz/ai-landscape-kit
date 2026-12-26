@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>AI Landscape Radar - Lite Observer RSS Feeds</title>
+  </head>
+  <body>
+    <outline text="AI Lite / 01 Foundation Models &amp; Labs" title="AI Lite / 01 Foundation Models &amp; Labs">
+      <outline type="rss" text="OpenAI News" title="OpenAI News" xmlUrl="https://openai.com/news/rss.xml" htmlUrl="https://openai.com/" />
+      <outline type="rss" text="Anthropic News (Community Mirror)" title="Anthropic News (Community Mirror)" xmlUrl="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml" htmlUrl="https://www.anthropic.com/" />
+      <outline type="rss" text="Google DeepMind Blog" title="Google DeepMind Blog" xmlUrl="https://deepmind.google/blog/rss.xml" htmlUrl="https://deepmind.google/" />
+    </outline>
+    <outline text="AI Lite / 05 World Models &amp; Embodied AI" title="AI Lite / 05 World Models &amp; Embodied AI">
+      <outline type="rss" text="Waymo Blog" title="Waymo Blog" xmlUrl="https://waymo.com/blog/rss.xml" htmlUrl="https://waymo.com/research/" />
+    </outline>
+    <outline text="AI Lite / 07 Open Source, Data &amp; Dev Stack" title="AI Lite / 07 Open Source, Data &amp; Dev Stack">
+      <outline type="rss" text="Hugging Face Blog" title="Hugging Face Blog" xmlUrl="https://huggingface.co/blog/feed.xml" htmlUrl="https://huggingface.co/" />
+    </outline>
+    <outline text="AI Lite / 08 Compute, Chips &amp; Infrastructure" title="AI Lite / 08 Compute, Chips &amp; Infrastructure">
+      <outline type="rss" text="NVIDIA Technical Blog" title="NVIDIA Technical Blog" xmlUrl="https://developer.nvidia.com/blog/feed/" htmlUrl="https://developer.nvidia.com/ai-hardware-benchmarks" />
+      <outline type="rss" text="Epoch AI" title="Epoch AI" xmlUrl="https://epoch.ai/atom.xml" htmlUrl="https://epoch.ai/" />
+      <outline type="rss" text="SemiAnalysis" title="SemiAnalysis" xmlUrl="https://newsletter.semianalysis.com/feed" htmlUrl="https://semianalysis.com/" />
+    </outline>
+    <outline text="AI Lite / 09 Research &amp; Landmark Papers" title="AI Lite / 09 Research &amp; Landmark Papers">
+      <outline type="rss" text="BAIR Blog" title="BAIR Blog" xmlUrl="https://bair.berkeley.edu/blog/feed.xml" htmlUrl="https://bair.berkeley.edu/blog/" />
+      <outline type="rss" text="Anthropic Engineering (Community Mirror)" title="Anthropic Engineering (Community Mirror)" xmlUrl="https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml" htmlUrl="https://www.anthropic.com/engineering" />
+    </outline>
+    <outline text="AI Lite / 10 Industry, Safety &amp; Governance" title="AI Lite / 10 Industry, Safety &amp; Governance">
+      <outline type="rss" text="Lil'Log (Lilian Weng)" title="Lil'Log (Lilian Weng)" xmlUrl="https://lilianweng.github.io/index.xml" htmlUrl="https://lilianweng.github.io/" />
+      <outline type="rss" text="Ahead of AI" title="Ahead of AI" xmlUrl="https://magazine.sebastianraschka.com/feed" htmlUrl="https://magazine.sebastianraschka.com/" />
+      <outline type="rss" text="Interconnects (Nathan Lambert)" title="Interconnects (Nathan Lambert)" xmlUrl="https://www.interconnects.ai/feed" htmlUrl="https://www.interconnects.ai/" />
+      <outline type="rss" text="Import AI (Jack Clark)" title="Import AI (Jack Clark)" xmlUrl="https://importai.substack.com/feed" htmlUrl="https://importai.substack.com/" />
+      <outline type="rss" text="Andrej Karpathy Blog" title="Andrej Karpathy Blog" xmlUrl="https://karpathy.github.io/feed.xml" htmlUrl="https://karpathy.github.io/" />
+      <outline type="rss" text="METR Blog" title="METR Blog" xmlUrl="https://metr.org/blog/rss.xml" htmlUrl="https://metr.org/" />
+      <outline type="rss" text="CSET Georgetown" title="CSET Georgetown" xmlUrl="https://cset.georgetown.edu/feed/" htmlUrl="https://cset.georgetown.edu/" />
+    </outline>
+  </body>
+</opml>

@@ -5,25 +5,9 @@
       <stop offset="100%" stop-color="#E11D48"/>
     </linearGradient>
   </defs>
-  <style>
-    @keyframes nudge {
-      0%, 100% { transform: translateX(0px); }
-      50% { transform: translateX(9px); }
-    }
-    @keyframes pulse {
-      0%, 100% { opacity: 0.92; }
-      50% { opacity: 1; }
-    }
-    .hand { animation: nudge 1.1s ease-in-out infinite; }
-    .pill { animation: pulse 1.6s ease-in-out infinite; }
-  </style>
   <rect x="2" y="4" width="876" height="60" rx="14" fill="url(#btnBg)" stroke="#FDA4AF" stroke-width="2"/>
-  <g class="hand">
-    <text x="30" y="43" font-size="26">👉</text>
-  </g>
-  <text x="74" y="41" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">中文用户请点这里  ·  切换至 简体中文版（含中文书签 &amp; 零门槛教程）</text>
-  <g class="pill">
-    <rect x="736" y="16" width="124" height="36" rx="18" fill="#FFFFFF"/>
-    <text x="798" y="40" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="15" font-weight="800" fill="#9F1239">点击切换 ➔</text>
-  </g>
+  <text x="26" y="43" font-size="24">👉</text>
+  <text x="64" y="41" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">中文用户请点这里  ·  切换至 简体中文版（含双版本下载 &amp; 智能体自动简报指南）</text>
+  <rect x="736" y="16" width="124" height="36" rx="18" fill="#FFFFFF"/>
+  <text x="798" y="40" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="15" font-weight="800" fill="#9F1239">点击切换 ➔</text>
 </svg>

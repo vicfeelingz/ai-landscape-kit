@@ -5,25 +5,9 @@
       <stop offset="100%" stop-color="#2563EB"/>
     </linearGradient>
   </defs>
-  <style>
-    @keyframes nudge {
-      0%, 100% { transform: translateX(0px); }
-      50% { transform: translateX(9px); }
-    }
-    @keyframes pulse {
-      0%, 100% { opacity: 0.92; }
-      50% { opacity: 1; }
-    }
-    .hand { animation: nudge 1.1s ease-in-out infinite; }
-    .pill { animation: pulse 1.6s ease-in-out infinite; }
-  </style>
   <rect x="2" y="4" width="876" height="60" rx="14" fill="url(#btnBg)" stroke="#93C5FD" stroke-width="2"/>
-  <g class="hand">
-    <text x="30" y="43" font-size="26">👉</text>
-  </g>
-  <text x="74" y="41" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">Looking for English?  ·  Switch to English Homepage &amp; EN Bookmarks</text>
-  <g class="pill">
-    <rect x="736" y="16" width="124" height="36" rx="18" fill="#FFFFFF"/>
-    <text x="798" y="40" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="15" font-weight="800" fill="#1E3A8A">Switch EN ➔</text>
-  </g>
+  <text x="26" y="43" font-size="24">👉</text>
+  <text x="64" y="41" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">Looking for English?  ·  Switch to English Homepage, Full/Lite Packs &amp; SOP</text>
+  <rect x="736" y="16" width="124" height="36" rx="18" fill="#FFFFFF"/>
+  <text x="798" y="40" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="15" font-weight="800" fill="#1E3A8A">Switch EN ➔</text>
 </svg>

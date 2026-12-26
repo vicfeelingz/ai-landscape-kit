@@ -1,13 +1,17 @@
 {
   "title": {
-    "en": "AI Landscape Kit",
-    "zh": "AI 全景信息系统（AI Landscape Kit）"
+    "en": "AI Landscape Radar",
+    "zh": "AI 产业图谱跟踪与自动简报（AI Landscape Radar）"
   },
   "subtitle": {
-    "en": "A curated, high-signal starter kit for the AI landscape: one catalog.json generates browser bookmarks (bookmarks.html), RSS feeds (feeds.opml), and bilingual landscape docs.",
-    "zh": "精炼、高信噪比的 AI 领域全景起点：一份 catalog.json，同步生成中英文浏览器书签（bookmarks.html）、RSS 订阅源（feeds.opml）与双语全景地图。"
+    "en": "Curated AI industry map, high-signal feeds, and agent-powered briefings: one catalog.json generates Full & Lite Observer bookmarks, RSS packs, architecture maps, and automated digest workflows.",
+    "zh": "精炼 AI 产业图谱、高信噪比情报源与智能体自动简报系统：一份 catalog.json，同步生成全景完整版（Full）与精简观察版（Lite）双套书签、RSS 订阅源、架构图与 AI 自动化简报工作流。"
   },
   "root_folder": "AI",
+  "lite_root_folder": {
+    "en": "AI (Lite)",
+    "zh": "AI 精简观察版"
+  },
   "categories": [
     {
       "id": "01",
@@ -23,7 +27,9 @@
           "desc_en": "Frontier lab behind the GPT and reasoning model families",
           "desc_zh": "GPT / 推理系列前沿基础模型实验室",
           "rss": "https://openai.com/news/rss.xml",
-          "rss_title": "OpenAI News"
+          "rss_title": "OpenAI News",
+          "lite": true,
+          "rss_lite": true
         },
         {
           "name_en": "Anthropic",
@@ -32,7 +38,9 @@
           "desc_en": "Safety-focused frontier lab behind Claude and interpretability research",
           "desc_zh": "Claude 系列模型与 AI 安全、可解释性前沿实验室",
           "rss": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
-          "rss_title": "Anthropic News (Community Mirror)"
+          "rss_title": "Anthropic News (Community Mirror)",
+          "lite": true,
+          "rss_lite": true
         },
         {
           "name_en": "Google DeepMind",
@@ -41,56 +49,65 @@
           "desc_en": "Frontier lab behind Gemini, AlphaFold, and Genie world models",
           "desc_zh": "Gemini、AlphaFold 与 Genie 等前沿研究实验室",
           "rss": "https://deepmind.google/blog/rss.xml",
-          "rss_title": "Google DeepMind Blog"
+          "rss_title": "Google DeepMind Blog",
+          "lite": true,
+          "rss_lite": true
         },
         {
           "name_en": "Meta AI",
           "name_zh": "Meta AI",
           "url": "https://ai.meta.com/",
           "desc_en": "Open-weights Llama models and JEPA world model research",
-          "desc_zh": "Llama 开源系列与 JEPA 世界模型研究"
+          "desc_zh": "Llama 开源系列与 JEPA 世界模型研究",
+          "lite": true
         },
         {
           "name_en": "xAI",
           "name_zh": "xAI",
           "url": "https://x.ai/",
           "desc_en": "Frontier lab building Grok models on hyperscale clusters",
-          "desc_zh": "Grok 系列模型与超大规模集群实验室"
+          "desc_zh": "Grok 系列模型与超大规模集群实验室",
+          "lite": true
         },
         {
           "name_en": "DeepSeek",
           "name_zh": "DeepSeek",
           "url": "https://www.deepseek.com/",
           "desc_en": "Open-weights reasoning and efficient MoE architecture leader",
-          "desc_zh": "开源推理与高效 MoE 架构代表厂商"
+          "desc_zh": "开源推理与高效 MoE 架构代表厂商",
+          "lite": true
         },
         {
           "name_en": "ByteDance Seed",
           "name_zh": "字节跳动 Seed",
           "url": "https://seed.bytedance.com/",
           "desc_en": "ByteDance frontier AI lab behind Doubao, Seedance, and Seedream",
-          "desc_zh": "字节前沿研究团队，覆盖豆包大模型、Seedance 视频与多模态"
+          "desc_zh": "字节前沿研究团队，覆盖豆包大模型、Seedance 视频与多模态",
+          "lite": true
         },
         {
           "name_en": "Moonshot AI (Kimi)",
           "name_zh": "Moonshot AI（月之暗面）",
           "url": "https://www.moonshot.ai/",
           "desc_en": "Research lab behind Kimi, focused on long-context and RL",
-          "desc_zh": "Kimi 背后研发团队，主打长上下文与强化学习"
+          "desc_zh": "Kimi 背后研发团队，主打长上下文与强化学习",
+          "lite": true
         },
         {
           "name_en": "Alibaba Qwen",
           "name_zh": "阿里 Qwen",
           "url": "https://qwen.ai/",
           "desc_en": "Open and frontier multilingual & multimodal model family",
-          "desc_zh": "通义千问开源与闭源全尺寸模型家族"
+          "desc_zh": "通义千问开源与闭源全尺寸模型家族",
+          "lite": true
         },
         {
           "name_en": "Zhipu AI / Z.ai (GLM)",
           "name_zh": "智谱 Z.ai（GLM）",
           "url": "https://z.ai/",
           "desc_en": "GLM foundation model family and agentic systems",
-          "desc_zh": "GLM 系列基础模型与 Agent 研究"
+          "desc_zh": "GLM 系列基础模型与 Agent 研究",
+          "lite": true
         },
         {
           "name_en": "MiniMax",
@@ -139,7 +156,8 @@
           "name_zh": "SSI（Safe Superintelligence）",
           "url": "https://ssi.inc/",
           "desc_en": "Focused superintelligence lab co-founded by Ilya Sutskever",
-          "desc_zh": "Ilya Sutskever 创立的专注安全超级智能实验室"
+          "desc_zh": "Ilya Sutskever 创立的专注安全超级智能实验室",
+          "lite": true
         }
       ],
       "radars": [
@@ -240,7 +258,8 @@
               "name_zh": "Artificial Analysis（AA）",
               "url": "https://artificialanalysis.ai/",
               "desc_en": "Independent intelligence index, speed, pricing, and multimodal leaderboards",
-              "desc_zh": "综合智能指数、速度、价格及多模态模型横向对比主站"
+              "desc_zh": "综合智能指数、速度、价格及多模态模型横向对比主站",
+              "lite": true
             },
             {
               "name_en": "Fidian Frontier Leaderboards",
@@ -261,21 +280,24 @@
               "name_zh": "Arena（原 LMArena）",
               "url": "https://arena.ai/leaderboard",
               "desc_en": "Crowdsourced blind human preference leaderboard",
-              "desc_zh": "大规模人类盲测投票综合榜单"
+              "desc_zh": "大规模人类盲测投票综合榜单",
+              "lite": true
             },
             {
               "name_en": "SWE-bench",
               "name_zh": "SWE-bench",
               "url": "https://www.swebench.com/",
               "desc_en": "Authoritative benchmark for real-world software engineering",
-              "desc_zh": "真实软件工程与代码修复能力权威基准"
+              "desc_zh": "真实软件工程与代码修复能力权威基准",
+              "lite": true
             },
             {
               "name_en": "LiveBench",
               "name_zh": "LiveBench",
               "url": "https://livebench.ai/",
               "desc_en": "Contamination-resistant benchmark refreshed continuously with new tasks",
-              "desc_zh": "持续更新题库以防数据污染的动态评测榜"
+              "desc_zh": "持续更新题库以防数据污染的动态评测榜",
+              "lite": true
             }
           ]
         },
@@ -295,14 +317,8 @@
               "name_zh": "Fidian：Benchmarking the Benchmarks",
               "url": "https://fidian.ai/blog/benchmarking-the-benchmarks/",
               "desc_en": "Deep audit of verifier flaws and ranking distortions in frontier evals",
-              "desc_zh": "审计前沿基准测试缺陷与排名失真的深度分析"
-            },
-            {
-              "name_en": "Fidian Collina Verifier",
-              "name_zh": "Fidian Collina 验证器",
-              "url": "https://fidian.ai/collina/",
-              "desc_en": "Agentic verification system designed to align grading with oracle truth",
-              "desc_zh": "面向前沿 Agent 任务的智能体判分与验证系统"
+              "desc_zh": "审计前沿基准测试缺陷与排名失真的深度分析",
+              "lite": true
             },
             {
               "name_en": "The Goodhart Mirage (arXiv:2612.39507)",
@@ -358,54 +374,60 @@
       "id": "03",
       "name_en": "03 Assistants & Agents",
       "name_zh": "03 个人助理与智能体",
-      "summary_en": "Human-facing AI products from conversational assistants to autonomous workplace, coding, and local open-source agents.",
-      "summary_zh": "面向人直接交互与替人干活的产品层：覆盖日常对话助理、云端/办公智能体，以及编码与本地开源智能体。",
+      "summary_en": "Human-facing AI products from chat-first AI workspaces to autonomous cloud/desktop/CLI agents (converging coding and workplace tasks) and open-source agent runtimes.",
+      "summary_zh": "面向人直接交互与替人干活的产品层：按交互入口与生态分为对话全能工作台、商业自主智能体（办公与编程已深度合流），以及开源智能体运行时。",
       "subfolders": [
         {
-          "name_en": "Conversational Assistants",
-          "name_zh": "对话助理（Assistants）",
+          "name_en": "Chatbots & AI Workspaces",
+          "name_zh": "对话助手与全能工作台",
           "items": [
             {
               "name_en": "ChatGPT",
               "name_zh": "ChatGPT",
               "url": "https://chatgpt.com/",
-              "desc_en": "OpenAI conversational assistant and multimodal workspace",
-              "desc_zh": "OpenAI 对话助手与多模态工作台"
+              "desc_en": "OpenAI conversational assistant and all-in-one multimodal workspace",
+              "desc_zh": "OpenAI 对话助手与全能多模态工作台",
+              "lite": true
             },
             {
               "name_en": "Claude",
               "name_zh": "Claude",
               "url": "https://claude.ai/",
-              "desc_en": "Anthropic assistant excelling in long context, writing, and coding",
-              "desc_zh": "Anthropic 对话助手，长文本与编程体验突出"
+              "desc_en": "Anthropic assistant and workspace excelling in long context, writing, coding, and document collaboration",
+              "desc_zh": "Anthropic 对话助手与协作工作台，长文本、写作、编程与文档协作突出",
+              "lite": true
             },
             {
               "name_en": "Gemini",
               "name_zh": "Gemini",
               "url": "https://gemini.google.com/",
               "desc_en": "Google multimodal assistant deeply integrated with Workspace",
-              "desc_zh": "Google 多模态个人助理与 Workspace 集成入口"
+              "desc_zh": "Google 多模态个人助理与 Workspace 集成入口",
+              "lite": true
             },
             {
               "name_en": "Perplexity",
               "name_zh": "Perplexity",
               "url": "https://www.perplexity.ai/",
               "desc_en": "AI-native web search and deep research engine",
-              "desc_zh": "AI 驱动的联网搜索与深度研究引擎"
+              "desc_zh": "AI 驱动的联网搜索与深度研究引擎",
+              "lite": true
             },
             {
               "name_en": "Grok",
               "name_zh": "Grok",
               "url": "https://grok.com/",
               "desc_en": "xAI assistant connected to real-time web and X signals",
-              "desc_zh": "xAI 对话助手，深度结合实时信息流"
+              "desc_zh": "xAI 对话助手，深度结合实时信息流",
+              "lite": true
             },
             {
               "name_en": "DeepSeek Chat",
               "name_zh": "DeepSeek Chat",
               "url": "https://chat.deepseek.com/",
               "desc_en": "DeepSeek web assistant known for strong reasoning efficiency",
-              "desc_zh": "深度求索对话入口，推理与性价比突出"
+              "desc_zh": "深度求索对话入口，推理与性价比突出",
+              "lite": true
             },
             {
               "name_en": "Kimi",
@@ -426,7 +448,8 @@
               "name_zh": "豆包 / 豆包工作（字节）",
               "url": "https://www.doubao.com/",
               "desc_en": "ByteDance flagship AI assistant and Feishu-connected workplace agent ecosystem",
-              "desc_zh": "字节旗舰 AI 助手，并融合飞书生态的豆包工作智能体入口"
+              "desc_zh": "字节旗舰 AI 助手，并融合飞书生态的豆包工作智能体入口",
+              "lite": true
             },
             {
               "name_en": "Z.ai (GLM Chat)",
@@ -445,57 +468,69 @@
           ]
         },
         {
-          "name_en": "General & Workplace Agents",
-          "name_zh": "通用与办公智能体",
+          "name_en": "Autonomous Agents (Cloud, Desktop & CLI)",
+          "name_zh": "通用自主智能体（云端 / 桌面 / 终端）",
           "items": [
+            {
+              "name_en": "Claude Code",
+              "name_zh": "Claude Code",
+              "url": "https://www.anthropic.com/claude-code",
+              "desc_en": "Anthropic terminal & IDE autonomous agent for software engineering and local computer workflows",
+              "desc_zh": "Anthropic 官方终端与 IDE 自主智能体，覆盖软件工程与本地文件/工作流自动化",
+              "lite": true
+            },
+            {
+              "name_en": "OpenAI Codex",
+              "name_zh": "OpenAI Codex",
+              "url": "https://openai.com/codex/",
+              "desc_en": "OpenAI autonomous cloud & CLI agent (Codex CLI) for software engineering and task execution",
+              "desc_zh": "OpenAI 云端与终端自主智能体（含 Codex CLI），主打软件工程与自动化任务交付",
+              "lite": true
+            },
+            {
+              "name_en": "Google Antigravity",
+              "name_zh": "Google Antigravity",
+              "url": "https://antigravity.google/",
+              "desc_en": "Google agentic development and workflow platform spanning desktop app, IDE, and CLI",
+              "desc_zh": "Google 推出的智能体工作平台，覆盖桌面端、IDE 与终端 CLI，支持自主编码与任务执行",
+              "lite": true
+            },
             {
               "name_en": "Meta Muse",
               "name_zh": "Meta Muse",
               "url": "https://muse.ai/",
               "desc_en": "Meta personal AI agent running in a Secure VM for autonomous web and background tasks",
-              "desc_zh": "Meta 独立个人 Agent，内置云端安全虚拟机执行长链路后台任务"
+              "desc_zh": "Meta 独立个人 Agent，内置云端安全虚拟机执行长链路后台任务",
+              "lite": true
             },
             {
               "name_en": "Manus",
               "name_zh": "Manus",
               "url": "https://manus.im/",
               "desc_en": "General-purpose cloud AI agent for end-to-end task execution (Butterfly Effect)",
-              "desc_zh": "标志性云端通用自主执行 Agent（Butterfly Effect）"
+              "desc_zh": "标志性云端通用自主执行 Agent（Butterfly Effect）",
+              "lite": true
             },
             {
               "name_en": "Tencent WorkBuddy",
               "name_zh": "腾讯 WorkBuddy",
               "url": "https://www.workbuddy.cn/",
-              "desc_en": "Tencent hybrid local/cloud workplace agent workbench with multi-agent delivery",
-              "desc_zh": "腾讯全场景 AI 办公工作台，支持云端/本机双模式与远程派发任务"
+              "desc_en": "Tencent hybrid local/cloud autonomous agent workbench with multi-agent delivery",
+              "desc_zh": "腾讯全场景 AI 自主工作台，支持云端/本机双模式、办公与编码任务远程派发"
             },
             {
               "name_en": "Alibaba QwenWork",
               "name_zh": "阿里千问办公（QwenWork）",
               "url": "https://qwenwork.cn/",
-              "desc_en": "Alibaba workplace AI agent deeply integrated with DingTalk and SaaS tools",
-              "desc_zh": "阿里一站式 AI 办公平台，深度打通钉钉上下文与第三方专业应用"
+              "desc_en": "Alibaba autonomous workplace & execution agent deeply integrated with DingTalk and SaaS tools",
+              "desc_zh": "阿里一站式 AI 自主工作平台，深度打通钉钉上下文、办公与开发应用"
             }
           ]
         },
         {
-          "name_en": "Coding & Local Open-Source Agents",
-          "name_zh": "编码与本地开源智能体",
+          "name_en": "Open-Source Agents & Runtimes",
+          "name_zh": "开源自主智能体",
           "items": [
-            {
-              "name_en": "Claude Code",
-              "name_zh": "Claude Code",
-              "url": "https://www.anthropic.com/claude-code",
-              "desc_en": "Anthropic official agentic terminal coding tool",
-              "desc_zh": "Anthropic 官方终端编码智能体"
-            },
-            {
-              "name_en": "OpenAI Codex",
-              "name_zh": "OpenAI Codex",
-              "url": "https://openai.com/codex/",
-              "desc_en": "OpenAI autonomous software engineering agent",
-              "desc_zh": "OpenAI 自主软件工程智能体"
-            },
             {
               "name_en": "OpenClaw",
               "name_zh": "OpenClaw",
@@ -579,21 +614,24 @@
           "name_zh": "Google Flow（Veo）",
           "url": "https://labs.google/fx/tools/flow",
           "desc_en": "Google video generation and filmmaking workflow tool",
-          "desc_zh": "Google 视频生成与创意工作流工具"
+          "desc_zh": "Google 视频生成与创意工作流工具",
+          "lite": true
         },
         {
           "name_en": "Dreamina / Seedance (ByteDance)",
           "name_zh": "即梦 Dreamina / Seedance（字节）",
           "url": "https://dreamina.capcut.com/",
           "desc_en": "ByteDance creative platform powered by Seedance video and Seedream image models",
-          "desc_zh": "字节跳动 Seedance 视频与 Seedream 图像创作平台"
+          "desc_zh": "字节跳动 Seedance 视频与 Seedream 图像创作平台",
+          "lite": true
         },
         {
           "name_en": "Kling AI",
           "name_zh": "可灵 Kling AI",
           "url": "https://klingai.com/",
           "desc_en": "High-realism AI video and motion generation platform by Kuaishou",
-          "desc_zh": "快手推出的高写实度 AI 视频生成平台"
+          "desc_zh": "快手推出的高写实度 AI 视频生成平台",
+          "lite": true
         },
         {
           "name_en": "Hailuo AI (MiniMax)",
@@ -614,14 +652,16 @@
           "name_zh": "Midjourney",
           "url": "https://www.midjourney.com/",
           "desc_en": "Aesthetics-leading AI image generation platform",
-          "desc_zh": "审美与艺术表现领先的 AI 图像生成平台"
+          "desc_zh": "审美与艺术表现领先的 AI 图像生成平台",
+          "lite": true
         },
         {
           "name_en": "ElevenLabs",
           "name_zh": "ElevenLabs",
           "url": "https://elevenlabs.io/",
           "desc_en": "Lifelike AI voice synthesis, dubbing, and real-time audio agents",
-          "desc_zh": "高拟真 AI 语音合成、配音与实时对话引擎"
+          "desc_zh": "高拟真 AI 语音合成、配音与实时对话引擎",
+          "lite": true
         },
         {
           "name_en": "Suno",
@@ -665,42 +705,32 @@
               "name_zh": "World Labs（李飞飞）",
               "url": "https://worldlabs.ai/about",
               "desc_en": "Spatial intelligence lab building persistent, explorable 3D worlds",
-              "desc_zh": "空间智能路线，构建可持久、可探索的 3D 世界模型"
-            },
-            {
-              "name_en": "Marble (World Labs)",
-              "name_zh": "Marble（World Labs）",
-              "url": "https://marble.worldlabs.ai/",
-              "desc_en": "Interactive 3D world generation platform from World Labs",
-              "desc_zh": "World Labs 推出的交互式 3D 世界生成平台"
+              "desc_zh": "空间智能路线，构建可持久、可探索的 3D 世界模型",
+              "lite": true
             },
             {
               "name_en": "Meta V-JEPA 2 Blog",
               "name_zh": "Meta V-JEPA 2 官方博客",
               "url": "https://ai.meta.com/blog/v-jepa-2-world-model-benchmarks/",
               "desc_en": "LeCun's representation-space predictive world model for video & planning",
-              "desc_zh": "LeCun 主导的抽象表征预测路线（JEPA）视频世界模型"
-            },
-            {
-              "name_en": "Meta V-JEPA 2 (GitHub)",
-              "name_zh": "Meta V-JEPA 2（GitHub）",
-              "url": "https://github.com/facebookresearch/vjepa2",
-              "desc_en": "Official open-source code and benchmarks for V-JEPA 2",
-              "desc_zh": "V-JEPA 2 官方开源代码与评测入口"
+              "desc_zh": "LeCun 主导的抽象表征预测路线（JEPA）视频世界模型",
+              "lite": true
             },
             {
               "name_en": "Google DeepMind Genie",
               "name_zh": "Google DeepMind Genie",
               "url": "https://deepmind.google/discover/blog/genie-2-a-large-scale-foundation-world-model/",
               "desc_en": "Generative interactive foundation world model line",
-              "desc_zh": "生成式可交互基础世界模型路线"
+              "desc_zh": "生成式可交互基础世界模型路线",
+              "lite": true
             },
             {
               "name_en": "NVIDIA Cosmos",
               "name_zh": "NVIDIA Cosmos",
               "url": "https://developer.nvidia.com/cosmos",
               "desc_en": "Physical AI world foundation model platform for robotics & AVs",
-              "desc_zh": "面向机器人与自动驾驶的物理 AI 世界基础模型平台"
+              "desc_zh": "面向机器人与自动驾驶的物理 AI 世界基础模型平台",
+              "lite": true
             }
           ]
         },
@@ -713,7 +743,8 @@
               "name_zh": "Tesla AI（FSD / Optimus）",
               "url": "https://www.tesla.com/AI",
               "desc_en": "End-to-end vision neural networks for Full Self-Driving (FSD) and Optimus humanoids",
-              "desc_zh": "纯视觉端到端自动驾驶（FSD）神经网络、驾驶世界仿真与 Optimus 人形机器人"
+              "desc_zh": "纯视觉端到端自动驾驶（FSD）神经网络、驾驶世界仿真与 Optimus 人形机器人",
+              "lite": true
             },
             {
               "name_en": "Waymo Research",
@@ -722,7 +753,9 @@
               "desc_en": "Multimodal autonomous driving foundation models (EMMA) and scaled Robotaxi research",
               "desc_zh": "多传感器融合、EMMA 自动驾驶多模态基础模型与 Robotaxi 规模化落地研究",
               "rss": "https://waymo.com/blog/rss.xml",
-              "rss_title": "Waymo Blog"
+              "rss_title": "Waymo Blog",
+              "lite": true,
+              "rss_lite": true
             },
             {
               "name_en": "Wayve (GAIA World Model)",
@@ -736,7 +769,8 @@
               "name_zh": "Figure AI",
               "url": "https://www.figure.ai/",
               "desc_en": "General-purpose humanoid robotics and vision-language-action models",
-              "desc_zh": "通用人形机器人与视觉语言动作模型代表公司"
+              "desc_zh": "通用人形机器人与视觉语言动作模型代表公司",
+              "lite": true
             },
             {
               "name_en": "Boston Dynamics Atlas",
@@ -750,7 +784,8 @@
               "name_zh": "宇树科技 Unitree",
               "url": "https://www.unitree.com/",
               "desc_en": "Accessible quadruped and humanoid hardware ecosystem",
-              "desc_zh": "四足与人形机器人硬件开源及普及化代表"
+              "desc_zh": "四足与人形机器人硬件开源及普及化代表",
+              "lite": true
             },
             {
               "name_en": "Agibot",
@@ -813,9 +848,33 @@
       "id": "06",
       "name_en": "06 AI for Science",
       "name_zh": "06 AI for Science",
-      "summary_en": "AI accelerating biology, drug discovery, materials science, mathematics, and fundamental research.",
-      "summary_zh": "AI 驱动生物、制药、材料、数学与基础科学发现的长期赛道。",
+      "summary_en": "AI accelerating mathematics, biology, drug discovery, materials science, and autonomous scientific research.",
+      "summary_zh": "AI 驱动数学、生物、制药、材料与自主科学发现的前沿赛道。",
       "items": [
+        {
+          "name_en": "OpenAI for Science",
+          "name_zh": "OpenAI for Science",
+          "url": "https://openai.com/science/",
+          "desc_en": "OpenAI dedicated hub for frontier breakthroughs in mathematics, physics, and biology",
+          "desc_zh": "OpenAI 官方科研阵地，聚焦数学、物理与生命科学前沿突破",
+          "lite": true
+        },
+        {
+          "name_en": "Anthropic Science",
+          "name_zh": "Anthropic Science",
+          "url": "https://www.anthropic.com/science",
+          "desc_en": "Anthropic hub for AI for Science grants, Claude for Life Sciences, and verification programs",
+          "desc_zh": "Anthropic 科研与生命科学阵地，涵盖 AI4S 资助与科学验证计划",
+          "lite": true
+        },
+        {
+          "name_en": "Google DeepMind Science",
+          "name_zh": "Google DeepMind Science",
+          "url": "https://deepmind.google/science/",
+          "desc_en": "DeepMind science hub spanning AlphaFold, AlphaProof (math), GNoME (materials), and GenCast",
+          "desc_zh": "DeepMind 科研总入口，覆盖 AlphaFold、AlphaProof 数学、材料与气象模型",
+          "lite": true
+        },
         {
           "name_en": "AlphaFold Protein Structure DB",
           "name_zh": "AlphaFold 蛋白质结构数据库",
@@ -828,14 +887,8 @@
           "name_zh": "AlphaFold Server（AF3）",
           "url": "https://alphafoldserver.com/",
           "desc_en": "Web interface for AlphaFold 3 biomolecular interaction predictions",
-          "desc_zh": "在线运行 AlphaFold 3 预测蛋白、DNA/RNA 与配体相互作用"
-        },
-        {
-          "name_en": "AlphaFold Open Source",
-          "name_zh": "AlphaFold 开源代码",
-          "url": "https://github.com/google-deepmind/alphafold",
-          "desc_en": "Official DeepMind AlphaFold repository",
-          "desc_zh": "DeepMind 官方 AlphaFold 代码仓库"
+          "desc_zh": "在线运行 AlphaFold 3 预测蛋白、DNA/RNA 与配体相互作用",
+          "lite": true
         },
         {
           "name_en": "ESM (EvolutionaryScale / Meta)",
@@ -843,6 +896,27 @@
           "url": "https://github.com/facebookresearch/esm",
           "desc_en": "Open evolutionary-scale protein language models",
           "desc_zh": "Meta 开源的进化尺度蛋白质语言模型家族"
+        },
+        {
+          "name_en": "Lean 4 (Formal Math)",
+          "name_zh": "Lean 4（数学形式化验证底座）",
+          "url": "https://lean-lang.org/",
+          "desc_en": "Theorem prover & verification substrate underpinning frontier AI mathematics research",
+          "desc_zh": "定理证明与形式化验证语言，几乎所有前沿 AI 数学突破的共同底座"
+        },
+        {
+          "name_en": "Arc Institute",
+          "name_zh": "Arc Institute",
+          "url": "https://arcinstitute.org/",
+          "desc_en": "Independent biomedical research institute behind Evo genomic models and virtual cell AI",
+          "desc_zh": "顶级独立生物医学研究所，代表作包括 Evo 基因组模型与虚拟细胞研究"
+        },
+        {
+          "name_en": "FutureHouse",
+          "name_zh": "FutureHouse",
+          "url": "https://www.futurehouse.org/",
+          "desc_en": "Non-profit research lab building autonomous AI Scientist agents for biology and chemistry",
+          "desc_zh": "专注“AI 科学家”与自动化生物/化学科研 Agent 的标杆非营利实验室"
         }
       ],
       "radars": [],
@@ -881,7 +955,9 @@
               "desc_en": "Central hub for open models, datasets, and demos",
               "desc_zh": "开源模型、数据集与 Demo 的核心枢纽",
               "rss": "https://huggingface.co/blog/feed.xml",
-              "rss_title": "Hugging Face Blog"
+              "rss_title": "Hugging Face Blog",
+              "lite": true,
+              "rss_lite": true
             },
             {
               "name_en": "Hugging Face Datasets",
@@ -938,7 +1014,8 @@
               "name_zh": "Model Context Protocol（MCP）",
               "url": "https://modelcontextprotocol.io/",
               "desc_en": "Open standard connecting AI models to external tools and data sources",
-              "desc_zh": "连接 AI 应用与外部工具/数据源的开放标准协议"
+              "desc_zh": "连接 AI 应用与外部工具/数据源的开放标准协议",
+              "lite": true
             },
             {
               "name_en": "LangGraph",
@@ -1007,19 +1084,20 @@
       "id": "08",
       "name_en": "08 Compute, Chips & Infrastructure",
       "name_zh": "08 算力、芯片与基础设施",
-      "summary_en": "The physical, serving, and economic foundation of AI: silicon, inference engines, KV cache systems, compute scaling, and supply chains.",
-      "summary_zh": "AI 的物理、推理系统与经济底座：芯片、推理引擎、KV Cache 架构、算力趋势与半导体供应链研究。",
+      "summary_en": "The physical, serving, and economic foundation of AI: chips, lithography, HBM, advanced packaging, networking, power/energy, inference engines, and compute economics.",
+      "summary_zh": "AI 的物理、推理系统与资本底座：芯片架构、光刻设备、HBM、先进封装、高速互联、能源电力、推理引擎与算力经济学。",
       "subfolders": [
         {
-          "name_en": "Chips, Architectures & Supply Chain",
-          "name_zh": "芯片架构、HBM/封装与供应链",
+          "name_en": "Chips, Physical Bottlenecks & Compute Economics",
+          "name_zh": "芯片架构、物理瓶颈与算力经济学",
           "items": [
             {
               "name_en": "MLCommons (MLPerf)",
               "name_zh": "MLCommons（MLPerf 基准）",
               "url": "https://mlcommons.org/benchmarks/",
               "desc_en": "Neutral industry-standard training and inference benchmarks across GPUs, TPUs, and ASICs",
-              "desc_zh": "横跨 GPU / TPU / ASIC 的行业中立 AI 训练与推理性能权威基准"
+              "desc_zh": "横跨 GPU / TPU / ASIC 的行业中立 AI 训练与推理性能权威基准",
+              "lite": true
             },
             {
               "name_en": "NVIDIA AI Hardware Benchmarks",
@@ -1028,21 +1106,25 @@
               "desc_en": "Official GPU training and inference performance benchmarks and CUDA architecture hub",
               "desc_zh": "GPU 训练与推理性能官方基准数据与 CUDA 生态核心入口",
               "rss": "https://developer.nvidia.com/blog/feed/",
-              "rss_title": "NVIDIA Technical Blog"
+              "rss_title": "NVIDIA Technical Blog",
+              "lite": true,
+              "rss_lite": true
             },
             {
               "name_en": "AMD Instinct & ROCm",
               "name_zh": "AMD Instinct 与 ROCm",
               "url": "https://www.amd.com/en/products/accelerators/instinct.html",
               "desc_en": "Primary open-stack GPU alternative to CUDA for datacenter AI training and inference",
-              "desc_zh": "CUDA 之外最核心的数据中心通用 GPU 与开源 ROCm 软件栈替代路线"
+              "desc_zh": "CUDA 之外最核心的数据中心通用 GPU 与开源 ROCm 软件栈替代路线",
+              "lite": true
             },
             {
               "name_en": "Google Cloud TPU Architecture",
               "name_zh": "Google Cloud TPU 架构",
               "url": "https://docs.cloud.google.com/tpu/docs/system-architecture-tpu-vm",
               "desc_en": "Flagship custom AI ASIC (systolic array + ICI interconnect) proven at frontier training scale",
-              "desc_zh": "脉动阵列 + ICI 高速互联的定制 AI ASIC 标杆，大规模前沿训练核心底座"
+              "desc_zh": "脉动阵列 + ICI 高速互联的定制 AI ASIC 标杆，大规模前沿训练核心底座",
+              "lite": true
             },
             {
               "name_en": "AWS Trainium",
@@ -1063,21 +1145,48 @@
               "name_zh": "华为昇腾 Ascend 与 CANN",
               "url": "https://www.hiascend.com/",
               "desc_en": "Flagship China domestic AI compute stack (Ascend NPU, CANN software, and supernode scale-up)",
-              "desc_zh": "中国国产 AI 算力核心路径：昇腾 NPU、CANN 软件栈与超节点规模扩展路线"
+              "desc_zh": "中国国产 AI 算力核心路径：昇腾 NPU、CANN 软件栈与超节点规模扩展路线",
+              "lite": true
             },
             {
               "name_en": "TSMC 3DFabric (CoWoS / Advanced Packaging)",
               "name_zh": "台积电 TSMC 3DFabric（CoWoS 先进封装）",
               "url": "https://3dfabric.tsmc.com/english/dedicatedFoundry/technology/cowos.htm",
               "desc_en": "Physical bottleneck of frontier AI silicon: leading-edge logic, CoWoS 2.5D/3D packaging & HBM integration",
-              "desc_zh": "全球 AI 算力的核心物理咽喉：先进制程、CoWoS 2.5D/3D 先进封装与 HBM 集成技术"
+              "desc_zh": "全球 AI 算力的核心物理咽喉：先进制程、CoWoS 2.5D/3D 先进封装与 HBM 集成技术",
+              "lite": true
+            },
+            {
+              "name_en": "ASML Technology",
+              "name_zh": "ASML 光刻技术（EUV 设备咽喉）",
+              "url": "https://www.asml.com/en/technology",
+              "desc_en": "EUV & High-NA EUV lithography—the upstream physical equipment bottleneck for frontier AI chips",
+              "desc_zh": "EUV 与 High-NA EUV 光刻设备，先进制程 AI 芯片最上游的物理设备咽喉",
+              "lite": true
             },
             {
               "name_en": "SK hynix HBM",
               "name_zh": "SK hynix HBM 高带宽内存",
               "url": "https://product.skhynix.com/products/dram/hbm/hbm3e.go",
               "desc_en": "High Bandwidth Memory (HBM) technology hub—the key memory-bandwidth driver for modern AI chips",
-              "desc_zh": "高带宽内存（HBM）技术与规格入口，大模型推理与训练显存带宽的核心命脉"
+              "desc_zh": "高带宽内存（HBM）技术与规格入口，大模型推理与训练显存带宽的核心命脉",
+              "lite": true
+            },
+            {
+              "name_en": "Ultra Ethernet Consortium (UEC)",
+              "name_zh": "Ultra Ethernet 联盟（AI 集群网络互联）",
+              "url": "https://ultraethernet.org/",
+              "desc_en": "Open high-speed Ethernet and optical scale-out networking standard for massive AI clusters",
+              "desc_zh": "面向超大规模 AI 集群的开放高速以太网与光互联网络标准联盟",
+              "lite": true
+            },
+            {
+              "name_en": "IEA Energy and AI",
+              "name_zh": "IEA 国际能源署：能源与 AI 电力追踪",
+              "url": "https://www.iea.org/reports/energy-and-ai",
+              "desc_en": "Authoritative global data on datacenter electricity demand, grid constraints, and AI energy supply",
+              "desc_zh": "国际能源署权威数据报告，追踪全球 AI 数据中心用电需求、电网约束与电力瓶颈",
+              "lite": true
             },
             {
               "name_en": "Epoch AI",
@@ -1086,14 +1195,16 @@
               "desc_en": "Quantitative research on compute trends, training costs, and AI trajectories",
               "desc_zh": "AI 算力规模、训练成本与趋势定量研究机构",
               "rss": "https://epoch.ai/atom.xml",
-              "rss_title": "Epoch AI"
+              "rss_title": "Epoch AI",
+              "lite": true,
+              "rss_lite": true
             },
             {
-              "name_en": "Epoch AI Chip Supply Chain Docs",
-              "name_zh": "Epoch AI 芯片供应链方法论",
-              "url": "https://epoch.ai/data/ai-chip-components-documentation/methodology",
-              "desc_en": "Methodology tracking semiconductor nodes, HBM, advanced packaging, and global AI chip supply",
-              "desc_zh": "追踪半导体先进制程、HBM、先进封装与全球 AI 芯片供应链的定量文档"
+              "name_en": "Epoch AI Data Insights",
+              "name_zh": "Epoch AI 数据洞察（算力 / Capex / 芯片）",
+              "url": "https://epoch.ai/data-insights",
+              "desc_en": "Quantitative trackers on training compute, chip supply chain, Capex, and frontier lab economics",
+              "desc_zh": "追踪训练算力、芯片供应链、资本开支（Capex）与前沿实验室营收的定量数据洞察"
             },
             {
               "name_en": "SemiAnalysis",
@@ -1102,7 +1213,9 @@
               "desc_en": "In-depth semiconductor, HBM/CoWoS, datacenter, and global AI cluster economics research",
               "desc_zh": "半导体、HBM/先进封装、数据中心与全球 AI 集群（含中美算力）深度行业研究",
               "rss": "https://newsletter.semianalysis.com/feed",
-              "rss_title": "SemiAnalysis"
+              "rss_title": "SemiAnalysis",
+              "lite": true,
+              "rss_lite": true
             }
           ]
         },
@@ -1197,7 +1310,8 @@
               "name_zh": "Hugging Face Daily Papers",
               "url": "https://huggingface.co/papers",
               "desc_en": "Community-curated daily trending AI papers with code links",
-              "desc_zh": "社区筛选的每日热门 AI 论文与代码入口"
+              "desc_zh": "社区筛选的每日热门 AI 论文与代码入口",
+              "lite": true
             },
             {
               "name_en": "Google Research Blog",
@@ -1215,7 +1329,9 @@
               "desc_en": "Deep technical articles from Berkeley AI Research",
               "desc_zh": "伯克利人工智能实验室深度技术博客",
               "rss": "https://bair.berkeley.edu/blog/feed.xml",
-              "rss_title": "BAIR Blog"
+              "rss_title": "BAIR Blog",
+              "lite": true,
+              "rss_lite": true
             },
             {
               "name_en": "Anthropic Engineering",
@@ -1224,7 +1340,9 @@
               "desc_en": "First-hand engineering deep dives on agents, evals, and Claude production systems",
               "desc_zh": "Anthropic 一线工程深度文，涵盖 Agent 架构、评测与生产系统实践",
               "rss": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml",
-              "rss_title": "Anthropic Engineering (Community Mirror)"
+              "rss_title": "Anthropic Engineering (Community Mirror)",
+              "lite": true,
+              "rss_lite": true
             },
             {
               "name_en": "Microsoft Research Blog",
@@ -1262,14 +1380,16 @@
               "name_zh": "Attention Is All You Need（Transformer, 2017）",
               "url": "https://arxiv.org/abs/1706.03762",
               "desc_en": "Introduced the Transformer architecture—the bedrock of modern AI",
-              "desc_zh": "提出 Transformer 架构，现代大模型的绝对基石"
+              "desc_zh": "提出 Transformer 架构，现代大模型的绝对基石",
+              "lite": true
             },
             {
               "name_en": "Scaling Laws for Neural Language Models (2020)",
               "name_zh": "Scaling Laws for Neural Language Models（2020）",
               "url": "https://arxiv.org/abs/2001.08361",
               "desc_en": "Kaplan, Amodei et al. revealed power-law scaling of compute, data, and parameters",
-              "desc_zh": "Kaplan、Dario Amodei 等揭示算力、数据与参数幂律规律，开启大模型时代"
+              "desc_zh": "Kaplan、Dario Amodei 等揭示算力、数据与参数幂律规律，开启大模型时代",
+              "lite": true
             },
             {
               "name_en": "LoRA: Low-Rank Adaptation (2021)",
@@ -1283,7 +1403,8 @@
               "name_zh": "AlphaFold 2（Nature, 2021）",
               "url": "https://www.nature.com/articles/s41586-021-03819-2",
               "desc_en": "Atomic-accuracy protein structure prediction—landmark of AI for Science",
-              "desc_zh": "原子级精度预测蛋白质结构，AI for Science 里程碑"
+              "desc_zh": "原子级精度预测蛋白质结构，AI for Science 里程碑",
+              "lite": true
             },
             {
               "name_en": "Chain-of-Thought Prompting (2022)",
@@ -1297,7 +1418,8 @@
               "name_zh": "InstructGPT / RLHF（2022）",
               "url": "https://arxiv.org/abs/2203.02155",
               "desc_en": "Established SFT + reinforcement learning from human feedback alignment",
-              "desc_zh": "确立指令微调 + 人类反馈强化学习（RLHF）对齐范式"
+              "desc_zh": "确立指令微调 + 人类反馈强化学习（RLHF）对齐范式",
+              "lite": true
             },
             {
               "name_en": "Chinchilla: Compute-Optimal LLMs (2022)",
@@ -1318,7 +1440,8 @@
               "name_zh": "A Path Towards Autonomous Machine Intelligence（JEPA, 2022）",
               "url": "https://openreview.net/forum?id=BZ5a1r-kVsf",
               "desc_en": "Yann LeCun's blueprint for world models and non-generative JEPA architectures",
-              "desc_zh": "Yann LeCun 提出世界模型与 JEPA 非生成式表征预测蓝图"
+              "desc_zh": "Yann LeCun 提出世界模型与 JEPA 非生成式表征预测蓝图",
+              "lite": true
             },
             {
               "name_en": "Constitutional AI / RLAIF (Anthropic, 2022)",
@@ -1346,7 +1469,8 @@
               "name_zh": "DeepSeek-R1：纯强化学习激发推理（2025）",
               "url": "https://arxiv.org/abs/2501.12948",
               "desc_en": "Openly demonstrated emergent long-CoT reasoning and self-verification via RLVR",
-              "desc_zh": "开源验证纯强化学习（RLVR）激发长思维链与自我反思能力"
+              "desc_zh": "开源验证纯强化学习（RLVR）激发长思维链与自我反思能力",
+              "lite": true
             },
             {
               "name_en": "V-JEPA 2: Self-Supervised Video World Model (2025)",
@@ -1394,8 +1518,8 @@
       "id": "10",
       "name_en": "10 Industry, Safety & Governance",
       "name_zh": "10 行业、安全与治理",
-      "summary_en": "High-signal technical blogs, builder communities, frontier safety evaluations, and AI policy.",
-      "summary_zh": "高信噪比技术洞察、一线工程师博客，以及前沿 AI 安全评测与政策护栏。",
+      "summary_en": "High-signal technical blogs, industry reports, frontier safety evaluations, interpretability, and export-control governance.",
+      "summary_zh": "高信噪比技术洞察与研究报告，以及前沿 AI 安全评测、机制可解释性、出口管制与政策护栏。",
       "subfolders": [
         {
           "name_en": "High-Signal Blogs, Reports & Community",
@@ -1406,7 +1530,8 @@
               "name_zh": "Hacker News",
               "url": "https://news.ycombinator.com/",
               "desc_en": "Real-time pulse of builders, researchers, and startups",
-              "desc_zh": "硅谷开发者与创业者实时技术风向标"
+              "desc_zh": "硅谷开发者与创业者实时技术风向标",
+              "lite": true
             },
             {
               "name_en": "Lil'Log (Lilian Weng)",
@@ -1415,7 +1540,9 @@
               "desc_en": "In-depth technical syntheses on LLMs, agents, and AI safety",
               "desc_zh": "极具深度的大模型、Agent 与安全专题综述博客",
               "rss": "https://lilianweng.github.io/index.xml",
-              "rss_title": "Lil'Log (Lilian Weng)"
+              "rss_title": "Lil'Log (Lilian Weng)",
+              "lite": true,
+              "rss_lite": true
             },
             {
               "name_en": "Ahead of AI (Sebastian Raschka)",
@@ -1424,7 +1551,9 @@
               "desc_en": "Clear architectural breakdowns and research deep dives",
               "desc_zh": "大模型架构拆解与论文精读专栏",
               "rss": "https://magazine.sebastianraschka.com/feed",
-              "rss_title": "Ahead of AI"
+              "rss_title": "Ahead of AI",
+              "lite": true,
+              "rss_lite": true
             },
             {
               "name_en": "Interconnects (Nathan Lambert)",
@@ -1433,7 +1562,9 @@
               "desc_en": "Weekly deep dives on post-training, RLVR, and the open-model ecosystem",
               "desc_zh": "后训练、RLVR 与开源模型格局周更深度专栏",
               "rss": "https://www.interconnects.ai/feed",
-              "rss_title": "Interconnects (Nathan Lambert)"
+              "rss_title": "Interconnects (Nathan Lambert)",
+              "lite": true,
+              "rss_lite": true
             },
             {
               "name_en": "Import AI (Jack Clark)",
@@ -1442,7 +1573,9 @@
               "desc_en": "Weekly curated synthesis of frontier papers, industry reports, and AI policy",
               "desc_zh": "Anthropic 联创主理的全球重磅 AI 论文、报告与治理周刊",
               "rss": "https://importai.substack.com/feed",
-              "rss_title": "Import AI (Jack Clark)"
+              "rss_title": "Import AI (Jack Clark)",
+              "lite": true,
+              "rss_lite": true
             },
             {
               "name_en": "Simon Willison's Weblog",
@@ -1460,22 +1593,22 @@
               "desc_en": "Rare, foundational technical essays on neural networks and LLM systems",
               "desc_zh": "低频但篇篇经典的神经网络与大模型深度技术长文",
               "rss": "https://karpathy.github.io/feed.xml",
-              "rss_title": "Andrej Karpathy Blog"
+              "rss_title": "Andrej Karpathy Blog",
+              "lite": true,
+              "rss_lite": true
             },
             {
               "name_en": "Chip Huyen Blog",
               "name_zh": "Chip Huyen 博客",
               "url": "https://huyenchip.com/",
               "desc_en": "Authoritative deep dives on AI engineering, production systems, and evals",
-              "desc_zh": "AI 工程化、生产系统架构与评测经典深度博客",
-              "rss": "https://huyenchip.com/feed.xml",
-              "rss_title": "Chip Huyen Blog"
+              "desc_zh": "AI 工程化、生产系统架构与评测经典深度博客"
             }
           ]
         },
         {
-          "name_en": "Safety, Alignment & Policy",
-          "name_zh": "安全、对齐与政策",
+          "name_en": "Safety, Interpretability & Geopolitics",
+          "name_zh": "安全评测、可解释性与出口管制",
           "items": [
             {
               "name_en": "METR",
@@ -1484,14 +1617,58 @@
               "desc_en": "Independent research org evaluating frontier autonomous capabilities & risks",
               "desc_zh": "前沿模型自主能力与风险评测独立研究机构",
               "rss": "https://metr.org/blog/rss.xml",
-              "rss_title": "METR Blog"
+              "rss_title": "METR Blog",
+              "lite": true,
+              "rss_lite": true
             },
             {
-              "name_en": "METR Frontier Safety Policies",
-              "name_zh": "METR 前沿 AI 安全政策对比",
-              "url": "https://metr.org/common-elements",
-              "desc_en": "Side-by-side comparison of frontier lab Responsible Scaling Policies",
-              "desc_zh": "各大前沿实验室 Responsible Scaling Policy 横向对比"
+              "name_en": "UK AI Security Institute (AISI)",
+              "name_zh": "英国 AI 安全研究所（UK AISI）",
+              "url": "https://www.aisi.gov.uk/",
+              "desc_en": "Leading national AI security institute conducting frontier model evaluations and Inspect AI testing",
+              "desc_zh": "全球技术实力领先的国家级 AI 安全机构，主导前沿模型安全红队评测与 Inspect AI 框架",
+              "lite": true
+            },
+            {
+              "name_en": "Anthropic Transformer Circuits",
+              "name_zh": "Anthropic Transformer Circuits（可解释性）",
+              "url": "https://transformer-circuits.pub/",
+              "desc_en": "Premier mechanistic interpretability research hub dissecting internal circuits of frontier models",
+              "desc_zh": "机制可解释性全球头号科研阵地，致力于打开大模型黑盒与解析内部回路",
+              "lite": true
+            },
+            {
+              "name_en": "OpenAI Safety & Alignment",
+              "name_zh": "OpenAI 安全与对齐框架",
+              "url": "https://openai.com/safety-alignment/",
+              "desc_en": "Official hub for OpenAI Preparedness Framework, red-teaming, and frontier model system cards",
+              "desc_zh": "OpenAI 官方安全框架（Preparedness）、红队测试与前沿模型系统卡发布入口",
+              "lite": true
+            },
+            {
+              "name_en": "CSET (Georgetown)",
+              "name_zh": "乔治城大学 CSET（芯片出口管制与政策）",
+              "url": "https://cset.georgetown.edu/",
+              "desc_en": "Non-partisan research center tracking AI geopolitics, US-China chip competition, and export controls",
+              "desc_zh": "权威无党派研究机构，深度追踪中美 AI 算力博弈、半导体出口管制与安全治理政策",
+              "rss": "https://cset.georgetown.edu/feed/",
+              "rss_title": "CSET Georgetown",
+              "lite": true,
+              "rss_lite": true
+            },
+            {
+              "name_en": "Apollo Research",
+              "name_zh": "Apollo Research",
+              "url": "https://www.apolloresearch.ai/",
+              "desc_en": "Independent evaluation org specializing in frontier model deception, scheming, and loss-of-control audits",
+              "desc_zh": "专注前沿模型“策略性欺骗 / 图谋（Scheming）”与自主失控风险红队评测的独立机构"
+            },
+            {
+              "name_en": "OWASP GenAI / LLM Top 10",
+              "name_zh": "OWASP GenAI / LLM 安全红宝书",
+              "url": "https://genai.owasp.org/",
+              "desc_en": "Practical security standards for LLM and agentic apps covering prompt injection and tool misuse",
+              "desc_zh": "面向开发与企业落地的 LLM 与 Agent 工程安全清单（提示词注入、权限越界防护）"
             }
           ]
         }
@@ -1563,6 +1740,16 @@
           "role_zh": "前 OpenAI 治理研究员，AI 长期趋势与安全推演代表人物"
         }
       ]
+    }
+  ],
+  "watchlist": [
+    {
+      "name_en": "AI Datacenter Nuclear & Grid Power Deals",
+      "name_zh": "AI 数据中心核电与电网扩容协议追踪",
+      "category_id": "08",
+      "added_quarter": "2026-Q4",
+      "reason_zh": "观察池样例：跟踪是否出现值得单独纳入的权威独立能源数据追踪站（当前由 IEA 与 SemiAnalysis 覆盖）。",
+      "reason_en": "Watchlist example: monitoring whether a dedicated independent AI-power tracker warrants inclusion beyond IEA & SemiAnalysis."
     }
   ]
 }

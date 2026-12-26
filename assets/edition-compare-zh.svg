@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 284" width="960" height="284" role="img" aria-label="Lite vs Full Edition Comparison">
+  <defs>
+    <filter id="edShadow" x="-4%" y="-6%" width="108%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="960" height="284" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.6"/>
+  <text x="24" y="29" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13.5" font-weight="800" fill="#334155">我该选哪个版本？ ·  一份 catalog.json 同步产出双版本</text>
+
+  <!-- Left Card: Lite Observer -->
+  <g transform="translate(20,42)" filter="url(#edShadow)">
+    <rect width="452" height="176" rx="12" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"/>
+    <rect x="0" y="0" width="452" height="44" rx="12" fill="#F5F3FF"/>
+    <rect x="0" y="30" width="452" height="14" fill="#F5F3FF"/>
+    <text x="16" y="28" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="16.5" font-weight="800" fill="#5B21B6">★ 精简观察版（Lite）</text>
+    <rect x="218" y="10" width="222" height="24" rx="12" fill="#7C3AED"/>
+    <text x="329" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.8" font-weight="700" fill="#FFFFFF">79 书签 · 17 RSS · 0 代码库</text>
+    <text x="16" y="70" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#0F172A">适合人群：价值投资者 · 跨界决策者 · 非技术背景观察者</text>
+    <line x1="16" y1="84" x2="436" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="16" y="108" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="500" fill="#334155">✓ 聚焦产业格局、物理瓶颈（光刻 / 封装 / HBM / 电力）与主力工具</text>
+    <text x="16" y="133" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="500" fill="#334155">✓ 独立文件夹（AI 精简观察版）与 AI Lite RSS 分组，导入零冲突</text>
+    <text x="16" y="158" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="500" fill="#64748B">✕ 彻底剔除底层代码库、推理引擎源码、SDK 框架与开发细节</text>
+  </g>
+
+  <!-- Right Card: Full Landscape -->
+  <g transform="translate(488,42)" filter="url(#edShadow)">
+    <rect width="452" height="176" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+    <rect x="0" y="0" width="452" height="44" rx="12" fill="#ECFDF5"/>
+    <rect x="0" y="30" width="452" height="14" fill="#ECFDF5"/>
+    <text x="16" y="28" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="16.5" font-weight="800" fill="#047857">全景完整版（Full）</text>
+    <rect x="226" y="10" width="214" height="24" rx="12" fill="#059669"/>
+    <text x="333" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.8" font-weight="700" fill="#FFFFFF">143 书签 · 22 RSS · 9 雷达</text>
+    <text x="16" y="70" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#0F172A">适合人群：AI 研究者 · 一线开发者 · 底层系统工程师</text>
+    <line x1="16" y1="84" x2="436" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="16" y="108" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="500" fill="#334155">✓ 包含全部精简版内容 + 推理引擎（vLLM / SGLang / KV Cache）</text>
+    <text x="16" y="133" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="500" fill="#334155">✓ 完整覆盖 PyTorch、训练栈、开源 Agent、AI4S 研究所与工程安全</text>
+    <text x="16" y="158" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="500" fill="#334155">✓ 附带 9 个细分领域 GitHub 雷达，仍严守总量上限拒绝大杂烩</text>
+  </g>
+
+  <!-- Shared Bottom Backbone Bar -->
+  <rect x="20" y="232" width="920" height="36" rx="10" fill="#0F172A"/>
+  <text x="480" y="255" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" fill="#E2E8F0">双版共用主动底座：44 位 X 核心大脑共振网  +  任意 AI 自动简报（Gemini Scheduled Actions · ChatGPT Tasks · Meta Muse · Antigravity）</text>
+</svg>

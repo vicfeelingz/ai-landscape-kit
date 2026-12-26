@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <opml version="2.0">
   <head>
-    <title>AI Landscape Kit - Standard RSS Feeds</title>
+    <title>AI Landscape Radar - Full Standard RSS Feeds</title>
   </head>
   <body>
     <outline text="AI / 01 Foundation Models &amp; Labs" title="AI / 01 Foundation Models &amp; Labs">
@@ -35,8 +35,8 @@
       <outline type="rss" text="Import AI (Jack Clark)" title="Import AI (Jack Clark)" xmlUrl="https://importai.substack.com/feed" htmlUrl="https://importai.substack.com/" />
       <outline type="rss" text="Simon Willison's Weblog" title="Simon Willison's Weblog" xmlUrl="https://simonwillison.net/atom/everything/" htmlUrl="https://simonwillison.net/" />
       <outline type="rss" text="Andrej Karpathy Blog" title="Andrej Karpathy Blog" xmlUrl="https://karpathy.github.io/feed.xml" htmlUrl="https://karpathy.github.io/" />
-      <outline type="rss" text="Chip Huyen Blog" title="Chip Huyen Blog" xmlUrl="https://huyenchip.com/feed.xml" htmlUrl="https://huyenchip.com/" />
       <outline type="rss" text="METR Blog" title="METR Blog" xmlUrl="https://metr.org/blog/rss.xml" htmlUrl="https://metr.org/" />
+      <outline type="rss" text="CSET Georgetown" title="CSET Georgetown" xmlUrl="https://cset.georgetown.edu/feed/" htmlUrl="https://cset.georgetown.edu/" />
     </outline>
   </body>
 </opml>

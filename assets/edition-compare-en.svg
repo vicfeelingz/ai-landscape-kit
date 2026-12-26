@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 284" width="960" height="284" role="img" aria-label="Lite vs Full Edition Comparison">
+  <defs>
+    <filter id="edShadow" x="-4%" y="-6%" width="108%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="960" height="284" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.6"/>
+  <text x="24" y="29" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13.5" font-weight="800" fill="#334155">WHICH EDITION FITS YOU?  ·  ONE catalog.json → TWO PROFILES</text>
+
+  <!-- Left Card: Lite Observer -->
+  <g transform="translate(20,42)" filter="url(#edShadow)">
+    <rect width="452" height="176" rx="12" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"/>
+    <rect x="0" y="0" width="452" height="44" rx="12" fill="#F5F3FF"/>
+    <rect x="0" y="30" width="452" height="14" fill="#F5F3FF"/>
+    <text x="16" y="28" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16.5" font-weight="800" fill="#5B21B6">★ Lite Observer Edition</text>
+    <rect x="218" y="10" width="222" height="24" rx="12" fill="#7C3AED"/>
+    <text x="329" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.8" font-weight="700" fill="#FFFFFF">79 Bookmarks · 17 RSS · 0 Code Repos</text>
+    <text x="16" y="70" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#0F172A">For: Value Investors · Decision-Makers · Non-Coding Observers</text>
+    <line x1="16" y1="84" x2="436" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="16" y="108" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="500" fill="#334155">✓ Focuses on industry structure, physical bottlenecks &amp; top AI tools</text>
+    <text x="16" y="133" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="500" fill="#334155">✓ Isolated bookmark folder (AI (Lite)) &amp; AI Lite RSS prefix</text>
+    <text x="16" y="158" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="500" fill="#64748B">✕ Strips raw GitHub repos, SDK frameworks &amp; engineering minutiae</text>
+  </g>
+
+  <!-- Right Card: Full Landscape -->
+  <g transform="translate(488,42)" filter="url(#edShadow)">
+    <rect width="452" height="176" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+    <rect x="0" y="0" width="452" height="44" rx="12" fill="#ECFDF5"/>
+    <rect x="0" y="30" width="452" height="14" fill="#ECFDF5"/>
+    <text x="16" y="28" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="16.5" font-weight="800" fill="#047857">Full Landscape Edition</text>
+    <rect x="226" y="10" width="214" height="24" rx="12" fill="#059669"/>
+    <text x="333" y="26" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10.8" font-weight="700" fill="#FFFFFF">143 Bookmarks · 22 RSS · 9 Radars</text>
+    <text x="16" y="70" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#0F172A">For: AI Researchers · Developers · Infrastructure Engineers</text>
+    <line x1="16" y1="84" x2="436" y2="84" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="16" y="108" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="500" fill="#334155">✓ Everything in Lite + vLLM / SGLang / KV Cache / llama.cpp</text>
+    <text x="16" y="133" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="500" fill="#334155">✓ Covers PyTorch, training stacks, open agents, AI4S &amp; app security</text>
+    <text x="16" y="158" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="500" fill="#334155">✓ Includes 9 GitHub domain radars while enforcing strict SOP caps</text>
+  </g>
+
+  <!-- Shared Bottom Backbone Bar -->
+  <rect x="20" y="232" width="920" height="36" rx="10" fill="#0F172A"/>
+  <text x="480" y="255" text-anchor="middle" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="#E2E8F0">Shared Backbone: 44-Person X Resonance Net  +  Model-Agnostic Briefings (Gemini Scheduled Actions · ChatGPT Tasks · Muse · Antigravity)</text>
+</svg>

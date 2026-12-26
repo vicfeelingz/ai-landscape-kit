@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 436" width="960" height="436" role="img" aria-label="8 Quarterly Signal Indicators Dashboard">
+  <defs>
+    <filter id="sigShadow" x="-4%" y="-6%" width="108%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="960" height="436" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.8"/>
+  <rect x="1" y="1" width="958" height="44" rx="13" fill="#0F172A"/>
+  <circle cx="24" cy="23" r="5" fill="#F87171"/>
+  <circle cx="40" cy="23" r="5" fill="#FBBF24"/>
+  <circle cx="56" cy="23" r="5" fill="#34D399"/>
+  <text x="76" y="28" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">ai-landscape-radar // 8 大季度观察指标仪表盘</text>
+  <rect x="676" y="10" width="264" height="25" rx="12.5" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
+  <text x="808" y="27" text-anchor="middle" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="11" font-weight="700" fill="#7DD3FC">解决「看什么」 · 季度复盘核心坐标</text>
+
+  <text x="24" y="74" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#047857">硬底座（价值投资守底） ·  物理瓶颈、互联与资本经济学</text>
+  <text x="24" y="260" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="13" font-weight="800" fill="#5B21B6">上层格局（超级智能进取） ·  能力跃迁、渗透率与地缘安全红线</text>
+  <g transform="translate(24,88)" filter="url(#sigShadow)">
+    <rect width="219" height="142" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+    <rect x="0" y="0" width="219" height="34" rx="10" fill="#ECFDF5"/>
+    <rect x="0" y="22" width="219" height="12" fill="#ECFDF5"/>
+    <rect x="10" y="7" width="28" height="20" rx="5" fill="#059669"/>
+    <text x="24" y="21" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="900" fill="#FFFFFF">01</text>
+    <text x="46" y="22" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#0F172A">物理制造瓶颈</text>
+    <text x="12" y="54" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#059669">CoWoS · EUV 光刻 · HBM · 电力</text>
+    <text x="12" y="78" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#334155">哪一环是本季最紧硬约束？</text>
+    <line x1="12" y1="100" x2="207" y2="100" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="12" y="122" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">TSMC · ASML · SK hynix · IEA</text>
+  </g>
+  <g transform="translate(255,88)" filter="url(#sigShadow)">
+    <rect width="219" height="142" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+    <rect x="0" y="0" width="219" height="34" rx="10" fill="#ECFDF5"/>
+    <rect x="0" y="22" width="219" height="12" fill="#ECFDF5"/>
+    <rect x="10" y="7" width="28" height="20" rx="5" fill="#059669"/>
+    <text x="24" y="21" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="900" fill="#FFFFFF">02</text>
+    <text x="46" y="22" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#0F172A">集群互联与系统</text>
+    <text x="12" y="54" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#059669">以太网 / 光互联 · 推理引擎</text>
+    <text x="12" y="78" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#334155">网络与 KV Cache 如何降本增效？</text>
+    <line x1="12" y1="100" x2="207" y2="100" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="12" y="122" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">UEC · NVIDIA · vLLM / SGLang</text>
+  </g>
+  <g transform="translate(486,88)" filter="url(#sigShadow)">
+    <rect width="219" height="142" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+    <rect x="0" y="0" width="219" height="34" rx="10" fill="#ECFDF5"/>
+    <rect x="0" y="22" width="219" height="12" fill="#ECFDF5"/>
+    <rect x="10" y="7" width="28" height="20" rx="5" fill="#059669"/>
+    <text x="24" y="21" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="900" fill="#FFFFFF">03</text>
+    <text x="46" y="22" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#0F172A">算力规模与 Capex</text>
+    <text x="12" y="54" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#059669">训练斜率 · 云厂开支 vs 营收</text>
+    <text x="12" y="78" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#334155">资本开支与商业营收剪刀差</text>
+    <line x1="12" y1="100" x2="207" y2="100" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="12" y="122" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">Epoch AI · SemiAnalysis</text>
+  </g>
+  <g transform="translate(717,88)" filter="url(#sigShadow)">
+    <rect width="219" height="142" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+    <rect x="0" y="0" width="219" height="34" rx="10" fill="#ECFDF5"/>
+    <rect x="0" y="22" width="219" height="12" fill="#ECFDF5"/>
+    <rect x="10" y="7" width="28" height="20" rx="5" fill="#059669"/>
+    <text x="24" y="21" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="900" fill="#FFFFFF">04</text>
+    <text x="46" y="22" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#0F172A">推理经济学</text>
+    <text x="12" y="54" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#059669">单位 Token 成本 · 开源追平</text>
+    <text x="12" y="78" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#334155">同等智能成本是否继续断崖下跌？</text>
+    <line x1="12" y1="100" x2="207" y2="100" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="12" y="122" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">Artificial Analysis · DeepSeek/Qwen</text>
+  </g>
+  <g transform="translate(24,274)" filter="url(#sigShadow)">
+    <rect width="219" height="142" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+    <rect x="0" y="0" width="219" height="34" rx="10" fill="#F5F3FF"/>
+    <rect x="0" y="22" width="219" height="12" fill="#F5F3FF"/>
+    <rect x="10" y="7" width="28" height="20" rx="5" fill="#6D28D9"/>
+    <text x="24" y="21" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="900" fill="#FFFFFF">05</text>
+    <text x="46" y="22" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#0F172A">能力前沿跃迁</text>
+    <text x="12" y="54" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#6D28D9">METR 自主时长 · 数学与 AI4S</text>
+    <text x="12" y="78" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#334155">自主执行与硬科学是否非线性突破？</text>
+    <line x1="12" y1="100" x2="207" y2="100" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="12" y="122" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">METR · 三巨头 Science · SWE-bench</text>
+  </g>
+  <g transform="translate(255,274)" filter="url(#sigShadow)">
+    <rect width="219" height="142" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+    <rect x="0" y="0" width="219" height="34" rx="10" fill="#F0F9FF"/>
+    <rect x="0" y="22" width="219" height="12" fill="#F0F9FF"/>
+    <rect x="10" y="7" width="28" height="20" rx="5" fill="#0284C7"/>
+    <text x="24" y="21" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="900" fill="#FFFFFF">06</text>
+    <text x="46" y="22" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#0F172A">产品与 Agent 渗透</text>
+    <text x="12" y="54" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#0284C7">工作台与自主 Agent 真实留存</text>
+    <text x="12" y="78" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#334155">付费意愿与工作流真实替代率</text>
+    <line x1="12" y1="100" x2="207" y2="100" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="12" y="122" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">03 板块一手体感 · Import AI</text>
+  </g>
+  <g transform="translate(486,274)" filter="url(#sigShadow)">
+    <rect width="219" height="142" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+    <rect x="0" y="0" width="219" height="34" rx="10" fill="#FFFBEB"/>
+    <rect x="0" y="22" width="219" height="12" fill="#FFFBEB"/>
+    <rect x="10" y="7" width="28" height="20" rx="5" fill="#B45309"/>
+    <text x="24" y="21" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="900" fill="#FFFFFF">07</text>
+    <text x="46" y="22" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#0F172A">中美格局与管制</text>
+    <text x="12" y="54" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#B45309">模型代差 · 国产算力 · 出口管制</text>
+    <text x="12" y="78" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#334155">芯片禁令与昇腾超节点进展</text>
+    <line x1="12" y1="100" x2="207" y2="100" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="12" y="122" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">CSET · 华为昇腾 · SemiAnalysis</text>
+  </g>
+  <g transform="translate(717,274)" filter="url(#sigShadow)">
+    <rect width="219" height="142" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+    <rect x="0" y="0" width="219" height="34" rx="10" fill="#FFFBEB"/>
+    <rect x="0" y="22" width="219" height="12" fill="#FFFBEB"/>
+    <rect x="10" y="7" width="28" height="20" rx="5" fill="#B45309"/>
+    <text x="24" y="21" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="900" fill="#FFFFFF">08</text>
+    <text x="46" y="22" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="14" font-weight="800" fill="#0F172A">安全与监管红线</text>
+    <text x="12" y="54" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" fill="#B45309">Agent 攻防 · 可解释性 · 官方评测</text>
+    <text x="12" y="78" font-family="'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif" font-size="11.5" font-weight="500" fill="#334155">安全事件与 UK AISI 监管动向</text>
+    <line x1="12" y1="100" x2="207" y2="100" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="12" y="122" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace" font-size="10" font-weight="600" fill="#64748B">UK AISI · METR · Circuits · OAI</text>
+  </g>
+</svg>
