@@ -11,42 +11,62 @@
       <outline type="rss" text="Noam Brown (@polynoamial)" title="Noam Brown (@polynoamial)" xmlUrl="https://rsshub.app/twitter/user/polynoamial" htmlUrl="https://x.com/polynoamial" />
       <outline type="rss" text="Amanda Askell (@AmandaAskell)" title="Amanda Askell (@AmandaAskell)" xmlUrl="https://rsshub.app/twitter/user/AmandaAskell" htmlUrl="https://x.com/AmandaAskell" />
       <outline type="rss" text="Junyang Lin (@JustinLin610)" title="Junyang Lin (@JustinLin610)" xmlUrl="https://rsshub.app/twitter/user/JustinLin610" htmlUrl="https://x.com/JustinLin610" />
+      <outline type="rss" text="Mark Chen (@markchen90)" title="Mark Chen (@markchen90)" xmlUrl="https://rsshub.app/twitter/user/markchen90" htmlUrl="https://x.com/markchen90" />
+      <outline type="rss" text="Jakub Pachocki (@merettm)" title="Jakub Pachocki (@merettm)" xmlUrl="https://rsshub.app/twitter/user/merettm" htmlUrl="https://x.com/merettm" />
+      <outline type="rss" text="Jie Tang (@jietang)" title="Jie Tang (@jietang)" xmlUrl="https://rsshub.app/twitter/user/jietang" htmlUrl="https://x.com/jietang" />
+      <outline type="rss" text="Alexandr Wang (@alexandr_wang)" title="Alexandr Wang (@alexandr_wang)" xmlUrl="https://rsshub.app/twitter/user/alexandr_wang" htmlUrl="https://x.com/alexandr_wang" />
     </outline>
     <outline text="AI / 02 Benchmarks, Evals &amp; Methodology" title="AI / 02 Benchmarks, Evals &amp; Methodology">
       <outline type="rss" text="Nathan Lambert (@natolambert)" title="Nathan Lambert (@natolambert)" xmlUrl="https://rsshub.app/twitter/user/natolambert" htmlUrl="https://x.com/natolambert" />
+      <outline type="rss" text="François Chollet (@fchollet)" title="François Chollet (@fchollet)" xmlUrl="https://rsshub.app/twitter/user/fchollet" htmlUrl="https://x.com/fchollet" />
+      <outline type="rss" text="Anastasios Angelopoulos (@ml_angelopoulos)" title="Anastasios Angelopoulos (@ml_angelopoulos)" xmlUrl="https://rsshub.app/twitter/user/ml_angelopoulos" htmlUrl="https://x.com/ml_angelopoulos" />
     </outline>
     <outline text="AI / 03 Assistants &amp; Agents" title="AI / 03 Assistants &amp; Agents">
       <outline type="rss" text="Boris Cherny (@bcherny)" title="Boris Cherny (@bcherny)" xmlUrl="https://rsshub.app/twitter/user/bcherny" htmlUrl="https://x.com/bcherny" />
       <outline type="rss" text="Harrison Chase (@hwchase17)" title="Harrison Chase (@hwchase17)" xmlUrl="https://rsshub.app/twitter/user/hwchase17" htmlUrl="https://x.com/hwchase17" />
       <outline type="rss" text="Nous Research (@NousResearch)" title="Nous Research (@NousResearch)" xmlUrl="https://rsshub.app/twitter/user/NousResearch" htmlUrl="https://x.com/NousResearch" />
+      <outline type="rss" text="Tibo (@thsottiaux)" title="Tibo (@thsottiaux)" xmlUrl="https://rsshub.app/twitter/user/thsottiaux" htmlUrl="https://x.com/thsottiaux" />
+      <outline type="rss" text="Varun Mohan (@_mohansolo)" title="Varun Mohan (@_mohansolo)" xmlUrl="https://rsshub.app/twitter/user/_mohansolo" htmlUrl="https://x.com/_mohansolo" />
     </outline>
     <outline text="AI / 04 Multimodal &amp; Creative Generation" title="AI / 04 Multimodal &amp; Creative Generation">
       <outline type="rss" text="Cristóbal Valenzuela (@c_valenzuelab)" title="Cristóbal Valenzuela (@c_valenzuelab)" xmlUrl="https://rsshub.app/twitter/user/c_valenzuelab" htmlUrl="https://x.com/c_valenzuelab" />
+      <outline type="rss" text="Robin Rombach (@robrombach)" title="Robin Rombach (@robrombach)" xmlUrl="https://rsshub.app/twitter/user/robrombach" htmlUrl="https://x.com/robrombach" />
     </outline>
     <outline text="AI / 05 World Models &amp; Embodied AI" title="AI / 05 World Models &amp; Embodied AI">
       <outline type="rss" text="Yann LeCun (@ylecun)" title="Yann LeCun (@ylecun)" xmlUrl="https://rsshub.app/twitter/user/ylecun" htmlUrl="https://x.com/ylecun" />
       <outline type="rss" text="Fei-Fei Li (@drfeifei)" title="Fei-Fei Li (@drfeifei)" xmlUrl="https://rsshub.app/twitter/user/drfeifei" htmlUrl="https://x.com/drfeifei" />
       <outline type="rss" text="Jim Fan (@DrJimFan)" title="Jim Fan (@DrJimFan)" xmlUrl="https://rsshub.app/twitter/user/DrJimFan" htmlUrl="https://x.com/DrJimFan" />
+      <outline type="rss" text="Sergey Levine (@svlevine)" title="Sergey Levine (@svlevine)" xmlUrl="https://rsshub.app/twitter/user/svlevine" htmlUrl="https://x.com/svlevine" />
+      <outline type="rss" text="Alex Kendall (@alexgkendall)" title="Alex Kendall (@alexgkendall)" xmlUrl="https://rsshub.app/twitter/user/alexgkendall" htmlUrl="https://x.com/alexgkendall" />
     </outline>
     <outline text="AI / 06 AI for Science" title="AI / 06 AI for Science">
       <outline type="rss" text="Google DeepMind (@GoogleDeepMind)" title="Google DeepMind (@GoogleDeepMind)" xmlUrl="https://rsshub.app/twitter/user/GoogleDeepMind" htmlUrl="https://x.com/GoogleDeepMind" />
+      <outline type="rss" text="Alex Rives (@alexrives)" title="Alex Rives (@alexrives)" xmlUrl="https://rsshub.app/twitter/user/alexrives" htmlUrl="https://x.com/alexrives" />
     </outline>
     <outline text="AI / 07 Open Source, Data &amp; Dev Stack" title="AI / 07 Open Source, Data &amp; Dev Stack">
       <outline type="rss" text="Andrej Karpathy (@karpathy)" title="Andrej Karpathy (@karpathy)" xmlUrl="https://rsshub.app/twitter/user/karpathy" htmlUrl="https://x.com/karpathy" />
       <outline type="rss" text="Clem Delangue (@ClementDelangue)" title="Clem Delangue (@ClementDelangue)" xmlUrl="https://rsshub.app/twitter/user/ClementDelangue" htmlUrl="https://x.com/ClementDelangue" />
       <outline type="rss" text="Simon Willison (@simonw)" title="Simon Willison (@simonw)" xmlUrl="https://rsshub.app/twitter/user/simonw" htmlUrl="https://x.com/simonw" />
+      <outline type="rss" text="Leandro von Werra (@lvwerra)" title="Leandro von Werra (@lvwerra)" xmlUrl="https://rsshub.app/twitter/user/lvwerra" htmlUrl="https://x.com/lvwerra" />
+      <outline type="rss" text="Tri Dao (@tri_dao)" title="Tri Dao (@tri_dao)" xmlUrl="https://rsshub.app/twitter/user/tri_dao" htmlUrl="https://x.com/tri_dao" />
     </outline>
     <outline text="AI / 08 Compute, Chips &amp; Infrastructure" title="AI / 08 Compute, Chips &amp; Infrastructure">
       <outline type="rss" text="Dylan Patel (@dylan522p)" title="Dylan Patel (@dylan522p)" xmlUrl="https://rsshub.app/twitter/user/dylan522p" htmlUrl="https://x.com/dylan522p" />
+      <outline type="rss" text="Horace He (@cHHillee)" title="Horace He (@cHHillee)" xmlUrl="https://rsshub.app/twitter/user/cHHillee" htmlUrl="https://x.com/cHHillee" />
     </outline>
     <outline text="AI / 09 Research &amp; Landmark Papers" title="AI / 09 Research &amp; Landmark Papers">
       <outline type="rss" text="Sebastian Raschka (@rasbt)" title="Sebastian Raschka (@rasbt)" xmlUrl="https://rsshub.app/twitter/user/rasbt" htmlUrl="https://x.com/rasbt" />
       <outline type="rss" text="AK (Daily Papers) (@_akhaliq)" title="AK (Daily Papers) (@_akhaliq)" xmlUrl="https://rsshub.app/twitter/user/_akhaliq" htmlUrl="https://x.com/_akhaliq" />
+      <outline type="rss" text="Chris Olah (@ch402)" title="Chris Olah (@ch402)" xmlUrl="https://rsshub.app/twitter/user/ch402" htmlUrl="https://x.com/ch402" />
+      <outline type="rss" text="Andrew Ng (@AndrewYNg)" title="Andrew Ng (@AndrewYNg)" xmlUrl="https://rsshub.app/twitter/user/AndrewYNg" htmlUrl="https://x.com/AndrewYNg" />
     </outline>
     <outline text="AI / 10 Industry, Safety &amp; Governance" title="AI / 10 Industry, Safety &amp; Governance">
       <outline type="rss" text="Ethan Mollick (@emollick)" title="Ethan Mollick (@emollick)" xmlUrl="https://rsshub.app/twitter/user/emollick" htmlUrl="https://x.com/emollick" />
       <outline type="rss" text="Jack Clark (@jackclarkSF)" title="Jack Clark (@jackclarkSF)" xmlUrl="https://rsshub.app/twitter/user/jackclarkSF" htmlUrl="https://x.com/jackclarkSF" />
       <outline type="rss" text="Lilian Weng (@lilianweng)" title="Lilian Weng (@lilianweng)" xmlUrl="https://rsshub.app/twitter/user/lilianweng" htmlUrl="https://x.com/lilianweng" />
+      <outline type="rss" text="Geoffrey Hinton (@geoffreyhinton)" title="Geoffrey Hinton (@geoffreyhinton)" xmlUrl="https://rsshub.app/twitter/user/geoffreyhinton" htmlUrl="https://x.com/geoffreyhinton" />
+      <outline type="rss" text="Sam McCandlish (@Sam_McCandlish)" title="Sam McCandlish (@Sam_McCandlish)" xmlUrl="https://rsshub.app/twitter/user/Sam_McCandlish" htmlUrl="https://x.com/Sam_McCandlish" />
+      <outline type="rss" text="Daniel Kokotajlo (@DKokotajlo)" title="Daniel Kokotajlo (@DKokotajlo)" xmlUrl="https://rsshub.app/twitter/user/DKokotajlo" htmlUrl="https://x.com/DKokotajlo" />
     </outline>
   </body>
 </opml>
