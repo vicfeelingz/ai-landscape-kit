@@ -10,6 +10,9 @@
   <a href="https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/bookmarks.zh-CN.html"><img src="https://github.com/user-attachments/assets/e2410268-d787-426f-9016-d59c2da80f18" alt="直接下载中文书签" height="38" /></a>&nbsp;
   <a href="https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds.opml"><img src="https://github.com/user-attachments/assets/48977211-5fbe-4943-8500-28596890201d" alt="Download RSS OPML" height="38" /></a>
 </p>
+<p align="center">
+  🐦 <strong>Free 1-Click X List (44 Frontline AI Minds, Zero Algorithm Noise):</strong> <a href="https://x.com/i/lists/2136756696055980509"><strong>Open AI Landscape Core on X ➔</strong></a>
+</p>
 
 > A curated, high-signal starter kit for the AI landscape: one catalog.json generates browser bookmarks (bookmarks.html), RSS feeds (feeds.opml), and bilingual landscape docs.
 
@@ -34,11 +37,13 @@ Currently curated: **10 categories** · **111 primary entries** · **19 standard
    - Open your browser's Bookmark Manager (`Ctrl+Shift+O` on Windows / `Cmd+Option+B` on Mac) -> **Import Bookmarks** -> choose the downloaded `.html` file.
    - **Safe Updates**: Importing never touches your other bookmarks, but browsers append rather than replace. Keep this kit in its own `AI` folder; when upgrading to a new version, delete the old `AI` folder first, then re-import to avoid duplicates.
 2. **One-Click Download & Import RSS Feeds (Zero Inbox Clutter)**:
-   - **Standard RSS (works in every reader)**: [**`feeds.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds.opml) — official lab blogs, top tech blogs & open-source GitHub Releases (grouped under `AI / ...`).
-   - **Optional X / Key People Pack (for Folo / RSSHub)**: [**`feeds-x-folo.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds-x-folo.opml) — follow 44 frontline AI researchers & builders inside Folo without touching your X account or algorithmic feeds.
-   - In any RSS reader (Folo, NetNewsWire, Inoreader, Feedly, FreshRSS), choose **Import OPML** -> select the downloaded `.opml` file.
+   - **Standard RSS (100% free, works in every reader)**: [**`feeds.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds.opml) — official lab blogs, top tech blogs & open-source GitHub Releases (grouped under `AI / ...`).
+   - In any RSS reader (Folo, NetNewsWire, Inoreader, Feedly, FreshRSS), choose **Import OPML** -> select `feeds.opml`.
    - **Safe Updates**: Most RSS readers automatically deduplicate by feed URL on re-import (and won't touch your other folders), though removed feeds need manual unsubscribing.
-3. **Customize Locally**:
+3. **Follow 44 Frontline AI Key People on X (100% Free, Zero Algorithm Noise)**:
+   - **Recommended (Free for everyone)**: Open & follow our curated public X List [**AI Landscape Core (44 People)**](https://x.com/i/lists/2136756696055980509) — chronological timeline, no algorithmic For You noise, no need to follow accounts one by one.
+   - **Optional (Folo Paid / Self-Hosted RSSHub)**: Download [**`feeds-x-folo.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds-x-folo.opml) *(note: subscribing to X routes in Folo requires a Basic paid plan or a self-hosted RSSHub instance)*.
+4. **Customize Locally**:
    - Edit [`catalog.json`](./catalog.json) and run `python build.py`.
 
 ---
