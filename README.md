@@ -13,7 +13,7 @@
 
 > A curated, high-signal starter kit for the AI landscape: one catalog.json generates browser bookmarks (bookmarks.html), RSS feeds (feeds.opml), and bilingual landscape docs.
 
-Currently curated: **10 categories** · **111 primary entries** · **14 high-signal RSS feeds** · **9 community radars**.
+Currently curated: **10 categories** · **111 primary entries** · **19 standard RSS feeds** · **24 key people on X** · **9 community radars**.
 
 ## AI Landscape Map
 
@@ -34,8 +34,9 @@ Currently curated: **10 categories** · **111 primary entries** · **14 high-sig
    - Open your browser's Bookmark Manager (`Ctrl+Shift+O` on Windows / `Cmd+Option+B` on Mac) -> **Import Bookmarks** -> choose the downloaded `.html` file.
    - **Safe Updates**: Importing never touches your other bookmarks, but browsers append rather than replace. Keep this kit in its own `AI` folder; when upgrading to a new version, delete the old `AI` folder first, then re-import to avoid duplicates.
 2. **One-Click Download & Import RSS Feeds (Zero Inbox Clutter)**:
-   - Click to download directly: [**`feeds.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds.opml).
-   - In any RSS reader (Folo, NetNewsWire, Inoreader, Feedly, FreshRSS), choose **Import OPML** -> select `feeds.opml`.
+   - **Standard RSS (works in every reader)**: [**`feeds.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds.opml) — official lab blogs, top tech blogs & open-source GitHub Releases (grouped under `AI / ...`).
+   - **Optional X / Key People Pack (for Folo / RSSHub)**: [**`feeds-x-folo.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds-x-folo.opml) — follow 24 frontline AI researchers & builders inside Folo without touching your X account or algorithmic feeds.
+   - In any RSS reader (Folo, NetNewsWire, Inoreader, Feedly, FreshRSS), choose **Import OPML** -> select the downloaded `.opml` file.
    - **Safe Updates**: Most RSS readers automatically deduplicate by feed URL on re-import (and won't touch your other folders), though removed feeds need manual unsubscribing.
 3. **Customize Locally**:
    - Edit [`catalog.json`](./catalog.json) and run `python build.py`.
@@ -71,6 +72,14 @@ _The primary source of frontier intelligence: major foundation model labs and th
 | [Amazon Nova](https://nova.amazon.com/) | Amazon multimodal foundation model family on AWS | — |
 | [SSI (Safe Superintelligence)](https://ssi.inc/) | Focused superintelligence lab co-founded by Ilya Sutskever | — |
 
+**👤 Key People to Follow (X)**
+- **[Demis Hassabis](https://x.com/demishassabis)** (`@demishassabis`): CEO & Co-Founder, Google DeepMind
+- **[Jeff Dean](https://x.com/JeffDean)** (`@JeffDean`): Chief Scientist, Google DeepMind & Google Research
+- **[Ilya Sutskever](https://x.com/ilyasut)** (`@ilyasut`): Co-Founder, Safe Superintelligence (SSI)
+- **[Noam Brown](https://x.com/polynoamial)** (`@polynoamial`): Reasoning & test-time scaling researcher, OpenAI
+- **[Amanda Askell](https://x.com/AmandaAskell)** (`@AmandaAskell`): Alignment & character lead for Claude, Anthropic
+- **[Junyang Lin](https://x.com/JustinLin610)** (`@JustinLin610`): Technical lead of Alibaba Qwen
+
 **Community Radars (Deep Dives)**
 - **[Awesome-LLM (Hannibal046)](https://github.com/Hannibal046/Awesome-LLM)**: Community index of LLM papers, open weights, and tooling
 
@@ -100,6 +109,9 @@ _How intelligence is measured—and how to audit benchmarks against Goodharting 
 | [Fidian: Benchmarking the Benchmarks](https://fidian.ai/blog/benchmarking-the-benchmarks/) | Deep audit of verifier flaws and ranking distortions in frontier evals | — |
 | [Fidian Collina Verifier](https://fidian.ai/collina/) | Agentic verification system designed to align grading with oracle truth | — |
 | [The Goodhart Mirage (arXiv:2612.39507)](https://arxiv.org/abs/2612.39507) | How brittle automated verifiers distort leaderboards and inflate RL gains | — |
+
+**👤 Key People to Follow (X)**
+- **[Nathan Lambert](https://x.com/natolambert)** (`@natolambert`): Post-training, RLVR & open evals researcher (Interconnects / Ai2)
 
 **Community Radars (Deep Dives)**
 - **[AI Agent Benchmark Compendium (philschmid)](https://github.com/philschmid/ai-agent-benchmark-compendium)**: Curated guide to 50+ modern AI agent benchmarks
@@ -143,9 +155,14 @@ _Human-facing AI products from conversational assistants to autonomous workplace
 | :--- | :--- | :---: |
 | [Claude Code](https://www.anthropic.com/claude-code) | Anthropic official agentic terminal coding tool | — |
 | [OpenAI Codex](https://openai.com/codex/) | OpenAI autonomous software engineering agent | — |
-| [OpenClaw](https://github.com/openclaw/openclaw) | Open-source local personal agent gateway connecting LLMs to messaging apps & shell | — |
-| [Hermes Agent (Nous Research)](https://github.com/NousResearch/hermes-agent) | MIT open-source self-improving agent runtime with persistent memory and autonomous skills | — |
+| [OpenClaw](https://github.com/openclaw/openclaw) | Open-source local personal agent gateway connecting LLMs to messaging apps & shell | [RSS](https://github.com/openclaw/openclaw/releases.atom) |
+| [Hermes Agent (Nous Research)](https://github.com/NousResearch/hermes-agent) | MIT open-source self-improving agent runtime with persistent memory and autonomous skills | [RSS](https://github.com/NousResearch/hermes-agent/releases.atom) |
 | [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | Minimalist open-source SWE coding agent reference implementation | — |
+
+**👤 Key People to Follow (X)**
+- **[Boris Cherny](https://x.com/bcherny)** (`@bcherny`): Creator of Claude Code, Anthropic
+- **[Harrison Chase](https://x.com/hwchase17)** (`@hwchase17`): Co-Founder & CEO, LangChain
+- **[Nous Research](https://x.com/NousResearch)** (`@NousResearch`): Open-source AI lab behind Hermes Agent
 
 **Community Radars (Deep Dives)**
 - **[Awesome Agents (t-ai-labs)](https://github.com/t-ai-labs/awesome-agents)**: Directory of open-source agents, terminal runners, and automation frameworks
@@ -167,6 +184,9 @@ _Leading platforms for image, video, speech, music, and next-gen multimodal crea
 | [Midjourney](https://www.midjourney.com/) | Aesthetics-leading AI image generation platform | — |
 | [ElevenLabs](https://elevenlabs.io/) | Lifelike AI voice synthesis, dubbing, and real-time audio agents | — |
 | [Suno](https://suno.com/) | End-to-end AI music and song generation platform | — |
+
+**👤 Key People to Follow (X)**
+- **[Cristóbal Valenzuela](https://x.com/c_valenzuelab)** (`@c_valenzuelab`): Co-Founder & CEO, Runway
 
 </details>
 
@@ -198,6 +218,11 @@ _AI entering the physical world: world models for understanding physics (brain),
 | [Unitree Robotics](https://www.unitree.com/) | Accessible quadruped and humanoid hardware ecosystem | — |
 | [Agibot](https://agibot.com/) | Embodied robotics hardware, open datasets, and foundation policies | — |
 
+**👤 Key People to Follow (X)**
+- **[Yann LeCun](https://x.com/ylecun)** (`@ylecun`): Turing Award laureate; champion of JEPA & world models
+- **[Fei-Fei Li](https://x.com/drfeifei)** (`@drfeifei`): Co-Founder, World Labs (Spatial Intelligence)
+- **[Jim Fan](https://x.com/DrJimFan)** (`@DrJimFan`): Embodied AI & GEAR Lab lead, NVIDIA
+
 **Community Radars (Deep Dives)**
 - **[Awesome-World-Models (NeuraLiying)](https://github.com/NeuraLiying/Awesome-World-Models)**: 340+ curated papers on world models and physical simulation
 
@@ -212,8 +237,11 @@ _AI accelerating biology, drug discovery, materials science, mathematics, and fu
 | :--- | :--- | :---: |
 | [AlphaFold Protein Structure DB](https://alphafold.ebi.ac.uk/) | Open 3D protein structure database by DeepMind & EMBL-EBI | — |
 | [AlphaFold Server (AF3)](https://alphafoldserver.com/) | Web interface for AlphaFold 3 biomolecular interaction predictions | — |
-| [AlphaFold Open Source](https://github.com/google-deepmind/alphafold) | Official DeepMind AlphaFold repository | — |
+| [AlphaFold Open Source](https://github.com/google-deepmind/alphafold) | Official DeepMind AlphaFold repository | [RSS](https://github.com/google-deepmind/alphafold/releases.atom) |
 | [ESM (EvolutionaryScale / Meta)](https://github.com/facebookresearch/esm) | Open evolutionary-scale protein language models | — |
+
+**👤 Key People to Follow (X)**
+- **[Google DeepMind](https://x.com/GoogleDeepMind)** (`@GoogleDeepMind`): Official hub for AlphaFold & AI for Science breakthroughs
 
 </details>
 
@@ -230,7 +258,7 @@ _Developer-facing engineering foundation spanning open model hubs, datasets, tra
 | [Hugging Face Datasets](https://huggingface.co/datasets) | Open repository of training and evaluation datasets | — |
 | [Smol Training Playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook) | Practical guide to pre-training and post-training modern LLMs | — |
 | [Transformers Docs](https://huggingface.co/docs/transformers) | Core library documentation for open-source inference and fine-tuning | — |
-| [Ollama](https://ollama.com/) | Simple local runner for open-weights LLMs | — |
+| [Ollama](https://ollama.com/) | Simple local runner for open-weights LLMs | [RSS](https://github.com/ollama/ollama/releases.atom) |
 | [GitHub](https://github.com/) | Home of open-source AI codebases and frontier releases | — |
 
 #### Protocols, Frameworks & Harnesses
@@ -238,9 +266,14 @@ _Developer-facing engineering foundation spanning open model hubs, datasets, tra
 | Name | What It Is | RSS |
 | :--- | :--- | :---: |
 | [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) | Open standard connecting AI models to external tools and data sources | — |
-| [LangGraph](https://github.com/langchain-ai/langgraph) | Stateful, controllable graph framework for agent workflows | — |
+| [LangGraph](https://github.com/langchain-ai/langgraph) | Stateful, controllable graph framework for agent workflows | [RSS](https://github.com/langchain-ai/langgraph/releases.atom) |
 | [AutoGen](https://github.com/microsoft/autogen) | Microsoft multi-agent orchestration framework | — |
 | [CrewAI](https://github.com/crewAIInc/crewAI) | Role-based multi-agent workflow framework | — |
+
+**👤 Key People to Follow (X)**
+- **[Andrej Karpathy](https://x.com/karpathy)** (`@karpathy`): AI researcher, educator & former Tesla AI / OpenAI
+- **[Clem Delangue](https://x.com/ClementDelangue)** (`@ClementDelangue`): Co-Founder & CEO, Hugging Face
+- **[Simon Willison](https://x.com/simonw)** (`@simonw`): Independent AI engineering practitioner & tool builder
 
 </details>
 
@@ -255,6 +288,9 @@ _The physical and economic foundation of AI: silicon, hardware benchmarks, compu
 | [Epoch AI](https://epoch.ai/) | Quantitative research on compute trends, training costs, and AI trajectories | [RSS](https://epoch.ai/changelog.xml) |
 | [Epoch AI Chip Supply Chain Docs](https://epoch.ai/data/ai-chip-components-documentation/methodology) | Methodology tracking semiconductor nodes, packaging, and AI chip supply | — |
 | [SemiAnalysis](https://semianalysis.com/) | In-depth semiconductor, datacenter, and AI cluster economics research | [RSS](https://newsletter.semianalysis.com/feed) |
+
+**👤 Key People to Follow (X)**
+- **[Dylan Patel](https://x.com/dylan522p)** (`@dylan522p`): Founder & Chief Analyst, SemiAnalysis
 
 **Community Radars (Deep Dives)**
 - **[Awesome AI Infrastructure (awelist)](https://github.com/awelist/awesome-ai-infrastructure)**: Index of distributed training, serving engines, and MLOps infrastructure
@@ -295,6 +331,10 @@ _Where breakthroughs originate: daily paper feeds alongside the paradigm-definin
 | [DeepSeek-R1: Incentivizing Reasoning via RL (2025)](https://arxiv.org/abs/2501.12948) | Openly demonstrated emergent long-CoT reasoning and self-verification via RLVR | — |
 | [V-JEPA 2: Self-Supervised Video World Model (2025)](https://arxiv.org/abs/2506.09985) | Scaled representation-space video world models for robot planning | — |
 
+**👤 Key People to Follow (X)**
+- **[Sebastian Raschka](https://x.com/rasbt)** (`@rasbt`): Author of Build a Large Language Model & Ahead of AI
+- **[AK (Daily Papers)](https://x.com/_akhaliq)** (`@_akhaliq`): Curator of daily frontier AI papers on Hugging Face
+
 </details>
 
 <details>
@@ -317,6 +357,11 @@ _High-signal technical blogs, builder communities, frontier safety evaluations, 
 | :--- | :--- | :---: |
 | [METR](https://metr.org/) | Independent research org evaluating frontier autonomous capabilities & risks | [RSS](https://metr.org/blog/rss.xml) |
 | [METR Frontier Safety Policies](https://metr.org/common-elements) | Side-by-side comparison of frontier lab Responsible Scaling Policies | — |
+
+**👤 Key People to Follow (X)**
+- **[Ethan Mollick](https://x.com/emollick)** (`@emollick`): Wharton professor tracking real-world AI adoption & impact
+- **[Jack Clark](https://x.com/jackclarkSF)** (`@jackclarkSF`): Co-Founder of Anthropic & author of Import AI
+- **[Lilian Weng](https://x.com/lilianweng)** (`@lilianweng`): AI researcher & author of Lil-Log technical reviews
 
 **Community Radars (Deep Dives)**
 - **[Awesome AI Market Maps (joylarkin)](https://github.com/joylarkin/Awesome-AI-Market-Maps)**: 500+ VC and industry AI market maps
