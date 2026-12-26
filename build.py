@@ -99,7 +99,7 @@ def build_bookmarks_html(catalog: dict, lang: str) -> str:
 
 
 def build_feeds_opml(catalog: dict) -> str:
-    title = xml_escape(catalog["title"]["en"] + " - RSS Feeds")
+    title = xml_escape(catalog["title"]["en"] + " - Standard RSS Feeds")
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<opml version="2.0">',
@@ -113,12 +113,47 @@ def build_feeds_opml(catalog: dict) -> str:
         feeds = [item for _, item in iter_category_items(cat) if item.get("rss")]
         if not feeds:
             continue
-        cat_attr = xml_escape(cat["name_en"], {'"': "&quot;"})
+        folder_name = f"AI / {cat['name_en']}"
+        cat_attr = xml_escape(folder_name, {'"': "&quot;"})
         lines.append(f'    <outline text="{cat_attr}" title="{cat_attr}">')
         for item in feeds:
             feed_title = xml_escape(item.get("rss_title") or item["name_en"], {'"': "&quot;"})
             xml_url = xml_escape(item["rss"], {'"': "&quot;"})
             html_url = xml_escape(item["url"], {'"': "&quot;"})
+            lines.append(
+                f'      <outline type="rss" text="{feed_title}" title="{feed_title}" '
+                f'xmlUrl="{xml_url}" htmlUrl="{html_url}" />'
+            )
+        lines.append("    </outline>")
+
+    lines.extend(["  </body>", "</opml>", ""])
+    return "\n".join(lines)
+
+
+def build_feeds_x_folo_opml(catalog: dict) -> str:
+    """Generate a Folo / RSSHub-specific OPML for following key AI people on X."""
+    title = xml_escape(catalog["title"]["en"] + " - Key People on X (Folo / RSSHub)")
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<opml version="2.0">',
+        "  <head>",
+        f"    <title>{title}</title>",
+        "  </head>",
+        "  <body>",
+    ]
+
+    for cat in catalog["categories"]:
+        people = cat.get("people", [])
+        if not people:
+            continue
+        folder_name = f"AI / {cat['name_en']}"
+        cat_attr = xml_escape(folder_name, {'"': "&quot;"})
+        lines.append(f'    <outline text="{cat_attr}" title="{cat_attr}">')
+        for person in people:
+            handle = person["handle"].lstrip("@")
+            feed_title = xml_escape(f"{person['name_en']} (@{handle})", {'"': "&quot;"})
+            xml_url = xml_escape(f"https://rsshub.app/twitter/user/{handle}", {'"': "&quot;"})
+            html_url = xml_escape(f"https://x.com/{handle}", {'"': "&quot;"})
             lines.append(
                 f'      <outline type="rss" text="{feed_title}" title="{feed_title}" '
                 f'xmlUrl="{xml_url}" htmlUrl="{html_url}" />'
@@ -493,16 +528,19 @@ def build_readme_md(catalog: dict, lang: str) -> str:
     total_bookmarks = 0
     total_radars = 0
     total_feeds = 0
+    total_people = 0
     for cat in catalog["categories"]:
         items = list(iter_category_items(cat))
         total_bookmarks += len(items)
         total_radars += len(cat.get("radars", []))
+        total_people += len(cat.get("people", []))
         total_feeds += sum(1 for _, it in items if it.get("rss"))
 
     dl_base = "https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download"
     dl_en = f"{dl_base}/bookmarks.html"
     dl_zh = f"{dl_base}/bookmarks.zh-CN.html"
     dl_opml = f"{dl_base}/feeds.opml"
+    dl_x_opml = f"{dl_base}/feeds-x-folo.opml"
 
     if lang == "en":
         switcher = "\n".join(
@@ -520,7 +558,8 @@ def build_readme_md(catalog: dict, lang: str) -> str:
         stats = (
             f"Currently curated: **{len(catalog['categories'])} categories** · "
             f"**{total_bookmarks} primary entries** · "
-            f"**{total_feeds} high-signal RSS feeds** · "
+            f"**{total_feeds} standard RSS feeds** · "
+            f"**{total_people} key people on X** · "
             f"**{total_radars} community radars**."
         )
         intro = [
@@ -543,8 +582,9 @@ def build_readme_md(catalog: dict, lang: str) -> str:
             "   - Open your browser's Bookmark Manager (`Ctrl+Shift+O` on Windows / `Cmd+Option+B` on Mac) -> **Import Bookmarks** -> choose the downloaded `.html` file.",
             "   - **Safe Updates**: Importing never touches your other bookmarks, but browsers append rather than replace. Keep this kit in its own `AI` folder; when upgrading to a new version, delete the old `AI` folder first, then re-import to avoid duplicates.",
             "2. **One-Click Download & Import RSS Feeds (Zero Inbox Clutter)**:",
-            f"   - Click to download directly: [**`feeds.opml`**]({dl_opml}).",
-            "   - In any RSS reader (Folo, NetNewsWire, Inoreader, Feedly, FreshRSS), choose **Import OPML** -> select `feeds.opml`.",
+            f"   - **Standard RSS (works in every reader)**: [**`feeds.opml`**]({dl_opml}) — official lab blogs, top tech blogs & open-source GitHub Releases (grouped under `AI / ...`).",
+            f"   - **Optional X / Key People Pack (for Folo / RSSHub)**: [**`feeds-x-folo.opml`**]({dl_x_opml}) — follow {total_people} frontline AI researchers & builders inside Folo without touching your X account or algorithmic feeds.",
+            "   - In any RSS reader (Folo, NetNewsWire, Inoreader, Feedly, FreshRSS), choose **Import OPML** -> select the downloaded `.opml` file.",
             "   - **Safe Updates**: Most RSS readers automatically deduplicate by feed URL on re-import (and won't touch your other folders), though removed feeds need manual unsubscribing.",
             "3. **Customize Locally**:",
             "   - Edit [`catalog.json`](./catalog.json) and run `python build.py`.",
@@ -586,7 +626,8 @@ def build_readme_md(catalog: dict, lang: str) -> str:
         stats = (
             f"当前收录：**{len(catalog['categories'])} 大类** · "
             f"**{total_bookmarks} 个精选一手入口** · "
-            f"**{total_feeds} 个高信噪比 RSS 源** · "
+            f"**{total_feeds} 个通用标准 RSS 源** · "
+            f"**{total_people} 位一线人物（X）** · "
             f"**{total_radars} 个社区领域雷达**。"
         )
         intro = [
@@ -609,8 +650,9 @@ def build_readme_md(catalog: dict, lang: str) -> str:
             "   - 打开浏览器书签管理器（Windows 按 `Ctrl+Shift+O`，Mac 按 `Cmd+Option+B`）→ 点击右上角菜单「导入书签」→ 选中刚下载的 `.html` 文件。",
             "   - **安全升级小贴士**：导入**绝不会影响你原有的其他书签**，但浏览器默认是“追加”而非覆盖。建议保持独立的 `AI` 文件夹；以后升级新版时，先删掉旧的 `AI` 文件夹再导入即可，零重复且同步增删。",
             "2. **一键下载并导入 RSS 订阅源（零邮箱污染、无算法推荐）**：",
-            f"   - 点击直接下载到本地：[**`feeds.opml`**]({dl_opml})。",
-            "   - 在任意 RSS 阅读器（如 Folo / NetNewsWire / Inoreader / Feedly）中选择「导入 OPML」→ 选中 `feeds.opml`。",
+            f"   - **通用标准版（所有阅读器 100% 通用）**：点击直接下载 [**`feeds.opml`**]({dl_opml})（官方博客 + 一线技术博客 + 核心开源项目 GitHub Releases，统一带 `AI / ` 前缀分组）。",
+            f"   - **Folo / RSSHub 专属扩展包（可选 · 一线人物 X 动态）**：点击直接下载 [**`feeds-x-folo.opml`**]({dl_x_opml})，在 Folo 中一键批量追 {total_people} 位一线核心人物的 X 动态，不碰你的 X 账号、0 封号风险。",
+            "   - 在任意 RSS 阅读器（如 Folo / NetNewsWire / Inoreader / Feedly）中选择「导入 OPML」→ 选中下载的 `.opml` 文件。",
             "   - **安全升级小贴士**：主流 RSS 阅读器重复导入时会自动按链接去重，不会打乱你原有的其他分组；若新版移除了个别旧源，手动取消订阅即可。",
             "3. **本地维护与二次定制（可选，面向开发者）**：",
             "   - 编辑 [`catalog.json`](./catalog.json)，运行 `python build.py` 即可一键重新生成全部文件。",
@@ -692,6 +734,17 @@ def build_readme_md(catalog: dict, lang: str) -> str:
                 lines.append(f"| [{item[name_key]}]({item['url']}) | {item[desc_key]} | {rss_cell} |")
             lines.append("")
 
+        if cat.get("people"):
+            people_heading = "**👤 Key People to Follow (X)**" if lang == "en" else "**👤 值得关注的一线人物（X）**"
+            role_key = f"role_{lang}"
+            lines.append(people_heading)
+            for person in cat["people"]:
+                handle = person["handle"].lstrip("@")
+                lines.append(
+                    f"- **[{person[name_key]}](https://x.com/{handle})** (`@{handle}`): {person[role_key]}"
+                )
+            lines.append("")
+
         if cat.get("radars"):
             lines.append(radar_heading)
             for radar in cat["radars"]:
@@ -714,6 +767,7 @@ def main() -> None:
         "bookmarks.html": build_bookmarks_html(catalog, "en"),
         "bookmarks.zh-CN.html": build_bookmarks_html(catalog, "zh"),
         "feeds.opml": build_feeds_opml(catalog),
+        "feeds-x-folo.opml": build_feeds_x_folo_opml(catalog),
         "assets/banner.svg": build_banner_svg(),
         "assets/landscape-map-en.svg": build_landscape_svg(catalog, "en"),
         "assets/landscape-map-zh.svg": build_landscape_svg(catalog, "zh"),
