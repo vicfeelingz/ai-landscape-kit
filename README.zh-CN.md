@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="AI Landscape Radar · AI 产业图谱跟踪与自动简报" width="100%" />
+  <img src="./assets/banner.png" alt="Agentic AI Radar · AI 智能图谱" width="100%" />
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
   🐦 <strong>免费一键追 44 位 AI 核心大脑（公开 X 共振雷达 · 纯时间线无算法噪音）：</strong> <a href="https://x.com/i/lists/2136756696055980509"><strong>打开 AI Landscape Core 列表 ➔</strong></a>
 </p>
 
-> 精炼 AI 产业图谱、高信噪比情报源与智能体自动简报系统：一份 catalog.json，同步生成全景完整版（Full）与精简观察版（Lite）双套书签、RSS 订阅源、架构图与 AI 自动化简报工作流。
+> 用 AI 追 AI — 精炼 AI 产业图谱、高信噪比情报源与智能体自动简报系统。一份 catalog.json，同步生成全景完整版（Full）与精简观察版（Lite）双套书签、RSS 订阅源、架构图与 AI 自动简报工作流。
 
 当前收录：**10 大类** · **全景完整版 Full（143 书签 · 22 RSS）** · **★ 精简观察版 Lite（79 书签 · 17 RSS）** · **44 位 X 一线人物** · **9 个 GitHub 雷达**。
 
@@ -31,7 +31,7 @@
   <img src="./assets/landscape-map-zh.png" alt="AI 产业全景架构图" width="100%" />
 </p>
 
-## 为什么叫「Radar」？（四层主动情报架构与选型对比）
+## 为什么叫「Agentic AI Radar · AI 智能图谱」？（用 AI 追 AI 四层架构）
 
 <p align="center">
   <img src="./assets/edition-compare-zh.png" alt="Lite 精简观察版 vs Full 全景完整版选型对比" width="100%" />
@@ -43,7 +43,7 @@
 - **第 4 层 · 智能体自动跟踪与简报 + 策展 SOP**：把被动收藏变成主动推送——内置纯 Python 3 零依赖脚本 [`digest.py`](./digest.py)（**不绑定任何模型、不需要 API Key、不依赖特定客户端**，拉取的 Markdown 可丢给任意 AI），配套面向 **Gemini Scheduled Actions / ChatGPT Tasks / Meta Muse / Antigravity (`/schedule`) / OpenClaw** 的中文日报与周报模板 [`prompts/ai-digest-prompts.md`](./prompts/ai-digest-prompts.md)，以及包含 **8 大季度观察指标、观察池冷却与漏报复盘** 的防膨胀宪法 [`CURATION_SOP.md`](./CURATION_SOP.md)。
 
 <details>
-<summary><strong>📊 点击展开：8 大季度观察指标仪表盘（解决“看什么”与价值投资追踪坐标）</strong></summary>
+<summary><strong>📊 8 大季度观察指标仪表盘</strong>（价值投资与前沿趋势追踪坐标）&nbsp;<kbd>🔽 点击展开 / 收起</kbd></summary>
 
 <p align="center">
   <img src="./assets/signal-dashboard-zh.png" alt="8 大季度观察指标雷达仪表盘" width="100%" />
@@ -459,8 +459,8 @@ _高信噪比技术洞察与研究报告，以及前沿 AI 安全评测、机制
 
 ## 策展宪法与共建指南（SOP）
 
-本项目严格遵循 [`CURATION_SOP.md`](./CURATION_SOP.md) 防止膨胀、保持高信噪比：
+欢迎提 Issue 或 PR 共建！所有建议均由仓库维护者按 [`CURATION_SOP.md`](./CURATION_SOP.md) 最终审核决定是否收录（以及归入 Full 还是 Lite）：
 
 1. **分板块预算 + 双上限熔断**：Full ≤ 150 书签 / ≤ 25 RSS；Lite 精简观察版 ≤ 85 书签 / ≤ 18 RSS。
 2. **增必带减 + 观察池冷却**：每提议新增 1 条需同时评估 1 条淘汰/合并候选；新方向先进 `watchlist` 冷却 1 个季度再转正。
-3. **单一数据源校验**：所有改动只修改 `catalog.json`，随后运行 `python build.py` 与 `python digest.py --check`。
+3. **单一数据源（切勿手改生成文件）**：请勿直接修改 `README*.md`、`bookmarks*.html` 或 `feeds*.opml`——只需改动 `catalog.json`，再运行 `python build.py`（自动同步重生成全部文档、书签、OPML 与架构图）及 `python digest.py --check` 校验即可。

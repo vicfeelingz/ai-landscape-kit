@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-AI Landscape Radar - Feed Fetcher & Health Checker (Zero-Dependency Python 3)
+Agentic AI Radar - Feed Fetcher & Health Checker (Zero-Dependency Python 3)
 
 Usage:
   python digest.py --days 7                   # Fetch last 7 days of Lite RSS -> digests/weekly-raw-YYYY-MM-DD.md
@@ -257,7 +257,7 @@ def run_digest(catalog: dict, days: int, edition: str, out_path: Path | None) ->
         out_path = DIGEST_DIR / f"raw-{edition}-{days}d-{today_str}.md"
 
     lines = [
-        f"# AI Landscape Radar — 原始情报汇总（{edition.upper()} · 近 {days} 天 · {today_str}）",
+        f"# Agentic AI Radar（AI 智能图谱）— 原始情报汇总（{edition.upper()} · 近 {days} 天 · {today_str}）",
         "",
         f"> 生成时间：{now.strftime('%Y-%m-%d %H:%M UTC')} | 订阅源数：{len(rss_tasks)} | 时间窗口：近 {days} 天",
         "> 下一步：把本文件连同 `prompts/ai-digest-prompts.md` 中的周报/日报提示词一起发给 AI，即可一键生成结构化中文简报。",

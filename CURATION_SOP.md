@@ -1,6 +1,6 @@
-# AI Landscape Radar — 策展宪法与迭代 SOP（Curation SOP）
+# Agentic AI Radar（AI 智能图谱）— 策展宪法与迭代 SOP（Curation SOP）
 
-> 本文件是 `AI Landscape Radar` 的长期治理宪法，用于解决信息系统最致命的两个问题：**“AI 附和式膨胀”** 与 **“收藏完就吃灰”**。无论人类维护者还是 AI 协作者，所有增删改都必须严格遵守本 SOP。
+> 本文件是 `Agentic AI Radar（AI 智能图谱）` 的长期治理宪法，用于解决信息系统最致命的两个问题：**“AI 附和式膨胀”** 与 **“收藏完就吃灰”**。无论人类维护者还是 AI 协作者，所有增删改都必须严格遵守本 SOP。
 
 ---
 

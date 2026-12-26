@@ -71,10 +71,10 @@
 
 ## 模板三：季度大扫除与漏报复盘 Prompt（配合 `CURATION_SOP.md`）
 
-**适用时机**：每季度末花 1 小时维护 `AI Landscape Radar` 时，直接把这段发给 AI（在工作区中会自动结合 `CURATION_SOP.md` 执行）：
+**适用时机**：每季度末花 1 小时维护 `Agentic AI Radar（AI 智能图谱）` 时，直接把这段发给 AI（在工作区中会自动结合 `CURATION_SOP.md` 执行）：
 
 ```markdown
-请严格按照 `CURATION_SOP.md` 为我执行本季度的「AI Landscape Radar 季度评审与漏报复盘」：
+请严格按照 `CURATION_SOP.md` 为我执行本季度的「Agentic AI Radar（AI 智能图谱）季度评审与漏报复盘」：
 
 1. 先运行 `python digest.py --check` 检查所有 RSS 与死链，列出失效或超过 180 天未更新的条目。
 2. 结合本季度（过去 90 天）全球 AI 行业最重要的 5 件大事（优先参考 Import AI / Epoch AI / SemiAnalysis 季度回顾），逐一核查我们的三层系统是否提前浮现过；若有漏报，定位是哪一层（书签 / RSS / X List）失效。

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-AI Landscape Radar Builder (Zero-Dependency Python 3)
+Agentic AI Radar Builder (Zero-Dependency Python 3)
 Reads catalog.json and generates:
   1. README.md                    - English GitHub overview (default)
   2. README.zh-CN.md              - Chinese GitHub overview
@@ -264,7 +264,7 @@ def build_banner_svg() -> str:
     """Generate a slim, high-craft bilingual hero banner SVG (960x176)."""
     font_sans = "'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif"
     font_mono = "'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace"
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 176" width="960" height="176" role="img" aria-label="AI Landscape Radar - AI 产业图谱跟踪与自动简报">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 176" width="960" height="176" role="img" aria-label="Agentic AI Radar - AI 智能图谱">
   <defs>
     <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#070B14"/>
@@ -318,9 +318,10 @@ def build_banner_svg() -> str:
   <circle cx="796" cy="132" r="5" fill="#22D3EE"/>
 
   <!-- Centered Bilingual Title -->
-  <text x="480" y="74" text-anchor="middle" font-family="{font_sans}" font-size="38" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">AI Landscape Radar</text>
-  <text x="480" y="112" text-anchor="middle" font-family="{font_sans}" font-size="21" font-weight="700" fill="#7DD3FC">AI 产业图谱跟踪与自动简报</text>
-  <text x="480" y="146" text-anchor="middle" font-family="{font_mono}" font-size="12.5" font-weight="600" fill="#94A3B8">Full &amp; Lite Maps  ·  High-Signal RSS  ·  Agent Briefings  ·  SOP</text>
+  <text x="480" y="70" text-anchor="middle" font-family="{font_sans}" font-size="39" font-weight="800" fill="#FFFFFF" letter-spacing="0.5">Agentic AI Radar</text>
+  <text x="480" y="108" text-anchor="middle" font-family="{font_sans}" font-size="21.5" font-weight="700" fill="#7DD3FC">AI 智能图谱  ·  用 AI 追 AI</text>
+  <rect x="175" y="126" width="610" height="28" rx="14" fill="#16233E" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.2"/>
+  <text x="480" y="144.5" text-anchor="middle" font-family="{font_mono}" font-size="13" font-weight="700" fill="#F1F5F9">Use AI to Track AI  ·  Full &amp; Lite Maps  ·  RSS  ·  Agent Briefings</text>
 </svg>
 """
 
@@ -473,7 +474,7 @@ def build_landscape_svg(catalog: dict, lang: str) -> str:
   <circle cx="26" cy="24.5" r="5.5" fill="#F87171"/>
   <circle cx="44" cy="24.5" r="5.5" fill="#FBBF24"/>
   <circle cx="62" cy="24.5" r="5.5" fill="#34D399"/>
-  <text x="84" y="29" font-family="{font_mono}" font-size="14" font-weight="700" fill="#F8FAFC">ai-landscape-radar // architecture.map</text>
+  <text x="84" y="29" font-family="{font_mono}" font-size="14" font-weight="700" fill="#F8FAFC">agentic-ai-radar // architecture.map</text>
   <rect x="668" y="11" width="272" height="27" rx="13.5" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
   <text x="804" y="29" text-anchor="middle" font-family="{font_mono}" font-size="11.5" font-weight="700" fill="#7DD3FC">{header_right}</text>
 
@@ -612,7 +613,7 @@ def build_signal_dashboard_svg(lang: str) -> str:
     font_mono = "'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace"
     if lang == "en":
         font_sans = "'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif"
-        title = "ai-landscape-radar // 8-quarterly-signal-indicators"
+        title = "agentic-ai-radar // 8-quarterly-signal-indicators"
         badge = "WHAT TO WATCH EVERY QUARTER"
         row1_label = "HARD FOUNDATIONS  ·  PHYSICAL BOTTLENECKS &amp; CAPITAL ECONOMICS"
         row2_label = "UPPER LANDSCAPE  ·  CAPABILITY LEAPS, ADOPTION &amp; GUARDRAILS"
@@ -630,7 +631,7 @@ def build_signal_dashboard_svg(lang: str) -> str:
         ]
     else:
         font_sans = "'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif"
-        title = "ai-landscape-radar // 8 大季度观察指标仪表盘"
+        title = "agentic-ai-radar // 8 大季度观察指标仪表盘"
         badge = "解决「看什么」 · 季度复盘核心坐标"
         row1_label = "硬底座（价值投资守底） ·  物理瓶颈、互联与资本经济学"
         row2_label = "上层格局（超级智能进取） ·  能力跃迁、渗透率与地缘安全红线"
@@ -768,7 +769,7 @@ def build_readme_md(catalog: dict, lang: str) -> str:
             "- **Layer 4 — Agent-Powered Active Briefings & SOP**: Turn passive feeds into proactive intelligence using [`digest.py`](./digest.py) (**pure Python 3 stdlib — zero LLM lock-in, zero API key needed**, exports clean Markdown for **any AI**), ready-to-run agent templates in [`prompts/ai-digest-prompts.md`](./prompts/ai-digest-prompts.md) (for **Gemini Scheduled Actions, ChatGPT Tasks, Meta Muse, Antigravity `/schedule`, or OpenClaw**), and our anti-bloat governance constitution in [`CURATION_SOP.md`](./CURATION_SOP.md) (including **8 Quarterly Signal Indicators** & quarterly miss audits).",
             "",
             "<details>",
-            "<summary><strong>📊 Click to Expand: 8 Quarterly Signal Indicators Dashboard (What to Watch)</strong></summary>",
+            "<summary><strong>📊 8 Quarterly Signal Indicators Dashboard</strong> (What to Watch Every Quarter) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></summary>",
             "",
             '<p align="center">',
             f'  <img src="{ASSET_PATHS["signal-dashboard-en"]}" alt="8 Quarterly Signal Indicators Dashboard" width="100%" />',
@@ -806,11 +807,11 @@ def build_readme_md(catalog: dict, lang: str) -> str:
             "",
             "## Curation SOP & Contributing",
             "",
-            "This project is governed by [`CURATION_SOP.md`](./CURATION_SOP.md) to prevent bloat and maintain signal-to-noise ratio:",
+            "Issues and PRs are welcome! All proposals are reviewed and approved by the maintainer against [`CURATION_SOP.md`](./CURATION_SOP.md) to prevent bloat and preserve signal-to-noise ratio:",
             "",
             "1. **Per-category budgets & hard caps**: Full ≤ 150 bookmarks / ≤ 25 RSS; Lite Observer ≤ 85 bookmarks / ≤ 18 RSS.",
             "2. **Prune-with-add & Watchlist cooling**: Every proposed addition should pair with a prune/merge candidate; new trends cool in `watchlist` for one quarter before promotion.",
-            "3. **Single source of truth**: Edit `catalog.json`, run `python build.py` and `python digest.py --check`.",
+            "3. **Single source of truth (do NOT hand-edit generated files)**: Never manually edit `README*.md`, `bookmarks*.html`, or `feeds*.opml` — only edit `catalog.json`, then run `python build.py` (which auto-regenerates all docs, packs & diagrams) and `python digest.py --check`.",
             "",
         ]
     else:
@@ -850,7 +851,7 @@ def build_readme_md(catalog: dict, lang: str) -> str:
             f'  <img src="{ASSET_PATHS["landscape-map-zh"]}" alt="AI 产业全景架构图" width="100%" />',
             "</p>",
             "",
-            "## 为什么叫「Radar」？（四层主动情报架构与选型对比）",
+            "## 为什么叫「Agentic AI Radar · AI 智能图谱」？（用 AI 追 AI 四层架构）",
             "",
             '<p align="center">',
             f'  <img src="{ASSET_PATHS["edition-compare-zh"]}" alt="Lite 精简观察版 vs Full 全景完整版选型对比" width="100%" />',
@@ -862,7 +863,7 @@ def build_readme_md(catalog: dict, lang: str) -> str:
             "- **第 4 层 · 智能体自动跟踪与简报 + 策展 SOP**：把被动收藏变成主动推送——内置纯 Python 3 零依赖脚本 [`digest.py`](./digest.py)（**不绑定任何模型、不需要 API Key、不依赖特定客户端**，拉取的 Markdown 可丢给任意 AI），配套面向 **Gemini Scheduled Actions / ChatGPT Tasks / Meta Muse / Antigravity (`/schedule`) / OpenClaw** 的中文日报与周报模板 [`prompts/ai-digest-prompts.md`](./prompts/ai-digest-prompts.md)，以及包含 **8 大季度观察指标、观察池冷却与漏报复盘** 的防膨胀宪法 [`CURATION_SOP.md`](./CURATION_SOP.md)。",
             "",
             "<details>",
-            "<summary><strong>📊 点击展开：8 大季度观察指标仪表盘（解决“看什么”与价值投资追踪坐标）</strong></summary>",
+            "<summary><strong>📊 8 大季度观察指标仪表盘</strong>（价值投资与前沿趋势追踪坐标）&nbsp;<kbd>🔽 点击展开 / 收起</kbd></summary>",
             "",
             '<p align="center">',
             f'  <img src="{ASSET_PATHS["signal-dashboard-zh"]}" alt="8 大季度观察指标雷达仪表盘" width="100%" />',
@@ -900,17 +901,17 @@ def build_readme_md(catalog: dict, lang: str) -> str:
             "",
             "## 策展宪法与共建指南（SOP）",
             "",
-            "本项目严格遵循 [`CURATION_SOP.md`](./CURATION_SOP.md) 防止膨胀、保持高信噪比：",
+            "欢迎提 Issue 或 PR 共建！所有建议均由仓库维护者按 [`CURATION_SOP.md`](./CURATION_SOP.md) 最终审核决定是否收录（以及归入 Full 还是 Lite）：",
             "",
             "1. **分板块预算 + 双上限熔断**：Full ≤ 150 书签 / ≤ 25 RSS；Lite 精简观察版 ≤ 85 书签 / ≤ 18 RSS。",
             "2. **增必带减 + 观察池冷却**：每提议新增 1 条需同时评估 1 条淘汰/合并候选；新方向先进 `watchlist` 冷却 1 个季度再转正。",
-            "3. **单一数据源校验**：所有改动只修改 `catalog.json`，随后运行 `python build.py` 与 `python digest.py --check`。",
+            "3. **单一数据源（切勿手改生成文件）**：请勿直接修改 `README*.md`、`bookmarks*.html` 或 `feeds*.opml`——只需改动 `catalog.json`，再运行 `python build.py`（自动同步重生成全部文档、书签、OPML 与架构图）及 `python digest.py --check` 校验即可。",
             "",
         ]
 
     lines = [
         '<p align="center">',
-        f'  <img src="{ASSET_PATHS["banner"]}" alt="AI Landscape Radar · AI 产业图谱跟踪与自动简报" width="100%" />',
+        f'  <img src="{ASSET_PATHS["banner"]}" alt="Agentic AI Radar · AI 智能图谱" width="100%" />',
         "</p>",
         "",
         switcher,

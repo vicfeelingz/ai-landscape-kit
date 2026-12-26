@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="AI Landscape Radar · AI 产业图谱跟踪与自动简报" width="100%" />
+  <img src="./assets/banner.png" alt="Agentic AI Radar · AI 智能图谱" width="100%" />
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
   🐦 <strong>Free 1-Click X Resonance Net (44 Frontline AI Minds, Zero Algorithm Noise):</strong> <a href="https://x.com/i/lists/2136756696055980509"><strong>Open AI Landscape Core on X ➔</strong></a>
 </p>
 
-> Curated AI industry map, high-signal feeds, and agent-powered briefings: one catalog.json generates Full & Lite Observer bookmarks, RSS packs, architecture maps, and automated digest workflows.
+> Use AI to Track AI — Curated industry map, high-signal feeds, and agent-powered briefings. One catalog.json generates Full & Lite Observer bookmarks, RSS packs, architecture maps, and automated digest workflows.
 
 Currently curated: **10 categories** · **Full Edition (143 bookmarks · 22 RSS)** · **★ Lite Observer Edition (79 bookmarks · 17 RSS)** · **44 AI key people on X** · **9 GitHub radars**.
 
@@ -43,7 +43,7 @@ Currently curated: **10 categories** · **Full Edition (143 bookmarks · 22 RSS)
 - **Layer 4 — Agent-Powered Active Briefings & SOP**: Turn passive feeds into proactive intelligence using [`digest.py`](./digest.py) (**pure Python 3 stdlib — zero LLM lock-in, zero API key needed**, exports clean Markdown for **any AI**), ready-to-run agent templates in [`prompts/ai-digest-prompts.md`](./prompts/ai-digest-prompts.md) (for **Gemini Scheduled Actions, ChatGPT Tasks, Meta Muse, Antigravity `/schedule`, or OpenClaw**), and our anti-bloat governance constitution in [`CURATION_SOP.md`](./CURATION_SOP.md) (including **8 Quarterly Signal Indicators** & quarterly miss audits).
 
 <details>
-<summary><strong>📊 Click to Expand: 8 Quarterly Signal Indicators Dashboard (What to Watch)</strong></summary>
+<summary><strong>📊 8 Quarterly Signal Indicators Dashboard</strong> (What to Watch Every Quarter) &nbsp;<kbd>🔽 Click to Expand / Collapse</kbd></summary>
 
 <p align="center">
   <img src="./assets/signal-dashboard-en.png" alt="8 Quarterly Signal Indicators Dashboard" width="100%" />
@@ -459,8 +459,8 @@ _High-signal technical blogs, industry reports, frontier safety evaluations, int
 
 ## Curation SOP & Contributing
 
-This project is governed by [`CURATION_SOP.md`](./CURATION_SOP.md) to prevent bloat and maintain signal-to-noise ratio:
+Issues and PRs are welcome! All proposals are reviewed and approved by the maintainer against [`CURATION_SOP.md`](./CURATION_SOP.md) to prevent bloat and preserve signal-to-noise ratio:
 
 1. **Per-category budgets & hard caps**: Full ≤ 150 bookmarks / ≤ 25 RSS; Lite Observer ≤ 85 bookmarks / ≤ 18 RSS.
 2. **Prune-with-add & Watchlist cooling**: Every proposed addition should pair with a prune/merge candidate; new trends cool in `watchlist` for one quarter before promotion.
-3. **Single source of truth**: Edit `catalog.json`, run `python build.py` and `python digest.py --check`.
+3. **Single source of truth (do NOT hand-edit generated files)**: Never manually edit `README*.md`, `bookmarks*.html`, or `feeds*.opml` — only edit `catalog.json`, then run `python build.py` (which auto-regenerates all docs, packs & diagrams) and `python digest.py --check`.
