@@ -13,7 +13,7 @@
 
 > A curated, high-signal starter kit for the AI landscape: one catalog.json generates browser bookmarks (bookmarks.html), RSS feeds (feeds.opml), and bilingual landscape docs.
 
-Currently curated: **10 categories** · **111 primary entries** · **19 standard RSS feeds** · **24 key people on X** · **9 community radars**.
+Currently curated: **10 categories** · **111 primary entries** · **19 standard RSS feeds** · **44 key people on X** · **9 community radars**.
 
 ## AI Landscape Map
 
@@ -35,7 +35,7 @@ Currently curated: **10 categories** · **111 primary entries** · **19 standard
    - **Safe Updates**: Importing never touches your other bookmarks, but browsers append rather than replace. Keep this kit in its own `AI` folder; when upgrading to a new version, delete the old `AI` folder first, then re-import to avoid duplicates.
 2. **One-Click Download & Import RSS Feeds (Zero Inbox Clutter)**:
    - **Standard RSS (works in every reader)**: [**`feeds.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds.opml) — official lab blogs, top tech blogs & open-source GitHub Releases (grouped under `AI / ...`).
-   - **Optional X / Key People Pack (for Folo / RSSHub)**: [**`feeds-x-folo.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds-x-folo.opml) — follow 24 frontline AI researchers & builders inside Folo without touching your X account or algorithmic feeds.
+   - **Optional X / Key People Pack (for Folo / RSSHub)**: [**`feeds-x-folo.opml`**](https://github.com/vicfeelingz/ai-landscape-kit/releases/latest/download/feeds-x-folo.opml) — follow 44 frontline AI researchers & builders inside Folo without touching your X account or algorithmic feeds.
    - In any RSS reader (Folo, NetNewsWire, Inoreader, Feedly, FreshRSS), choose **Import OPML** -> select the downloaded `.opml` file.
    - **Safe Updates**: Most RSS readers automatically deduplicate by feed URL on re-import (and won't touch your other folders), though removed feeds need manual unsubscribing.
 3. **Customize Locally**:
@@ -79,6 +79,10 @@ _The primary source of frontier intelligence: major foundation model labs and th
 - **[Noam Brown](https://x.com/polynoamial)** (`@polynoamial`): Reasoning & test-time scaling researcher, OpenAI
 - **[Amanda Askell](https://x.com/AmandaAskell)** (`@AmandaAskell`): Alignment & character lead for Claude, Anthropic
 - **[Junyang Lin](https://x.com/JustinLin610)** (`@JustinLin610`): Technical lead of Alibaba Qwen
+- **[Mark Chen](https://x.com/markchen90)** (`@markchen90`): Chief Research Officer, OpenAI
+- **[Jakub Pachocki](https://x.com/merettm)** (`@merettm`): Chief Scientist, OpenAI
+- **[Jie Tang](https://x.com/jietang)** (`@jietang`): Professor at Tsinghua & Founder of Z.ai (GLM)
+- **[Alexandr Wang](https://x.com/alexandr_wang)** (`@alexandr_wang`): Chief AI Officer at Meta (Superintelligence Labs) & Founder of Scale AI
 
 **Community Radars (Deep Dives)**
 - **[Awesome-LLM (Hannibal046)](https://github.com/Hannibal046/Awesome-LLM)**: Community index of LLM papers, open weights, and tooling
@@ -112,6 +116,8 @@ _How intelligence is measured—and how to audit benchmarks against Goodharting 
 
 **👤 Key People to Follow (X)**
 - **[Nathan Lambert](https://x.com/natolambert)** (`@natolambert`): Post-training, RLVR & open evals researcher (Interconnects / Ai2)
+- **[François Chollet](https://x.com/fchollet)** (`@fchollet`): Co-Founder of ARC Prize & Ndea; creator of ARC-AGI & Keras
+- **[Anastasios Angelopoulos](https://x.com/ml_angelopoulos)** (`@ml_angelopoulos`): Co-Founder & CEO, Arena (formerly LMArena)
 
 **Community Radars (Deep Dives)**
 - **[AI Agent Benchmark Compendium (philschmid)](https://github.com/philschmid/ai-agent-benchmark-compendium)**: Curated guide to 50+ modern AI agent benchmarks
@@ -163,6 +169,8 @@ _Human-facing AI products from conversational assistants to autonomous workplace
 - **[Boris Cherny](https://x.com/bcherny)** (`@bcherny`): Creator of Claude Code, Anthropic
 - **[Harrison Chase](https://x.com/hwchase17)** (`@hwchase17`): Co-Founder & CEO, LangChain
 - **[Nous Research](https://x.com/NousResearch)** (`@NousResearch`): Open-source AI lab behind Hermes Agent
+- **[Tibo](https://x.com/thsottiaux)** (`@thsottiaux`): Codex & ChatGPT lead, OpenAI
+- **[Varun Mohan](https://x.com/_mohansolo)** (`@_mohansolo`): Building Antigravity at Google DeepMind
 
 **Community Radars (Deep Dives)**
 - **[Awesome Agents (t-ai-labs)](https://github.com/t-ai-labs/awesome-agents)**: Directory of open-source agents, terminal runners, and automation frameworks
@@ -187,6 +195,7 @@ _Leading platforms for image, video, speech, music, and next-gen multimodal crea
 
 **👤 Key People to Follow (X)**
 - **[Cristóbal Valenzuela](https://x.com/c_valenzuelab)** (`@c_valenzuelab`): Co-Founder & CEO, Runway
+- **[Robin Rombach](https://x.com/robrombach)** (`@robrombach`): Co-Founder of Black Forest Labs (FLUX) & co-creator of Stable Diffusion
 
 </details>
 
@@ -222,6 +231,8 @@ _AI entering the physical world: world models for understanding physics (brain),
 - **[Yann LeCun](https://x.com/ylecun)** (`@ylecun`): Turing Award laureate; champion of JEPA & world models
 - **[Fei-Fei Li](https://x.com/drfeifei)** (`@drfeifei`): Co-Founder, World Labs (Spatial Intelligence)
 - **[Jim Fan](https://x.com/DrJimFan)** (`@DrJimFan`): Embodied AI & GEAR Lab lead, NVIDIA
+- **[Sergey Levine](https://x.com/svlevine)** (`@svlevine`): Professor at UC Berkeley & Co-Founder of Physical Intelligence (π0)
+- **[Alex Kendall](https://x.com/alexgkendall)** (`@alexgkendall`): Co-Founder & CEO of Wayve (Embodied AI & GAIA driving world model)
 
 **Community Radars (Deep Dives)**
 - **[Awesome-World-Models (NeuraLiying)](https://github.com/NeuraLiying/Awesome-World-Models)**: 340+ curated papers on world models and physical simulation
@@ -242,6 +253,7 @@ _AI accelerating biology, drug discovery, materials science, mathematics, and fu
 
 **👤 Key People to Follow (X)**
 - **[Google DeepMind](https://x.com/GoogleDeepMind)** (`@GoogleDeepMind`): Official hub for AlphaFold & AI for Science breakthroughs
+- **[Alex Rives](https://x.com/alexrives)** (`@alexrives`): Co-Founder & Chief Scientist, EvolutionaryScale (creator of ESM)
 
 </details>
 
@@ -274,6 +286,8 @@ _Developer-facing engineering foundation spanning open model hubs, datasets, tra
 - **[Andrej Karpathy](https://x.com/karpathy)** (`@karpathy`): AI researcher, educator & former Tesla AI / OpenAI
 - **[Clem Delangue](https://x.com/ClementDelangue)** (`@ClementDelangue`): Co-Founder & CEO, Hugging Face
 - **[Simon Willison](https://x.com/simonw)** (`@simonw`): Independent AI engineering practitioner & tool builder
+- **[Leandro von Werra](https://x.com/lvwerra)** (`@lvwerra`): Head of Research, Hugging Face (SmolLM & Smol Training Playbook)
+- **[Tri Dao](https://x.com/tri_dao)** (`@tri_dao`): Creator of FlashAttention & co-author of Mamba
 
 </details>
 
@@ -291,6 +305,7 @@ _The physical and economic foundation of AI: silicon, hardware benchmarks, compu
 
 **👤 Key People to Follow (X)**
 - **[Dylan Patel](https://x.com/dylan522p)** (`@dylan522p`): Founder & Chief Analyst, SemiAnalysis
+- **[Horace He](https://x.com/cHHillee)** (`@cHHillee`): AI systems & GPU performance researcher (ex-PyTorch / Thinking Machines)
 
 **Community Radars (Deep Dives)**
 - **[Awesome AI Infrastructure (awelist)](https://github.com/awelist/awesome-ai-infrastructure)**: Index of distributed training, serving engines, and MLOps infrastructure
@@ -334,6 +349,8 @@ _Where breakthroughs originate: daily paper feeds alongside the paradigm-definin
 **👤 Key People to Follow (X)**
 - **[Sebastian Raschka](https://x.com/rasbt)** (`@rasbt`): Author of Build a Large Language Model & Ahead of AI
 - **[AK (Daily Papers)](https://x.com/_akhaliq)** (`@_akhaliq`): Curator of daily frontier AI papers on Hugging Face
+- **[Chris Olah](https://x.com/ch402)** (`@ch402`): Co-Founder of mechanistic interpretability research at Anthropic
+- **[Andrew Ng](https://x.com/AndrewYNg)** (`@AndrewYNg`): Founder of DeepLearning.AI & Coursera; AI educator and agentic advocate
 
 </details>
 
@@ -362,6 +379,9 @@ _High-signal technical blogs, builder communities, frontier safety evaluations, 
 - **[Ethan Mollick](https://x.com/emollick)** (`@emollick`): Wharton professor tracking real-world AI adoption & impact
 - **[Jack Clark](https://x.com/jackclarkSF)** (`@jackclarkSF`): Co-Founder of Anthropic & author of Import AI
 - **[Lilian Weng](https://x.com/lilianweng)** (`@lilianweng`): AI researcher & author of Lil-Log technical reviews
+- **[Geoffrey Hinton](https://x.com/geoffreyhinton)** (`@geoffreyhinton`): Turing Award & Nobel Prize laureate; pioneer of deep learning & AI safety voice
+- **[Sam McCandlish](https://x.com/Sam_McCandlish)** (`@Sam_McCandlish`): Co-Founder & Responsible Scaling Officer, Anthropic; co-author of Scaling Laws
+- **[Daniel Kokotajlo](https://x.com/DKokotajlo)** (`@DKokotajlo`): AI futures & governance researcher (ex-OpenAI)
 
 **Community Radars (Deep Dives)**
 - **[Awesome AI Market Maps (joylarkin)](https://github.com/joylarkin/Awesome-AI-Market-Maps)**: 500+ VC and industry AI market maps
