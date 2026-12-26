@@ -16,7 +16,7 @@
 
 请扫描以下一手源在过去 24 小时内的关键动态：
 1. 公开 X 列表（44 位 AI 核心大脑）：https://x.com/i/lists/2136756696055980509
-2. 精简版 RSS 源列表：https://raw.githubusercontent.com/vicfeelingz/ai-landscape-radar/main/feeds-lite.opml
+2. 精简版 RSS 源列表：https://raw.githubusercontent.com/vicfeelingz/agentic-ai-radar/main/feeds-lite.opml
 
 请严格按以下格式输出一份「3 分钟中文晨报」（总字数 ≤ 800 字，宁缺毋滥；若某板块今天无真正大事，直接写“无重大变化”）：
 
@@ -42,7 +42,7 @@
 ```markdown
 你是我的首席 AI 产业分析师。我的阅读视角是「价值投资守底 + 超级智能进取」，我每天有深度研读时间，需要你先把过去 7 天的一手英文长文与研究报告提炼成一份高密度的中文周报，并帮我挑出最值得花时间读原文的 Top 3。
 
-数据源：本轮提供的 `raw-lite-7d-*.md`（或在线拉取 `https://raw.githubusercontent.com/vicfeelingz/ai-landscape-radar/main/feeds-lite.opml` 近 7 天全部更新）。
+数据源：本轮提供的 `raw-lite-7d-*.md`（或在线拉取 `https://raw.githubusercontent.com/vicfeelingz/agentic-ai-radar/main/feeds-lite.opml` 近 7 天全部更新）。
 
 请按以下结构输出中文周报（所有重要事实必须附带原文链接，不编造、不脑补）：
 

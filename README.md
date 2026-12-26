@@ -7,15 +7,15 @@
 </p>
 <p align="center">
   <strong>★ Lite Observer Edition (Investors &amp; Decision-Makers · Zero Code Repos)</strong><br/>
-  <a href="https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/bookmarks-lite.html"><img src="./assets/btn-dl-lite-en.png" alt="Download Lite EN Bookmarks" height="36" /></a>&nbsp;
-  <a href="https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/bookmarks-lite.zh-CN.html"><img src="./assets/btn-dl-lite-zh.png" alt="下载精简观察版中文书签" height="36" /></a>&nbsp;
-  <a href="https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/feeds-lite.opml"><img src="./assets/btn-dl-lite-opml.png" alt="Download Lite RSS OPML" height="36" /></a>
+  <a href="https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/bookmarks-lite.html"><img src="./assets/btn-dl-lite-en.png" alt="Download Lite EN Bookmarks" height="36" /></a>&nbsp;
+  <a href="https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/bookmarks-lite.zh-CN.html"><img src="./assets/btn-dl-lite-zh.png" alt="下载精简观察版中文书签" height="36" /></a>&nbsp;
+  <a href="https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/feeds-lite.opml"><img src="./assets/btn-dl-lite-opml.png" alt="Download Lite RSS OPML" height="36" /></a>
 </p>
 <p align="center">
   <strong>Full Landscape Edition (Researchers, Builders &amp; Deep Enthusiasts)</strong><br/>
-  <a href="https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/bookmarks.html"><img src="./assets/btn-dl-en.png" alt="Download Full EN Bookmarks" height="36" /></a>&nbsp;
-  <a href="https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/bookmarks.zh-CN.html"><img src="./assets/btn-dl-zh.png" alt="下载完整版中文书签" height="36" /></a>&nbsp;
-  <a href="https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/feeds.opml"><img src="./assets/btn-dl-opml.png" alt="Download Full RSS OPML" height="36" /></a>
+  <a href="https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/bookmarks.html"><img src="./assets/btn-dl-en.png" alt="Download Full EN Bookmarks" height="36" /></a>&nbsp;
+  <a href="https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/bookmarks.zh-CN.html"><img src="./assets/btn-dl-zh.png" alt="下载完整版中文书签" height="36" /></a>&nbsp;
+  <a href="https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/feeds.opml"><img src="./assets/btn-dl-opml.png" alt="Download Full RSS OPML" height="36" /></a>
 </p>
 <p align="center">
   🐦 <strong>Free 1-Click X Resonance Net (44 Frontline AI Minds, Zero Algorithm Noise):</strong> <a href="https://x.com/i/lists/2136756696055980509"><strong>Open AI Landscape Core on X ➔</strong></a>
@@ -54,15 +54,15 @@ Currently curated: **10 categories** · **Full Edition (143 bookmarks · 22 RSS)
 ## 5-Minute Quickstart
 
 1. **Choose Your Edition & Import Browser Bookmarks**:
-   - **★ Lite Observer Edition** *(recommended for investors & decision-makers; separate `AI (Lite)` folder)*: [**`bookmarks-lite.html`** (EN)](https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/bookmarks-lite.html) | [**`bookmarks-lite.zh-CN.html`** (ZH)](https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/bookmarks-lite.zh-CN.html)
-   - **Full Landscape Edition** *(recommended for researchers & builders; `AI` folder)*: [**`bookmarks.html`** (EN)](https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/bookmarks.html) | [**`bookmarks.zh-CN.html`** (ZH)](https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/bookmarks.zh-CN.html)
+   - **★ Lite Observer Edition** *(recommended for investors & decision-makers; separate `AI (Lite)` folder)*: [**`bookmarks-lite.html`** (EN)](https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/bookmarks-lite.html) | [**`bookmarks-lite.zh-CN.html`** (ZH)](https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/bookmarks-lite.zh-CN.html)
+   - **Full Landscape Edition** *(recommended for researchers & builders; `AI` folder)*: [**`bookmarks.html`** (EN)](https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/bookmarks.html) | [**`bookmarks.zh-CN.html`** (ZH)](https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/bookmarks.zh-CN.html)
    - Open Bookmark Manager (`Ctrl+Shift+O` / `Cmd+Option+B`) -> **Import Bookmarks**. Because Full and Lite use separate root folders, they never collide.
 2. **Import RSS Feeds (100% Free, Zero Inbox Clutter)**:
-   - **★ Lite RSS (17 core slow-variable feeds)**: [**`feeds-lite.opml`**](https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/feeds-lite.opml) (`AI Lite / ...` prefix)
-   - **Full RSS (22 feeds incl. engineering/research blogs)**: [**`feeds.opml`**](https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/feeds.opml) (`AI / ...` prefix)
+   - **★ Lite RSS (17 core slow-variable feeds)**: [**`feeds-lite.opml`**](https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/feeds-lite.opml) (`AI Lite / ...` prefix)
+   - **Full RSS (22 feeds incl. engineering/research blogs)**: [**`feeds.opml`**](https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/feeds.opml) (`AI / ...` prefix)
    - Import into Folo / NetNewsWire / Inoreader / Feedly / FreshRSS. *Note: `OpenAI News` sits behind Cloudflare WAF and may return 403 on some cloud readers; `Anthropic News & Engineering` use the community-maintained `Olshansk/rss-feeds` mirror.*
 3. **Follow the 44-Person X Resonance Net (Free)**:
-   - Open & follow [**AI Landscape Core (44 People)**](https://x.com/i/lists/2136756696055980509) — chronological timeline, zero algorithm noise. (Folo paid / self-hosted RSSHub users can also import [**`feeds-x-folo.opml`**](https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/feeds-x-folo.opml).)
+   - Open & follow [**AI Landscape Core (44 People)**](https://x.com/i/lists/2136756696055980509) — chronological timeline, zero algorithm noise. (Folo paid / self-hosted RSSHub users can also import [**`feeds-x-folo.opml`**](https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/feeds-x-folo.opml).)
 4. **Enable Agent-Driven Daily / Weekly Briefings (Works with ANY AI — Zero Lock-In)**:
    - **Cloud Scheduled Mode**: Copy the prompts in [`prompts/ai-digest-prompts.md`](./prompts/ai-digest-prompts.md) into **Gemini Scheduled Actions, ChatGPT Tasks, Meta Muse, Antigravity (`/schedule`), or OpenClaw**.
    - **Local Any-AI Mode (Zero API Key, No Special Client Needed)**: Run `python digest.py --days 7` (pure Python 3 stdlib fetches last 7 days of Lite RSS into a clean Markdown file — drop it into ChatGPT / Claude / Gemini / DeepSeek / any LLM you already use!), or run `python digest.py --check` to audit feed & link health.

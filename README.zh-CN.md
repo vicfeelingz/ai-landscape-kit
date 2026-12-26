@@ -7,15 +7,15 @@
 </p>
 <p align="center">
   <strong>★ 精简观察版 Lite（推荐：价值投资者、决策者与跨界观察者 · 零代码库噪音）</strong><br/>
-  <a href="https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/bookmarks-lite.zh-CN.html"><img src="./assets/btn-dl-lite-zh.png" alt="下载精简观察版中文书签" height="36" /></a>&nbsp;
-  <a href="https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/bookmarks-lite.html"><img src="./assets/btn-dl-lite-en.png" alt="Download Lite EN Bookmarks" height="36" /></a>&nbsp;
-  <a href="https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/feeds-lite.opml"><img src="./assets/btn-dl-lite-opml.png" alt="下载精简观察版 RSS" height="36" /></a>
+  <a href="https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/bookmarks-lite.zh-CN.html"><img src="./assets/btn-dl-lite-zh.png" alt="下载精简观察版中文书签" height="36" /></a>&nbsp;
+  <a href="https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/bookmarks-lite.html"><img src="./assets/btn-dl-lite-en.png" alt="Download Lite EN Bookmarks" height="36" /></a>&nbsp;
+  <a href="https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/feeds-lite.opml"><img src="./assets/btn-dl-lite-opml.png" alt="下载精简观察版 RSS" height="36" /></a>
 </p>
 <p align="center">
   <strong>全景完整版 Full（推荐：AI 研究者、开发者与深度从业者 · 含推理引擎与工程底座）</strong><br/>
-  <a href="https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/bookmarks.zh-CN.html"><img src="./assets/btn-dl-zh.png" alt="下载完整版中文书签" height="36" /></a>&nbsp;
-  <a href="https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/bookmarks.html"><img src="./assets/btn-dl-en.png" alt="Download Full EN Bookmarks" height="36" /></a>&nbsp;
-  <a href="https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/feeds.opml"><img src="./assets/btn-dl-opml.png" alt="下载完整版 RSS" height="36" /></a>
+  <a href="https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/bookmarks.zh-CN.html"><img src="./assets/btn-dl-zh.png" alt="下载完整版中文书签" height="36" /></a>&nbsp;
+  <a href="https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/bookmarks.html"><img src="./assets/btn-dl-en.png" alt="Download Full EN Bookmarks" height="36" /></a>&nbsp;
+  <a href="https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/feeds.opml"><img src="./assets/btn-dl-opml.png" alt="下载完整版 RSS" height="36" /></a>
 </p>
 <p align="center">
   🐦 <strong>免费一键追 44 位 AI 核心大脑（公开 X 共振雷达 · 纯时间线无算法噪音）：</strong> <a href="https://x.com/i/lists/2136756696055980509"><strong>打开 AI Landscape Core 列表 ➔</strong></a>
@@ -54,15 +54,15 @@
 ## 5 分钟上手指南
 
 1. **按定位选一个版本导入浏览器书签（Chrome / Edge / Firefox / Safari）**：
-   - **★ 精简观察版 Lite** *（推荐给投资者与跨界观察者，独立文件夹 `AI 精简观察版`，与完整版互不冲突）*：[**`bookmarks-lite.zh-CN.html`**（中文）](https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/bookmarks-lite.zh-CN.html) | [**`bookmarks-lite.html`**（英文）](https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/bookmarks-lite.html)
-   - **全景完整版 Full** *（推荐给开发者与研究者，文件夹 `AI`）*：[**`bookmarks.zh-CN.html`**（中文）](https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/bookmarks.zh-CN.html) | [**`bookmarks.html`**（英文）](https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/bookmarks.html)
+   - **★ 精简观察版 Lite** *（推荐给投资者与跨界观察者，独立文件夹 `AI 精简观察版`，与完整版互不冲突）*：[**`bookmarks-lite.zh-CN.html`**（中文）](https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/bookmarks-lite.zh-CN.html) | [**`bookmarks-lite.html`**（英文）](https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/bookmarks-lite.html)
+   - **全景完整版 Full** *（推荐给开发者与研究者，文件夹 `AI`）*：[**`bookmarks.zh-CN.html`**（中文）](https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/bookmarks.zh-CN.html) | [**`bookmarks.html`**（英文）](https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/bookmarks.html)
    - 打开书签管理器（Windows `Ctrl+Shift+O` / Mac `Cmd+Option+B`）→「导入书签」；日后升级时先删旧文件夹再导入，零重复。
 2. **一键导入高信噪比 RSS 订阅源（100% 免费通用）**：
-   - **★ 精简观察版 RSS（17 个终极慢变量，带 `AI Lite / ` 分组）**：[**`feeds-lite.opml`**](https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/feeds-lite.opml)
-   - **全景完整版 RSS（22 个源，带 `AI / ` 分组）**：[**`feeds.opml`**](https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/feeds.opml)
+   - **★ 精简观察版 RSS（17 个终极慢变量，带 `AI Lite / ` 分组）**：[**`feeds-lite.opml`**](https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/feeds-lite.opml)
+   - **全景完整版 RSS（22 个源，带 `AI / ` 分组）**：[**`feeds.opml`**](https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/feeds.opml)
    - 导入 Folo / NetNewsWire / Inoreader / Feedly / Fluent Reader 即可。*注：`OpenAI News` 套有 Cloudflare 反爬，部分云端阅读器可能偶发 403（本地桌面阅读器通常正常）；`Anthropic News / Engineering` 采用社区稳定维护的 `Olshansk/rss-feeds` 镜像。*
 3. **一键关注 44 位 AI 核心大脑（X 共振网）**：
-   - **最推荐（免费）**：直接关注公开 X List [**AI Landscape Core（44 人）**](https://x.com/i/lists/2136756696055980509)。（Folo 付费版 / 自建 RSSHub 用户也可导入 [**`feeds-x-folo.opml`**](https://github.com/vicfeelingz/ai-landscape-radar/releases/latest/download/feeds-x-folo.opml)。）
+   - **最推荐（免费）**：直接关注公开 X List [**AI Landscape Core（44 人）**](https://x.com/i/lists/2136756696055980509)。（Folo 付费版 / 自建 RSSHub 用户也可导入 [**`feeds-x-folo.opml`**](https://github.com/vicfeelingz/agentic-ai-radar/releases/latest/download/feeds-x-folo.opml)。）
 4. **开启智能体自动中文日报 / 周报（不绑定任何模型，任意 AI 通用）**：
    - **云端定时模式**：直接复制 [`prompts/ai-digest-prompts.md`](./prompts/ai-digest-prompts.md) 中的模板，配进 **Gemini Scheduled Actions、ChatGPT Tasks、Meta Muse、Antigravity (`/schedule`) 或 OpenClaw**，自动按天/按周推送中文简报。
    - **本地零门槛模式（零 API Key、无需安装特定客户端）**：运行 `python digest.py --days 7`（纯 Python 标准库拉取近 7 天精简版 RSS 汇总成干净 Markdown，直接丢给 ChatGPT / Claude / Gemini / DeepSeek / Kimi / 豆包等**任意 AI**即可出中文周报），或运行 `python digest.py --check` 一键体检全站死链与停更源。

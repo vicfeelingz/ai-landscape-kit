@@ -27,7 +27,7 @@ from xml.sax.saxutils import escape as xml_escape
 
 ROOT = Path(__file__).resolve().parent
 CATALOG_PATH = ROOT / "catalog.json"
-REPO_SLUG = "vicfeelingz/ai-landscape-radar"
+REPO_SLUG = "vicfeelingz/agentic-ai-radar"
 X_LIST_URL = "https://x.com/i/lists/2136756696055980509"
 
 # Relative asset paths so every rebuild + push updates GitHub visuals automatically (zero manual CDN steps)
