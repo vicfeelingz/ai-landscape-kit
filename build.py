@@ -24,6 +24,18 @@ from xml.sax.saxutils import escape as xml_escape
 ROOT = Path(__file__).resolve().parent
 CATALOG_PATH = ROOT / "catalog.json"
 
+# Hosted on GitHub user-attachments CDN (same as microsoft/vscode) for 100% mobile/China reliability
+ASSET_URLS = {
+    "banner": "https://github.com/user-attachments/assets/e864a243-55fd-442a-970a-f8bb4dcbaf07",
+    "btn-dl-en": "https://github.com/user-attachments/assets/41799ed9-37f7-450e-bc51-28c12e54a3ad",
+    "btn-dl-opml": "https://github.com/user-attachments/assets/48977211-5fbe-4943-8500-28596890201d",
+    "btn-dl-zh": "https://github.com/user-attachments/assets/e2410268-d787-426f-9016-d59c2da80f18",
+    "landscape-map-en": "https://github.com/user-attachments/assets/e7688d57-faa2-4753-bfa3-76226b40d159",
+    "landscape-map-zh": "https://github.com/user-attachments/assets/9ad6273c-9e7f-4557-8f5c-6e1865ef283e",
+    "switch-to-en": "https://github.com/user-attachments/assets/d0e1463d-2101-4331-9b3b-77f7401b9321",
+    "switch-to-zh": "https://github.com/user-attachments/assets/12b4d796-2687-4bc9-abe9-d47bf9405aa7",
+}
+
 
 def load_catalog() -> dict:
     with CATALOG_PATH.open("r", encoding="utf-8") as f:
@@ -496,12 +508,12 @@ def build_readme_md(catalog: dict, lang: str) -> str:
         switcher = "\n".join(
             [
                 '<p align="center">',
-                '  <a href="./README.zh-CN.md"><img src="./assets/switch-to-zh.png" alt="切换至简体中文版" width="100%" /></a>',
+                f'  <a href="./README.zh-CN.md"><img src="{ASSET_URLS["switch-to-zh"]}" alt="切换至简体中文版" width="100%" /></a>',
                 "</p>",
                 '<p align="center">',
-                f'  <a href="{dl_en}"><img src="./assets/btn-dl-en.png" alt="Download English Bookmarks" height="38" /></a>&nbsp;',
-                f'  <a href="{dl_zh}"><img src="./assets/btn-dl-zh.png" alt="直接下载中文书签" height="38" /></a>&nbsp;',
-                f'  <a href="{dl_opml}"><img src="./assets/btn-dl-opml.png" alt="Download RSS OPML" height="38" /></a>',
+                f'  <a href="{dl_en}"><img src="{ASSET_URLS["btn-dl-en"]}" alt="Download English Bookmarks" height="38" /></a>&nbsp;',
+                f'  <a href="{dl_zh}"><img src="{ASSET_URLS["btn-dl-zh"]}" alt="直接下载中文书签" height="38" /></a>&nbsp;',
+                f'  <a href="{dl_opml}"><img src="{ASSET_URLS["btn-dl-opml"]}" alt="Download RSS OPML" height="38" /></a>',
                 "</p>",
             ]
         )
@@ -515,7 +527,7 @@ def build_readme_md(catalog: dict, lang: str) -> str:
             "## AI Landscape Map",
             "",
             '<p align="center">',
-            '  <img src="./assets/landscape-map-en.png" alt="AI Landscape Architecture Map" width="100%" />',
+            f'  <img src="{ASSET_URLS["landscape-map-en"]}" alt="AI Landscape Architecture Map" width="100%" />',
             "</p>",
             "",
             "## Why This Kit?",
@@ -562,12 +574,12 @@ def build_readme_md(catalog: dict, lang: str) -> str:
         switcher = "\n".join(
             [
                 '<p align="center">',
-                '  <a href="./README.md"><img src="./assets/switch-to-en.png" alt="Switch to English" width="100%" /></a>',
+                f'  <a href="./README.md"><img src="{ASSET_URLS["switch-to-en"]}" alt="Switch to English" width="100%" /></a>',
                 "</p>",
                 '<p align="center">',
-                f'  <a href="{dl_zh}"><img src="./assets/btn-dl-zh.png" alt="直接下载中文书签" height="38" /></a>&nbsp;',
-                f'  <a href="{dl_en}"><img src="./assets/btn-dl-en.png" alt="Download English Bookmarks" height="38" /></a>&nbsp;',
-                f'  <a href="{dl_opml}"><img src="./assets/btn-dl-opml.png" alt="直接下载 RSS OPML" height="38" /></a>',
+                f'  <a href="{dl_zh}"><img src="{ASSET_URLS["btn-dl-zh"]}" alt="直接下载中文书签" height="38" /></a>&nbsp;',
+                f'  <a href="{dl_en}"><img src="{ASSET_URLS["btn-dl-en"]}" alt="Download English Bookmarks" height="38" /></a>&nbsp;',
+                f'  <a href="{dl_opml}"><img src="{ASSET_URLS["btn-dl-opml"]}" alt="直接下载 RSS OPML" height="38" /></a>',
                 "</p>",
             ]
         )
@@ -581,7 +593,7 @@ def build_readme_md(catalog: dict, lang: str) -> str:
             "## AI 全景架构图（Landscape Mapping）",
             "",
             '<p align="center">',
-            '  <img src="./assets/landscape-map-zh.png" alt="AI 全景架构图" width="100%" />',
+            f'  <img src="{ASSET_URLS["landscape-map-zh"]}" alt="AI 全景架构图" width="100%" />',
             "</p>",
             "",
             "## 为什么做这套信息系统？",
@@ -627,7 +639,7 @@ def build_readme_md(catalog: dict, lang: str) -> str:
 
     lines = [
         '<p align="center">',
-        '  <img src="./assets/banner.png" alt="AI Landscape Kit · AI 全景信息系统" width="100%" />',
+        f'  <img src="{ASSET_URLS["banner"]}" alt="AI Landscape Kit · AI 全景信息系统" width="100%" />',
         "</p>",
         "",
         switcher,
@@ -717,24 +729,26 @@ def main() -> None:
         out_path.parent.mkdir(parents=True, exist_ok=True)
         out_path.write_text(content, encoding="utf-8")
 
-    # Render all SVG assets to 2x Retina PNGs for 100% mobile/iOS/GitHub compatibility
-    browser = find_headless_browser()
-    png_specs = [
-        ("assets/banner.svg", "assets/banner.png", 960, 176),
-        ("assets/landscape-map-en.svg", "assets/landscape-map-en.png", 960, 854),
-        ("assets/landscape-map-zh.svg", "assets/landscape-map-zh.png", 960, 854),
-        ("assets/switch-to-zh.svg", "assets/switch-to-zh.png", 880, 68),
-        ("assets/switch-to-en.svg", "assets/switch-to-en.png", 880, 68),
-        ("assets/btn-dl-zh.svg", "assets/btn-dl-zh.png", 232, 40),
-        ("assets/btn-dl-en.svg", "assets/btn-dl-en.png", 242, 40),
-        ("assets/btn-dl-opml.svg", "assets/btn-dl-opml.png", 214, 40),
-    ]
-    if browser:
-        for svg_rel, png_rel, w, h in png_specs:
-            render_svg_to_png(browser, ROOT / svg_rel, ROOT / png_rel, w, h)
-        print(f"Rendered {len(png_specs)} 2x Retina PNGs via {Path(browser).name}.")
-    else:
-        print("WARN: No headless Chrome/Edge found; skipped PNG rendering.")
+    # Render all SVG assets to 2x Retina PNGs unless --skip-png is passed
+    import sys
+    if "--skip-png" not in sys.argv:
+        browser = find_headless_browser()
+        png_specs = [
+            ("assets/banner.svg", "assets/banner.png", 960, 176),
+            ("assets/landscape-map-en.svg", "assets/landscape-map-en.png", 960, 854),
+            ("assets/landscape-map-zh.svg", "assets/landscape-map-zh.png", 960, 854),
+            ("assets/switch-to-zh.svg", "assets/switch-to-zh.png", 880, 68),
+            ("assets/switch-to-en.svg", "assets/switch-to-en.png", 880, 68),
+            ("assets/btn-dl-zh.svg", "assets/btn-dl-zh.png", 232, 40),
+            ("assets/btn-dl-en.svg", "assets/btn-dl-en.png", 242, 40),
+            ("assets/btn-dl-opml.svg", "assets/btn-dl-opml.png", 214, 40),
+        ]
+        if browser:
+            for svg_rel, png_rel, w, h in png_specs:
+                render_svg_to_png(browser, ROOT / svg_rel, ROOT / png_rel, w, h)
+            print(f"Rendered {len(png_specs)} 2x Retina PNGs via {Path(browser).name}.")
+        else:
+            print("WARN: No headless Chrome/Edge found; skipped PNG rendering.")
 
     # Sanity check: detect duplicate URLs
     seen_urls: dict[str, str] = {}
