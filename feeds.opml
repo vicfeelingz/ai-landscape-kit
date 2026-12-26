@@ -1,27 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <opml version="2.0">
   <head>
-    <title>AI Landscape Kit - RSS Feeds</title>
+    <title>AI Landscape Kit - Standard RSS Feeds</title>
   </head>
   <body>
-    <outline text="01 Foundation Models &amp; Labs" title="01 Foundation Models &amp; Labs">
+    <outline text="AI / 01 Foundation Models &amp; Labs" title="AI / 01 Foundation Models &amp; Labs">
       <outline type="rss" text="OpenAI News" title="OpenAI News" xmlUrl="https://openai.com/news/rss.xml" htmlUrl="https://openai.com/" />
       <outline type="rss" text="Google DeepMind Blog" title="Google DeepMind Blog" xmlUrl="https://deepmind.google/blog/rss.xml" htmlUrl="https://deepmind.google/" />
     </outline>
-    <outline text="07 Open Source, Data &amp; Dev Stack" title="07 Open Source, Data &amp; Dev Stack">
-      <outline type="rss" text="Hugging Face Blog" title="Hugging Face Blog" xmlUrl="https://huggingface.co/blog/feed.xml" htmlUrl="https://huggingface.co/" />
+    <outline text="AI / 03 Assistants &amp; Agents" title="AI / 03 Assistants &amp; Agents">
+      <outline type="rss" text="OpenClaw Releases" title="OpenClaw Releases" xmlUrl="https://github.com/openclaw/openclaw/releases.atom" htmlUrl="https://github.com/openclaw/openclaw" />
+      <outline type="rss" text="Hermes Agent Releases" title="Hermes Agent Releases" xmlUrl="https://github.com/NousResearch/hermes-agent/releases.atom" htmlUrl="https://github.com/NousResearch/hermes-agent" />
     </outline>
-    <outline text="08 Compute, Chips &amp; Infrastructure" title="08 Compute, Chips &amp; Infrastructure">
+    <outline text="AI / 06 AI for Science" title="AI / 06 AI for Science">
+      <outline type="rss" text="AlphaFold Releases" title="AlphaFold Releases" xmlUrl="https://github.com/google-deepmind/alphafold/releases.atom" htmlUrl="https://github.com/google-deepmind/alphafold" />
+    </outline>
+    <outline text="AI / 07 Open Source, Data &amp; Dev Stack" title="AI / 07 Open Source, Data &amp; Dev Stack">
+      <outline type="rss" text="Hugging Face Blog" title="Hugging Face Blog" xmlUrl="https://huggingface.co/blog/feed.xml" htmlUrl="https://huggingface.co/" />
+      <outline type="rss" text="Ollama Releases" title="Ollama Releases" xmlUrl="https://github.com/ollama/ollama/releases.atom" htmlUrl="https://ollama.com/" />
+      <outline type="rss" text="LangGraph Releases" title="LangGraph Releases" xmlUrl="https://github.com/langchain-ai/langgraph/releases.atom" htmlUrl="https://github.com/langchain-ai/langgraph" />
+    </outline>
+    <outline text="AI / 08 Compute, Chips &amp; Infrastructure" title="AI / 08 Compute, Chips &amp; Infrastructure">
       <outline type="rss" text="NVIDIA Technical Blog" title="NVIDIA Technical Blog" xmlUrl="https://developer.nvidia.com/blog/feed/" htmlUrl="https://developer.nvidia.com/ai-hardware-benchmarks" />
       <outline type="rss" text="Epoch AI Updates" title="Epoch AI Updates" xmlUrl="https://epoch.ai/changelog.xml" htmlUrl="https://epoch.ai/" />
       <outline type="rss" text="SemiAnalysis" title="SemiAnalysis" xmlUrl="https://newsletter.semianalysis.com/feed" htmlUrl="https://semianalysis.com/" />
     </outline>
-    <outline text="09 Research &amp; Landmark Papers" title="09 Research &amp; Landmark Papers">
+    <outline text="AI / 09 Research &amp; Landmark Papers" title="AI / 09 Research &amp; Landmark Papers">
       <outline type="rss" text="arXiv cs.AI" title="arXiv cs.AI" xmlUrl="https://rss.arxiv.org/rss/cs.AI" htmlUrl="https://arxiv.org/" />
       <outline type="rss" text="Google Research Blog" title="Google Research Blog" xmlUrl="https://research.google/blog/rss/" htmlUrl="https://research.google/blog/" />
       <outline type="rss" text="BAIR Blog" title="BAIR Blog" xmlUrl="https://bair.berkeley.edu/blog/feed.xml" htmlUrl="https://bair.berkeley.edu/blog/" />
     </outline>
-    <outline text="10 Industry, Safety &amp; Governance" title="10 Industry, Safety &amp; Governance">
+    <outline text="AI / 10 Industry, Safety &amp; Governance" title="AI / 10 Industry, Safety &amp; Governance">
       <outline type="rss" text="Hacker News" title="Hacker News" xmlUrl="https://news.ycombinator.com/rss" htmlUrl="https://news.ycombinator.com/" />
       <outline type="rss" text="Lil'Log (Lilian Weng)" title="Lil'Log (Lilian Weng)" xmlUrl="https://lilianweng.github.io/index.xml" htmlUrl="https://lilianweng.github.io/" />
       <outline type="rss" text="Ahead of AI" title="Ahead of AI" xmlUrl="https://magazine.sebastianraschka.com/feed" htmlUrl="https://magazine.sebastianraschka.com/" />
