@@ -23,6 +23,7 @@ from xml.sax.saxutils import escape as xml_escape
 
 ROOT = Path(__file__).resolve().parent
 CATALOG_PATH = ROOT / "catalog.json"
+X_LIST_URL = "https://x.com/i/lists/2136756696055980509"
 
 # Hosted on GitHub user-attachments CDN (same as microsoft/vscode) for 100% mobile/China reliability
 ASSET_URLS = {
@@ -553,6 +554,9 @@ def build_readme_md(catalog: dict, lang: str) -> str:
                 f'  <a href="{dl_zh}"><img src="{ASSET_URLS["btn-dl-zh"]}" alt="直接下载中文书签" height="38" /></a>&nbsp;',
                 f'  <a href="{dl_opml}"><img src="{ASSET_URLS["btn-dl-opml"]}" alt="Download RSS OPML" height="38" /></a>',
                 "</p>",
+                '<p align="center">',
+                f'  🐦 <strong>Free 1-Click X List (44 Frontline AI Minds, Zero Algorithm Noise):</strong> <a href="{X_LIST_URL}"><strong>Open AI Landscape Core on X ➔</strong></a>',
+                "</p>",
             ]
         )
         stats = (
@@ -582,11 +586,13 @@ def build_readme_md(catalog: dict, lang: str) -> str:
             "   - Open your browser's Bookmark Manager (`Ctrl+Shift+O` on Windows / `Cmd+Option+B` on Mac) -> **Import Bookmarks** -> choose the downloaded `.html` file.",
             "   - **Safe Updates**: Importing never touches your other bookmarks, but browsers append rather than replace. Keep this kit in its own `AI` folder; when upgrading to a new version, delete the old `AI` folder first, then re-import to avoid duplicates.",
             "2. **One-Click Download & Import RSS Feeds (Zero Inbox Clutter)**:",
-            f"   - **Standard RSS (works in every reader)**: [**`feeds.opml`**]({dl_opml}) — official lab blogs, top tech blogs & open-source GitHub Releases (grouped under `AI / ...`).",
-            f"   - **Optional X / Key People Pack (for Folo / RSSHub)**: [**`feeds-x-folo.opml`**]({dl_x_opml}) — follow {total_people} frontline AI researchers & builders inside Folo without touching your X account or algorithmic feeds.",
-            "   - In any RSS reader (Folo, NetNewsWire, Inoreader, Feedly, FreshRSS), choose **Import OPML** -> select the downloaded `.opml` file.",
+            f"   - **Standard RSS (100% free, works in every reader)**: [**`feeds.opml`**]({dl_opml}) — official lab blogs, top tech blogs & open-source GitHub Releases (grouped under `AI / ...`).",
+            "   - In any RSS reader (Folo, NetNewsWire, Inoreader, Feedly, FreshRSS), choose **Import OPML** -> select `feeds.opml`.",
             "   - **Safe Updates**: Most RSS readers automatically deduplicate by feed URL on re-import (and won't touch your other folders), though removed feeds need manual unsubscribing.",
-            "3. **Customize Locally**:",
+            "3. **Follow 44 Frontline AI Key People on X (100% Free, Zero Algorithm Noise)**:",
+            f"   - **Recommended (Free for everyone)**: Open & follow our curated public X List [**AI Landscape Core (44 People)**]({X_LIST_URL}) — chronological timeline, no algorithmic For You noise, no need to follow accounts one by one.",
+            f"   - **Optional (Folo Paid / Self-Hosted RSSHub)**: Download [**`feeds-x-folo.opml`**]({dl_x_opml}) *(note: subscribing to X routes in Folo requires a Basic paid plan or a self-hosted RSSHub instance)*.",
+            "4. **Customize Locally**:",
             "   - Edit [`catalog.json`](./catalog.json) and run `python build.py`.",
             "",
             "---",
@@ -621,6 +627,9 @@ def build_readme_md(catalog: dict, lang: str) -> str:
                 f'  <a href="{dl_en}"><img src="{ASSET_URLS["btn-dl-en"]}" alt="Download English Bookmarks" height="38" /></a>&nbsp;',
                 f'  <a href="{dl_opml}"><img src="{ASSET_URLS["btn-dl-opml"]}" alt="直接下载 RSS OPML" height="38" /></a>',
                 "</p>",
+                '<p align="center">',
+                f'  🐦 <strong>免费一键追 44 位 AI 核心大脑（公开 X List · 纯时间线无算法噪音）：</strong> <a href="{X_LIST_URL}"><strong>打开 AI Landscape Core 列表 ➔</strong></a>',
+                "</p>",
             ]
         )
         stats = (
@@ -649,12 +658,14 @@ def build_readme_md(catalog: dict, lang: str) -> str:
             f"   - 点击直接下载到本地：[**`bookmarks.zh-CN.html`**（中文版）]({dl_zh}) 或 [**`bookmarks.html`**（英文版）]({dl_en})。",
             "   - 打开浏览器书签管理器（Windows 按 `Ctrl+Shift+O`，Mac 按 `Cmd+Option+B`）→ 点击右上角菜单「导入书签」→ 选中刚下载的 `.html` 文件。",
             "   - **安全升级小贴士**：导入**绝不会影响你原有的其他书签**，但浏览器默认是“追加”而非覆盖。建议保持独立的 `AI` 文件夹；以后升级新版时，先删掉旧的 `AI` 文件夹再导入即可，零重复且同步增删。",
-            "2. **一键下载并导入 RSS 订阅源（零邮箱污染、无算法推荐）**：",
-            f"   - **通用标准版（所有阅读器 100% 通用）**：点击直接下载 [**`feeds.opml`**]({dl_opml})（官方博客 + 一线技术博客 + 核心开源项目 GitHub Releases，统一带 `AI / ` 前缀分组）。",
-            f"   - **Folo / RSSHub 专属扩展包（可选 · 一线人物 X 动态）**：点击直接下载 [**`feeds-x-folo.opml`**]({dl_x_opml})，在 Folo 中一键批量追 {total_people} 位一线核心人物的 X 动态，不碰你的 X 账号、0 封号风险。",
-            "   - 在任意 RSS 阅读器（如 Folo / NetNewsWire / Inoreader / Feedly）中选择「导入 OPML」→ 选中下载的 `.opml` 文件。",
+            "2. **一键下载并导入 RSS 订阅源（100% 免费、零邮箱污染）**：",
+            f"   - **通用标准版（所有阅读器免费通用）**：点击直接下载 [**`feeds.opml`**]({dl_opml})（官方博客 + 一线技术博客 + 核心开源项目 GitHub Releases，统一带 `AI / ` 前缀分组）。",
+            "   - 在任意 RSS 阅读器（如 Folo / NetNewsWire / Inoreader / Feedly / Fluent Reader）中选择「导入 OPML」→ 选中 `feeds.opml`。",
             "   - **安全升级小贴士**：主流 RSS 阅读器重复导入时会自动按链接去重，不会打乱你原有的其他分组；若新版移除了个别旧源，手动取消订阅即可。",
-            "3. **本地维护与二次定制（可选，面向开发者）**：",
+            "3. **一键追踪 44 位 AI 一线核心人物（X 动态）**：",
+            f"   - **最推荐（完全免费）**：直接打开并关注我们维护的公开 X List：[**AI Landscape Core（44 位核心大脑）**]({X_LIST_URL})——纯按时间倒序、无推荐流算法噪音、无需一个个手动点关注。",
+            f"   - **可选（Folo 付费版 / 自建 RSSHub 用户）**：也可下载 [**`feeds-x-folo.opml`**]({dl_x_opml}) 批量导入阅读器 *（注：Folo 订阅 X 源需要 Basic 付费会员，免费用户直接使用上方公开 X List 即可）*。",
+            "4. **本地维护与二次定制（可选，面向开发者）**：",
             "   - 编辑 [`catalog.json`](./catalog.json)，运行 `python build.py` 即可一键重新生成全部文件。",
             "",
             "---",
