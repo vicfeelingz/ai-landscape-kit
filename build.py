@@ -15,6 +15,9 @@ from __future__ import annotations
 
 import html
 import json
+import shutil
+import subprocess
+import tempfile
 from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
 
@@ -112,6 +115,62 @@ def build_feeds_opml(catalog: dict) -> str:
 
     lines.extend(["  </body>", "</opml>", ""])
     return "\n".join(lines)
+
+
+def build_dl_button_svg(label: str, bg: str, border: str, width: int) -> str:
+    """Generate a crisp pill download button SVG (rendered to 2x PNG for 100% mobile compatibility)."""
+    font_sans = "'PingFang SC', 'Microsoft YaHei', 'Inter', 'Segoe UI', sans-serif"
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 40" width="{width}" height="40" role="img" aria-label="{html.escape(label)}">
+  <rect x="1" y="1" width="{width - 2}" height="38" rx="10" fill="{bg}" stroke="{border}" stroke-width="1.5"/>
+  <text x="{width / 2:.1f}" y="25.5" text-anchor="middle" font-family="{font_sans}" font-size="14.5" font-weight="800" fill="#FFFFFF">{html.escape(label)}</text>
+</svg>
+"""
+
+
+def find_headless_browser() -> str | None:
+    candidates = [
+        r"C:\Program Files\Google\Chrome\Application\chrome.exe",
+        r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
+        r"C:\Program Files\Microsoft\Edge\Application\msedge.exe",
+        shutil.which("google-chrome"),
+        shutil.which("chromium"),
+        shutil.which("msedge"),
+    ]
+    for path in candidates:
+        if path and Path(path).exists():
+            return str(path)
+    return None
+
+
+def render_svg_to_png(browser: str, svg_path: Path, png_path: Path, width: int, height: int) -> None:
+    """Render an SVG file to a crisp 2x Retina PNG using headless Chrome/Edge."""
+    svg_uri = svg_path.resolve().as_uri()
+    wrapper_html = (
+        "<!DOCTYPE html><html><head><meta charset='utf-8'>"
+        "<style>html,body{margin:0;padding:0;background:transparent;overflow:hidden;}"
+        f"img{{display:block;width:{width}px;height:{height}px;}}</style></head>"
+        f"<body><img src='{svg_uri}'/></body></html>"
+    )
+    with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False, encoding="utf-8") as tmp:
+        tmp.write(wrapper_html)
+        tmp_path = Path(tmp.name)
+    try:
+        cmd = [
+            browser,
+            "--headless=new",
+            "--disable-gpu",
+            "--hide-scrollbars",
+            "--default-background-color=00000000",
+            "--force-device-scale-factor=2",
+            f"--window-size={width},{height}",
+            f"--screenshot={png_path.resolve()}",
+            tmp_path.resolve().as_uri(),
+        ]
+        res = subprocess.run(cmd, capture_output=True, timeout=30)
+        if res.returncode != 0 or not png_path.exists():
+            raise RuntimeError(f"Failed rendering {svg_path.name}: {res.stderr.decode('utf-8', errors='replace')}")
+    finally:
+        tmp_path.unlink(missing_ok=True)
 
 
 def build_banner_svg() -> str:
@@ -437,12 +496,12 @@ def build_readme_md(catalog: dict, lang: str) -> str:
         switcher = "\n".join(
             [
                 '<p align="center">',
-                '  <a href="./README.zh-CN.md"><img src="./assets/switch-to-zh.svg" alt="切换至简体中文版" width="100%" /></a>',
+                '  <a href="./README.zh-CN.md"><img src="./assets/switch-to-zh.png" alt="切换至简体中文版" width="100%" /></a>',
                 "</p>",
                 '<p align="center">',
-                f'  <a href="{dl_en}"><img src="https://img.shields.io/badge/Download-Bookmarks_EN-0ea5e9?style=for-the-badge" alt="Download English Bookmarks" /></a>',
-                f'  <a href="{dl_zh}"><img src="https://img.shields.io/badge/%E7%9B%B4%E6%8E%A5%E4%B8%8B%E8%BD%BD-%E4%B8%AD%E6%96%87%E4%B9%A6%E7%AD%BE_HTML-10b981?style=for-the-badge" alt="直接下载中文书签" /></a>',
-                f'  <a href="{dl_opml}"><img src="https://img.shields.io/badge/Download-RSS_OPML-f59e0b?style=for-the-badge" alt="Download RSS OPML" /></a>',
+                f'  <a href="{dl_en}"><img src="./assets/btn-dl-en.png" alt="Download English Bookmarks" height="38" /></a>&nbsp;',
+                f'  <a href="{dl_zh}"><img src="./assets/btn-dl-zh.png" alt="直接下载中文书签" height="38" /></a>&nbsp;',
+                f'  <a href="{dl_opml}"><img src="./assets/btn-dl-opml.png" alt="Download RSS OPML" height="38" /></a>',
                 "</p>",
             ]
         )
@@ -456,7 +515,7 @@ def build_readme_md(catalog: dict, lang: str) -> str:
             "## AI Landscape Map",
             "",
             '<p align="center">',
-            '  <img src="./assets/landscape-map-en.svg" alt="AI Landscape Architecture Map" width="100%" />',
+            '  <img src="./assets/landscape-map-en.png" alt="AI Landscape Architecture Map" width="100%" />',
             "</p>",
             "",
             "## Why This Kit?",
@@ -503,12 +562,12 @@ def build_readme_md(catalog: dict, lang: str) -> str:
         switcher = "\n".join(
             [
                 '<p align="center">',
-                '  <a href="./README.md"><img src="./assets/switch-to-en.svg" alt="Switch to English" width="100%" /></a>',
+                '  <a href="./README.md"><img src="./assets/switch-to-en.png" alt="Switch to English" width="100%" /></a>',
                 "</p>",
                 '<p align="center">',
-                f'  <a href="{dl_zh}"><img src="https://img.shields.io/badge/%E7%82%B9%E5%87%BB%E7%9B%B4%E6%8E%A5%E4%B8%8B%E8%BD%BD-%E4%B8%AD%E6%96%87%E4%B9%A6%E7%AD%BE_HTML-10b981?style=for-the-badge" alt="直接下载中文书签" /></a>',
-                f'  <a href="{dl_en}"><img src="https://img.shields.io/badge/Download-English_Bookmarks-0ea5e9?style=for-the-badge" alt="Download English Bookmarks" /></a>',
-                f'  <a href="{dl_opml}"><img src="https://img.shields.io/badge/%E7%82%B9%E5%87%BB%E7%9B%B4%E6%8E%A5%E4%B8%8B%E8%BD%BD-RSS_%E8%AE%A2%E9%98%85%E6%BA%90_OPML-f59e0b?style=for-the-badge" alt="直接下载 RSS OPML" /></a>',
+                f'  <a href="{dl_zh}"><img src="./assets/btn-dl-zh.png" alt="直接下载中文书签" height="38" /></a>&nbsp;',
+                f'  <a href="{dl_en}"><img src="./assets/btn-dl-en.png" alt="Download English Bookmarks" height="38" /></a>&nbsp;',
+                f'  <a href="{dl_opml}"><img src="./assets/btn-dl-opml.png" alt="直接下载 RSS OPML" height="38" /></a>',
                 "</p>",
             ]
         )
@@ -522,7 +581,7 @@ def build_readme_md(catalog: dict, lang: str) -> str:
             "## AI 全景架构图（Landscape Mapping）",
             "",
             '<p align="center">',
-            '  <img src="./assets/landscape-map-zh.svg" alt="AI 全景架构图" width="100%" />',
+            '  <img src="./assets/landscape-map-zh.png" alt="AI 全景架构图" width="100%" />',
             "</p>",
             "",
             "## 为什么做这套信息系统？",
@@ -568,7 +627,7 @@ def build_readme_md(catalog: dict, lang: str) -> str:
 
     lines = [
         '<p align="center">',
-        '  <img src="./assets/banner.svg" alt="AI Landscape Kit · AI 全景信息系统" width="100%" />',
+        '  <img src="./assets/banner.png" alt="AI Landscape Kit · AI 全景信息系统" width="100%" />',
         "</p>",
         "",
         switcher,
@@ -648,14 +707,34 @@ def main() -> None:
         "assets/landscape-map-zh.svg": build_landscape_svg(catalog, "zh"),
         "assets/switch-to-zh.svg": build_lang_switch_svg("zh"),
         "assets/switch-to-en.svg": build_lang_switch_svg("en"),
-        "assets/badge-expand-zh.svg": build_expand_badge_svg("zh"),
-        "assets/badge-expand-en.svg": build_expand_badge_svg("en"),
+        "assets/btn-dl-zh.svg": build_dl_button_svg("⬇ 直接下载中文书签 (HTML)", "#059669", "#6EE7B7", 232),
+        "assets/btn-dl-en.svg": build_dl_button_svg("⬇ English Bookmarks (HTML)", "#0284C7", "#7DD3FC", 242),
+        "assets/btn-dl-opml.svg": build_dl_button_svg("⬇ 直接下载 RSS (OPML)", "#D97706", "#FCD34D", 214),
     }
 
     for filename, content in outputs.items():
         out_path = ROOT / filename
         out_path.parent.mkdir(parents=True, exist_ok=True)
         out_path.write_text(content, encoding="utf-8")
+
+    # Render all SVG assets to 2x Retina PNGs for 100% mobile/iOS/GitHub compatibility
+    browser = find_headless_browser()
+    png_specs = [
+        ("assets/banner.svg", "assets/banner.png", 960, 176),
+        ("assets/landscape-map-en.svg", "assets/landscape-map-en.png", 960, 854),
+        ("assets/landscape-map-zh.svg", "assets/landscape-map-zh.png", 960, 854),
+        ("assets/switch-to-zh.svg", "assets/switch-to-zh.png", 880, 68),
+        ("assets/switch-to-en.svg", "assets/switch-to-en.png", 880, 68),
+        ("assets/btn-dl-zh.svg", "assets/btn-dl-zh.png", 232, 40),
+        ("assets/btn-dl-en.svg", "assets/btn-dl-en.png", 242, 40),
+        ("assets/btn-dl-opml.svg", "assets/btn-dl-opml.png", 214, 40),
+    ]
+    if browser:
+        for svg_rel, png_rel, w, h in png_specs:
+            render_svg_to_png(browser, ROOT / svg_rel, ROOT / png_rel, w, h)
+        print(f"Rendered {len(png_specs)} 2x Retina PNGs via {Path(browser).name}.")
+    else:
+        print("WARN: No headless Chrome/Edge found; skipped PNG rendering.")
 
     # Sanity check: detect duplicate URLs
     seen_urls: dict[str, str] = {}
